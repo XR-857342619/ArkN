@@ -45,6 +45,7 @@ public class BuildEditor
 
         SetAssetMark(PathHelper.EffectPath, null);
         SetAssetMark(PathHelper.OtherPath, null);
+        TileSkinPacking.Apply();
         SetAssetMark(PathHelper.DungeonGridPath, null);
         SetAssetMark(PathHelper.SpritePath, null);
         SetStandPic();
@@ -110,7 +111,11 @@ public class BuildEditor
             string path1 = path.Replace('\\', '/');
             if (path1.EndsWith(".ini")) continue;
             var guid = AssetDatabase.AssetPathToGUID(path1);
-            var refence = setting.CreateAssetReference(guid);
+            // 皮肤已按主题聚合。重新标记时只补录目录内其他资源（包括肉鸽节点）。
+            if (dir == PathHelper.DungeonGridPath &&
+                (TileSkinPacking.IsTextureAlias(guid) ||
+                 setting.FindAssetEntry(guid)?.parentGroup.Name.StartsWith(TileSkinPacking.Prefix) == true))
+                continue;
             var entry = setting.CreateOrMoveEntry(guid, group);
             if (entry.address.LastIndexOf(".") != -1)
             {

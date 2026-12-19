@@ -158,7 +158,7 @@ public class ArkFxBuildHook : IPreprocessBuildWithReport, IPostprocessBuildWithR
     /// 规则与 Tools/make_filelist.py 一致：列出全部文件，排除 arkfx/（Windows 专用）、
     /// filelist.txt 自身、以及 .meta。
     /// </summary>
-    static void RegenerateFileList()
+    internal static void RegenerateFileList()
     {
         try
         {
@@ -170,6 +170,16 @@ public class ArkFxBuildHook : IPreprocessBuildWithReport, IPostprocessBuildWithR
                 string rel = full.Substring(SaAbsDir.Length + 1).Replace('\\', '/');
                 if (rel == "filelist.txt" || rel.EndsWith(".meta")) continue;
                 if (rel.StartsWith(WindowsFolder + "/")) continue;      // Windows 专用
+                // 清单用于 Android。恢复工程目录后也不能把 Windows 包重新列入。
+                if (rel.StartsWith(CustomTilePack.RootName + "/", System.StringComparison.Ordinal) &&
+                    !rel.StartsWith(CustomTilePack.RootName + "/Android/", System.StringComparison.Ordinal))
+                {
+                    var parts = rel.Split('/');
+                    if (parts.Length < 3) continue;
+                    string dir = Path.Combine(SaAbsDir, parts[0], parts[1]);
+                    if (File.Exists(Path.Combine(dir, CustomTilePack.Manifest)) &&
+                        !TileSkinBuildHook.IsAndroidPackage(dir)) continue;
+                }
                 list.Add(rel);
             }
             list.Sort(System.StringComparer.Ordinal);

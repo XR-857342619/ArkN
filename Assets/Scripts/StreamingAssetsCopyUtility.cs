@@ -85,6 +85,8 @@ public static class StreamingAssetsCopyUtility
         foreach (string relPath in relativePaths)
         {
             string rel = relPath.Replace('\\', '/').TrimStart('/');
+            // 皮肤包由 CustomTileSkins 直接按 APK 清单处理，避免另存一份或复制其他平台的包。
+            if (rel.StartsWith(CustomTilePack.RootName + "/", System.StringComparison.Ordinal)) continue;
             string sourceUrl = sourceRoot + "/" + rel;
             string targetPath = Path.Combine(targetRoot, rel.Replace('/', Path.DirectorySeparatorChar));
 
