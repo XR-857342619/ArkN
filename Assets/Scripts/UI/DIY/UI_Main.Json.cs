@@ -10,7 +10,7 @@ namespace DIY
     public partial class UI_Main
     {
         /// <summary>
-        /// 刷新 StreamingAssets/Data 下的配置文件夹列表。
+        /// 刷新 当前配置目录下的配置文件夹列表。
         /// </summary>
         private void RefreshFolderList()
         {

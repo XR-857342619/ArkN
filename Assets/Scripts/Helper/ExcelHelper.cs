@@ -140,10 +140,14 @@ public class ExcelHelper
         int ignoredEmptyIdRows = 0;
         int ignoredUnitPlaceholderRows = 0;
         if (excelPaths == null) return errors;
+        var stems = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 
         foreach (var path in excelPaths)
         {
             if (string.IsNullOrEmpty(path) || path.Contains("$") || !File.Exists(path)) continue;
+            string stem = Path.GetFileNameWithoutExtension(path);
+            if (!stems.Add(stem) || stem == "0" || stem.Equals("_index", StringComparison.OrdinalIgnoreCase))
+                errors.Add("Excel 文件名重复或占用导表保留名：" + path);
             try
             {
                 using (var file = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.ReadWrite))
@@ -152,6 +156,12 @@ public class ExcelHelper
                     foreach (System.Data.DataTable sheet in reader.AsDataSet().Tables)
                     {
                         if (sheet.TableName.StartsWith("#")) continue;
+                        if (sheet.TableName == "." || sheet.TableName == ".." ||
+                            sheet.TableName.IndexOfAny(Path.GetInvalidFileNameChars()) >= 0)
+                        {
+                            errors.Add("非法工作表目录名：" + sheet.TableName);
+                            continue;
+                        }
                         if (!tableIds.ContainsKey(sheet.TableName))
                         {
                             tableIds[sheet.TableName] = new List<string>();
@@ -603,16 +613,39 @@ public class ExcelHelper
         return value.Replace("\\", "\\\\").Replace("\"", "\\\"");
     }
 
-    private static List<string> GetAllExcelPaths()
+    public static bool IsBackupDirectory(string directory) =>
+        string.Equals(Path.GetFileName(directory), "ExcelSyncBackup", StringComparison.OrdinalIgnoreCase);
+
+    public static bool IsWorkbook(string path)
     {
-        var result = new List<string>();
-        foreach (var folder in Database.Instance.GetExcelPathList())
-        {
-            result.AddRange(Database.Instance.GetExcelFileList(folder));
-        }
-        result.Sort(StringComparer.OrdinalIgnoreCase);
-        return result;
+        if (path.Contains("$") || !path.EndsWith(".xlsx", StringComparison.OrdinalIgnoreCase))
+            return false;
+        for (var parent = new DirectoryInfo(Path.GetDirectoryName(Path.GetFullPath(path)));
+             parent != null; parent = parent.Parent)
+            if (IsBackupDirectory(parent.FullName)) return false;
+        return true;
     }
+
+    public static List<string> FindWorkbooks(string root, bool recursive = true) =>
+        !Directory.Exists(root) ? new List<string>() : Directory.GetFiles(root, "*", recursive ? SearchOption.AllDirectories : SearchOption.TopDirectoryOnly)
+            .Where(IsWorkbook).OrderBy(path => path, StringComparer.OrdinalIgnoreCase).ToList();
+
+    private static List<string> GetAllExcelPaths() => FindWorkbooks(PathHelper.ExcelRoot);
+
+#if UNITY_EDITOR
+    // 仅写调用方提供的空目录，不生成脚本，不触碰玩家存档。
+    public static void ExportSnapshot(List<string> files, string destination)
+    {
+        if (files.Count == 0) throw new InvalidDataException("未找到可导出的 Excel");
+        if (Directory.Exists(destination) && Directory.EnumerateFileSystemEntries(destination).Any())
+            throw new IOException("全量导出需要空目录：" + destination);
+        var errors = ValidateExcelFiles(files);
+        if (errors.Count > 0) throw new InvalidDataException(string.Join("\n", errors));
+        // ValidateExcelFiles 已按工作簿顺序建立了完整 Id 索引。
+        if (!ExportData(files, destination))
+            throw new InvalidDataException("导表失败，请查看 Console");
+    }
+#endif
 
     private static void AddExportError(string message)
     {
@@ -627,47 +660,22 @@ public class ExcelHelper
         lock (exportErrorLock)
         {
             foreach (var message in exportErrors)
-                TipManager.Instance.ShowTip(message);
+            {
+                if (Application.isPlaying) TipManager.Instance.ShowTip(message);
+                else Debug.LogError(message);
+            }
             exportErrors.Clear();
         }
     }
 
-    /// <summary>
-    /// 过滤并去重 Excel 路径。
-    /// 编辑器下保留全部可用路径；构建/真机下只保留位于热更目录（AppHotfixResPath）内的 Excel，
-    /// 避免存档中残留的项目开发目录路径（如 D:\UnityWork\zhou-master\Excel）与运行时热更新目录重复导表。
-    /// </summary>
-    private static List<string> FilterAndDeduplicateExcelPaths(List<string> ExcelList)
+    // 存档中的旧路径不能绕过当前环境的 Excel 根目录。
+    private static List<string> FilterAndDeduplicateExcelPaths(List<string> paths)
     {
-        var result = new List<string>();
-        if (ExcelList == null || ExcelList.Count == 0) return result;
-
-        var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-        string hotfixRoot = PathHelper.NormalizeAppPath(PathHelper.AppHotfixResPath);
-
-        foreach (string path in ExcelList)
-        {
-            if (string.IsNullOrEmpty(path) || path.Contains("$")) continue;
-
-            string fullPath = PathHelper.NormalizeAppPath(path);
-
-            // 构建/真机环境：只保留热更目录下的 Excel；编辑器保留全部
-            if (!Application.isEditor && hotfixRoot != null)
-            {
-                bool inside = fullPath.StartsWith(hotfixRoot.TrimEnd('/') + "/", StringComparison.OrdinalIgnoreCase)
-                              || fullPath.Equals(hotfixRoot, StringComparison.OrdinalIgnoreCase);
-                if (!inside)
-                {
-                    Debug.LogWarning($"[ExcelHelper] 忽略非热更目录 Excel 路径：{path}");
-                    continue;
-                }
-            }
-
-            if (seen.Add(fullPath))
-                result.Add(fullPath);
-        }
-
-        return result;
+        var available = new HashSet<string>(GetAllExcelPaths().Select(PathHelper.NormalizeAppPath),
+            StringComparer.OrdinalIgnoreCase);
+        return (paths ?? new List<string>()).Where(p => !string.IsNullOrEmpty(p))
+            .Select(PathHelper.NormalizeAppPath).Where(available.Contains)
+            .Distinct(StringComparer.OrdinalIgnoreCase).ToList();
     }
 
     public static void ExportClass(List<string> ExcelList)
@@ -717,13 +725,13 @@ public class ExcelHelper
     }
     private static bool ExportData(List<string> ExcelList)
         {
-            return ExportData(ExcelList, PathHelper.AppHotfixResPath + "/Data/");
+            return ExportData(ExcelList, PathHelper.ConfigDataPath);
         }
 
     private static bool ExportData(List<string> ExcelList, string dataDir)
         {
             if (string.IsNullOrEmpty(dataDir))
-                dataDir = PathHelper.AppHotfixResPath + "/Data/";
+                dataDir = PathHelper.ConfigDataPath;
             Directory.CreateDirectory(dataDir);
 
             // 先写入临时目录，只有所有 Excel 都成功后才覆盖正式 Data 目录，
@@ -955,7 +963,7 @@ public class ExcelHelper
                     sbCache.Clear();
                     string[] sp = value.Split(',');
                     if (sp.Length == 1) sp = value.Split('\n');//如果用,分隔失败，尝试用回车分隔
-                    foreach (string s in sp) sbCache.Append($"\"{s}\",");
+                    foreach (string s in sp) sbCache.Append($"\"{EscapeJson(s)}\",");
                     sbCache.Remove(sbCache.Length - 1, 1);
                     return $"[{sbCache.ToString()}]";
                 case "int":
@@ -966,7 +974,7 @@ public class ExcelHelper
                 case "double":
                     return value;
                 case "string":
-                    return $"\"{value}\"";
+                    return $"\"{EscapeJson(value)}\"";
                 case "bool":
                     return value;
                 case "Data":
@@ -1036,8 +1044,8 @@ public class ExcelHelper
 #if !UNITY_ANDROID
     public static string CreatExcel(string path, string sheetName, List<(int row, int col, string data)> datas,string sourceExcel = "", int sourceRow = 0, bool isOp = false)
     {
-        string tempPath = Application.streamingAssetsPath + "/Excel/temp.xlsx";
-        string tmpPath = Application.streamingAssetsPath + "/Excel/tmp.xlsx";
+        string tempPath = PathHelper.ExcelRoot + "/temp.xlsx";
+        string tmpPath = PathHelper.ExcelRoot + "/tmp.xlsx";
         using ExcelPackage tmp = new ExcelPackage(new FileInfo(tempPath)) ;
         tmp.SaveAs(new FileInfo(tmpPath));
         if (sourceExcel != "")

@@ -22,8 +22,8 @@ namespace DIY
         public bool isOp = false;
         public List<string> unitList = new List<string>();
 
-        /// <summary>StreamingAssets/Data 下的配置根目录。</summary>
-        public string dataRootPath = UnityEngine.Application.streamingAssetsPath + "/Data";
+        /// <summary>当前环境的配置根目录。</summary>
+        public string dataRootPath = PathHelper.ConfigDataPath;
         /// <summary>当前选中的配置文件完整路径。</summary>
         public string jsonFilePath = "";
         /// <summary>当前配置文件解析出的全部 UnitData。</summary>
@@ -107,7 +107,7 @@ namespace DIY
                 searchItem();
             });
 
-            // 初始化 StreamingAssets/Data 下的配置文件夹与 JSON 文件列表
+            // 初始化 当前配置目录下的配置文件夹与 JSON 文件列表
             RefreshFolderList();
             m_isNewBtn.onChanged.Add(() =>
             {
@@ -291,7 +291,7 @@ namespace DIY
 
         private void save2Excel(EventContext evt)
         {
-            // 当前读取链路已经切换到 StreamingAssets/Data 下的 JSON/TXT。
+            // 当前读取链路已经切换到 当前配置目录下的 JSON/TXT。
             // 保存链路将在后续步骤迁移到 JSON。
             m_tip.text = m_tip.text + "\n保存功能尚未迁移到 JSON 数据源";
         }

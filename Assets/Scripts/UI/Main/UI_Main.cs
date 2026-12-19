@@ -341,7 +341,7 @@ namespace MainUI
                 {
                     GTreeNode item_file = new GTreeNode(false);
                     // 统一保存为规范化绝对路径，避免 data.sav 中路径缺少 /storage/emulated/0 前缀
-                    string path = PathHelper.NormalizeAppPath(System.IO.Path.Combine(ExcelFolderPaths[i], ExcelFileNames[j] + ".xlsx"));
+                    string path = ExcelFilePaths[j];
                     // 旧版 FairyGUI 需要节点先加入树后 cell 才可用，因此先 AddChild 再访问 cell
                     item_folder.AddChild(item_file);
                     // 完整路径存入节点 data，path 文本仅显示短路径，逻辑读取统一走 data
@@ -431,7 +431,7 @@ namespace MainUI
                 for (int j = 0; j < ExcelFileNames.Count; j++)
                 {
                     GTreeNode item_file = new GTreeNode(false);
-                    string path = PathHelper.NormalizeAppPath(Path.Combine(ExcelFolderPaths[i], ExcelFileNames[j] + ".xlsx"));
+                    string path = ExcelFilePaths[j];
                     item_folder.AddChild(item_file);
                     item_file.data = path;
 

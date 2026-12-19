@@ -328,7 +328,7 @@ public class Database
         // 分类文件夹为空时回退到旧版统一大文件
         if (files.Count == 0)
         {
-            string text = SaveHelper.LoadFile("/Data/" + name + ".txt");
+            string text = LoadLegacyTable(name);
             if (string.IsNullOrEmpty(text))
             {
                 var asset = UnityEditor.AssetDatabase.LoadAssetAtPath<TextAsset>(PathHelper.DataPath + name + ".txt");
@@ -370,7 +370,7 @@ public class Database
         // 兼容旧版单文件 Data/XXX.txt
         if (files.Count == 0)
         {
-            string text = SaveHelper.LoadFile("/Data/" + name + ".txt");
+            string text = LoadLegacyTable(name);
             //Debug.Log($"load: /Data/{name}");
             if (string.IsNullOrEmpty(text))
             {
@@ -428,13 +428,16 @@ public class Database
         dic[typeof(T)] = values;
     }
 
-    private static string GetDataRoot()
+    private static string GetDataRoot() => PathHelper.ConfigDataPath + "/";
+
+    private static string LoadLegacyTable(string name)
     {
-//#if UNITY_EDITOR
-//        return Path.GetFullPath(PathHelper.DataPath);
-//#else
-        return PathHelper.AppHotfixResPath + "/Data/";
-//#endif
+#if UNITY_EDITOR
+        string file = Path.Combine(PathHelper.ConfigDataPath, name + ".txt");
+        return File.Exists(file) ? File.ReadAllText(file) : null;
+#else
+        return SaveHelper.LoadFile("/Data/" + name + ".txt");
+#endif
     }
 
     private static List<string> ResolveDataFiles(string name, List<string> excludeFileNames)
@@ -793,11 +796,14 @@ public class Database
     public List<string> GetExcelPathList()
     {
         //获取全部Excel文件夹的路径（使用 Path.Combine 保证跨平台路径分隔符正确）
-        var path = Path.Combine(PathHelper.ExcelResPath, "Excel");
+        var path = PathHelper.ExcelRoot;
         if (!Directory.Exists(path)) return new List<string>();
-        List<string> paths = Directory.GetDirectories(path)
+        var paths = Directory.GetDirectories(path)
+            .Where(folder => !ExcelHelper.IsBackupDirectory(folder))
             .Select(PathHelper.NormalizeAppPath)
-            .ToList();
+            .OrderBy(folder => folder, StringComparer.OrdinalIgnoreCase).ToList();
+        if (ExcelHelper.FindWorkbooks(path, false).Count > 0)
+            paths.Add(PathHelper.NormalizeAppPath(path));
         return paths;
     }
     public List<string> GetExcelPathNames(List<string> paths)
@@ -814,18 +820,11 @@ public class Database
     }
     public List<string> GetExcelFileList(string path)
     {
-        //获取Excel文件夹下所有文件路径
-        List<string> paths = new List<string>();
-        paths = Directory.GetFiles(path).ToList();
-        paths.RemoveAll(x => System.IO.Path.GetFileName(x).StartsWith("~$"));
-        //foreach (var file in paths)
-        //{
-        //    Debug.Log(file);
-        //}
-        //FileHelper.GetAllFiles(paths, path);
-        return paths.Select(PathHelper.NormalizeAppPath).ToList();
-
+        bool root = PathHelper.NormalizeAppPath(path).Equals(
+            PathHelper.NormalizeAppPath(PathHelper.ExcelRoot), StringComparison.OrdinalIgnoreCase);
+        return ExcelHelper.FindWorkbooks(path, !root).Select(PathHelper.NormalizeAppPath).ToList();
     }
+
     public List<string> GetExcelFileNames(List<string> paths)
     {
         //获取Excel文件夹下所有文件名字

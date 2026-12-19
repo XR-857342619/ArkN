@@ -43,6 +43,20 @@ public static class PathHelper
 #endif
         }
     }
+    public static string ExcelRoot => Path.Combine(ExcelResPath, "Excel");
+
+    public static string ConfigDataPath
+    {
+        get
+        {
+#if UNITY_EDITOR
+            return Path.Combine(ExcelResPath, "Library", "ExcelRuntime", "Data");
+#else
+            return Path.Combine(AppHotfixResPath, "Data");
+#endif
+        }
+    }
+
     public static string ExcelResPath
     {
         get

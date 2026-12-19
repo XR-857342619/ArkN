@@ -6,7 +6,7 @@ namespace DiyEditor
 {
     /// <summary>
     /// DIY 默认值字符串转换器。
-    /// 转换规则与 Assets/Editor/ExcelEditor/ExcelExportEditor.cs 中的 Convert 保持一致，
+    /// 转换规则与 Assets/Scripts/Helper/ExcelHelper.cs 中的 Convert 保持一致，
     /// 区别是引用表 Id -> 下标的映射由调用方传入，不再依赖 Excel 导表过程。
     /// </summary>
     public static class DiyValueConverter
@@ -61,7 +61,7 @@ namespace DiyEditor
                     }
                     catch
                     {
-                        // 与 ExcelExportEditor.Convert 保持一致：枚举解析失败时原样输出。
+                        // 与 ExcelHelper.Convert 保持一致：枚举解析失败时原样输出。
                         json = value;
                         return true;
                     }
