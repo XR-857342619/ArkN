@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "limit": 128,
+  "scope": [
+    "scene",
+    "level_act17side_sub-1-1-b"
+  ],
+  "entries": {
+    "ground_3207652eef19": {
+      "id": "ground_001",
+      "part": 1
+    },
+    "ground_331fc870e7ae": {
+      "id": "ground_002",
+      "part": 1
+    },
+    "ground_76a82e359fa8": {
+      "id": "ground_003",
+      "part": 1
+    },
+    "ground_7c6c86ae0591": {
+      "id": "ground_004",
+      "part": 1
+    },
+    "ground_7c7b3eb3fa24": {
+      "id": "ground_005",
+      "part": 1
+    },
+    "ground_88d7d8b3f032": {
+      "id": "ground_006",
+      "part": 1
+    },
+    "ground_8d5e4b4fc1b7": {
+      "id": "ground_007",
+      "part": 1
+    },
+    "ground_8e88092693c9": {
+      "id": "ground_008",
+      "part": 1
+    },
+    "ground_cb5f86d17060": {
+      "id": "ground_009",
+      "part": 1
+    },
+    "high_2f2fa250b967": {
+      "id": "high_001",
+      "part": 1
+    },
+    "high_3ba0cf0b22c3": {
+      "id": "high_002",
+      "part": 1
+    },
+    "high_5bac7bd25d37": {
+      "id": "high_003",
+      "part": 1
+    },
+    "high_635f5b9821ed": {
+      "id": "high_004",
+      "part": 1
+    },
+    "high_76abe39fdd34": {
+      "id": "high_005",
+      "part": 1
+    },
+    "high_7977b3c2a6a6": {
+      "id": "high_006",
+      "part": 1
+    },
+    "high_9b634b3d5727": {
+      "id": "high_007",
+      "part": 1
+    },
+    "high_abea9f2887ca": {
+      "id": "high_008",
+      "part": 1
+    },
+    "high_bc79c13a788a": {
+      "id": "high_009",
+      "part": 1
+    },
+    "high_e0a54c4f8938": {
+      "id": "high_010",
+      "part": 1
+    },
+    "high_e89d947f8cff": {
+      "id": "high_011",
+      "part": 1
+    },
+    "high_ed5294cc812e": {
+      "id": "high_012",
+      "part": 1
+    },
+    "high_eda064500763": {
+      "id": "high_013",
+      "part": 1
+    },
+    "high_f2472c20a73e": {
+      "id": "high_014",
+      "part": 1
+    },
+    "high_ff933af91e96": {
+      "id": "high_015",
+      "part": 1
+    }
+  },
+  "materialDefaults": {
+    "MT_Goldboat": "0a3b0d8e3b80eb2ecbe26e9d3047bcc9aeea6a617affaedd571d8a69d4d3b5ca"
+  }
+}

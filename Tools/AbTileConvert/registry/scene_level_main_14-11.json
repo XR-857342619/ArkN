@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "limit": 128,
+  "scope": [
+    "scene",
+    "level_main_14-11"
+  ],
+  "entries": {
+    "decor_8b4e4103d608": {
+      "id": "decor_001",
+      "part": 1
+    },
+    "decor_c6c43ff12197": {
+      "id": "decor_002",
+      "part": 1
+    },
+    "decor_f547c5d6b312": {
+      "id": "decor_003",
+      "part": 1
+    },
+    "ground_0482e121ce39": {
+      "id": "ground_001",
+      "part": 1
+    },
+    "ground_096a2f01b652": {
+      "id": "ground_002",
+      "part": 1
+    },
+    "ground_0fb6998f7e52": {
+      "id": "ground_003",
+      "part": 1
+    },
+    "ground_28dc4cd0be2d": {
+      "id": "ground_004",
+      "part": 1
+    },
+    "ground_29539ed4bccf": {
+      "id": "ground_005",
+      "part": 1
+    },
+    "ground_36e15fb6a2c2": {
+      "id": "ground_006",
+      "part": 1
+    },
+    "ground_3852c4e46f4d": {
+      "id": "ground_007",
+      "part": 1
+    },
+    "ground_3a390cf01ced": {
+      "id": "ground_008",
+      "part": 1
+    },
+    "ground_6259e15c7f4d": {
+      "id": "ground_009",
+      "part": 1
+    },
+    "ground_6b100e29e2f3": {
+      "id": "ground_010",
+      "part": 1
+    },
+    "ground_6fc78b031fba": {
+      "id": "ground_011",
+      "part": 1
+    },
+    "ground_70182b913537": {
+      "id": "ground_012",
+      "part": 1
+    },
+    "ground_7f7e8569416c": {
+      "id": "ground_013",
+      "part": 1
+    },
+    "ground_80a667b46944": {
+      "id": "ground_014",
+      "part": 1
+    },
+    "ground_89ac8ca3f054": {
+      "id": "ground_015",
+      "part": 1
+    },
+    "ground_abc251ab0ed0": {
+      "id": "ground_016",
+      "part": 1
+    },
+    "ground_bab1670b41ab": {
+      "id": "ground_017",
+      "part": 1
+    },
+    "ground_c4a1a651f14e": {
+      "id": "ground_018",
+      "part": 1
+    },
+    "ground_cfb2a6959e4a": {
+      "id": "ground_019",
+      "part": 1
+    },
+    "ground_cfe590b0fada": {
+      "id": "ground_020",
+      "part": 1
+    },
+    "ground_de27c7d5fe4c": {
+      "id": "ground_021",
+      "part": 1
+    },
+    "ground_e88dd66f8fba": {
+      "id": "ground_022",
+      "part": 1
+    },
+    "ground_f7b8c22ea2c2": {
+      "id": "ground_023",
+      "part": 1
+    },
+    "ground_fcac11f3a769": {
+      "id": "ground_024",
+      "part": 1
+    },
+    "high_0f1b160d5b0c": {
+      "id": "high_001",
+      "part": 1
+    },
+    "high_4f37c6d33515": {
+      "id": "high_002",
+      "part": 1
+    },
+    "high_7020ef35a041": {
+      "id": "high_003",
+      "part": 1
+    },
+    "high_81120525515a": {
+      "id": "high_004",
+      "part": 1
+    },
+    "high_873e99ee5822": {
+      "id": "high_005",
+      "part": 1
+    },
+    "high_a2b710d73649": {
+      "id": "high_006",
+      "part": 1
+    },
+    "high_da59b8b61173": {
+      "id": "high_007",
+      "part": 1
+    },
+    "high_e8cb241eb88e": {
+      "id": "high_008",
+      "part": 1
+    },
+    "high_f0284b164a90": {
+      "id": "high_009",
+      "part": 1
+    }
+  }
+}

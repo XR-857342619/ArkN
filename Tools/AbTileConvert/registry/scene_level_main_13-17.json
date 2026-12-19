@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "limit": 128,
+  "scope": [
+    "scene",
+    "level_main_13-17"
+  ],
+  "entries": {
+    "ground_0c197bbca75b": {
+      "id": "ground_001",
+      "part": 1
+    },
+    "ground_2f53a5cdfbb1": {
+      "id": "ground_002",
+      "part": 1
+    },
+    "ground_34bad00b35f1": {
+      "id": "ground_003",
+      "part": 1
+    },
+    "ground_43df44272c25": {
+      "id": "ground_004",
+      "part": 1
+    },
+    "ground_5df7bfa798ca": {
+      "id": "ground_005",
+      "part": 1
+    },
+    "ground_62561fba9116": {
+      "id": "ground_006",
+      "part": 1
+    },
+    "ground_63cb7cc60e0b": {
+      "id": "ground_007",
+      "part": 1
+    },
+    "ground_6e86241f3876": {
+      "id": "ground_008",
+      "part": 1
+    },
+    "ground_8da4e9516892": {
+      "id": "ground_009",
+      "part": 1
+    },
+    "ground_932a66a2c1ef": {
+      "id": "ground_010",
+      "part": 1
+    },
+    "ground_96540a4ae0e7": {
+      "id": "ground_011",
+      "part": 1
+    },
+    "ground_9841aa32cf8b": {
+      "id": "ground_012",
+      "part": 1
+    },
+    "ground_9c844d97bea0": {
+      "id": "ground_013",
+      "part": 1
+    },
+    "ground_a3a85c68ea8c": {
+      "id": "ground_014",
+      "part": 1
+    },
+    "ground_a84d6b75f75e": {
+      "id": "ground_015",
+      "part": 1
+    },
+    "ground_b04662b30d0f": {
+      "id": "ground_016",
+      "part": 1
+    },
+    "ground_ba5e5f93d50c": {
+      "id": "ground_017",
+      "part": 1
+    },
+    "ground_c85f89325a8f": {
+      "id": "ground_018",
+      "part": 1
+    },
+    "ground_dcdce2ed893f": {
+      "id": "ground_019",
+      "part": 1
+    },
+    "ground_eb5e179b0c79": {
+      "id": "ground_020",
+      "part": 1
+    },
+    "high_68ad5e4c0bd9": {
+      "id": "high_001",
+      "part": 1
+    },
+    "high_9d3a2f8487f8": {
+      "id": "high_002",
+      "part": 1
+    },
+    "high_d4df35e08db4": {
+      "id": "high_003",
+      "part": 1
+    },
+    "high_f950026d4997": {
+      "id": "high_004",
+      "part": 1
+    }
+  }
+}

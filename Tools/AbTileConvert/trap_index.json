@@ -1,0 +1,4949 @@
+[
+ {
+  "trap": "arkvent_001_terminal",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_arkvent.808ce8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/arkvent_001_terminal/arkvent_001_terminal.fbx",
+   "dyn/arts/maps/common/trap/arkvent_001_terminal/mt_arkvent_001_terminal.mat",
+   "dyn/arts/maps/common/trap/arkvent_001_terminal/tx_arkvent_001_terminal_d.tga"
+  ],
+  "materials": [
+   "mt_arkvent_001_terminal"
+  ],
+  "textures": [
+   "tx_arkvent_001_terminal_d"
+  ]
+ },
+ {
+  "trap": "arkvent_002_portal",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_arkvent.808ce8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/arkvent_002_portal/arkvent_002_portal.fbx",
+   "dyn/arts/maps/common/trap/arkvent_002_portal/mt_arkvent_002_portal.mat",
+   "dyn/arts/maps/common/trap/arkvent_002_portal/tx_arkvent_002_portal_d.tga"
+  ],
+  "materials": [
+   "mt_arkvent_002_portal"
+  ],
+  "textures": [
+   "tx_arkvent_002_portal_d"
+  ]
+ },
+ {
+  "trap": "arkvent_003_arkdexterminal",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_arkvent.808ce8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/arkvent_003_arkdexterminal/arkvent_003_arkdexterminal.fbx",
+   "dyn/arts/maps/common/trap/arkvent_003_arkdexterminal/mt_arkvent_003_arkdexterminal.mat",
+   "dyn/arts/maps/common/trap/arkvent_003_arkdexterminal/tx_arkvent_003_arkdexterminal_d.tga"
+  ],
+  "materials": [
+   "mt_arkvent_003_arkdexterminal"
+  ],
+  "textures": [
+   "tx_arkvent_003_arkdexterminal_d"
+  ]
+ },
+ {
+  "trap": "arkvent_004_arkdexbattletable01",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_arkvent.808ce8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/arkvent_004_arkdexbattletable01/arkvent_004_arkdexbattletable01.fbx",
+   "dyn/arts/maps/common/trap/arkvent_004_arkdexbattletable01/mt_arkvent_004_arkdexbattletable01_01.mat",
+   "dyn/arts/maps/common/trap/arkvent_004_arkdexbattletable01/mt_arkvent_004_arkdexbattletable01_02.mat",
+   "dyn/arts/maps/common/trap/arkvent_004_arkdexbattletable01/tx_arkvent_004_arkdexbattletable01_a.tga",
+   "dyn/arts/maps/common/trap/arkvent_004_arkdexbattletable01/tx_arkvent_004_arkdexbattletable01_d.tga"
+  ],
+  "materials": [
+   "mt_arkvent_004_arkdexbattletable01_01",
+   "mt_arkvent_004_arkdexbattletable01_02"
+  ],
+  "textures": [
+   "tx_arkvent_004_arkdexbattletable01_a",
+   "tx_arkvent_004_arkdexbattletable01_d"
+  ]
+ },
+ {
+  "trap": "arkvent_005_arkdexbattletable02",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_arkvent.808ce8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/arkvent_005_arkdexbattletable02/arkvent_005_arkdexbattletable02.fbx",
+   "dyn/arts/maps/common/trap/arkvent_005_arkdexbattletable02/mt_trap_005_01.mat",
+   "dyn/arts/maps/common/trap/arkvent_005_arkdexbattletable02/mt_trap_005_02.mat",
+   "dyn/arts/maps/common/trap/arkvent_005_arkdexbattletable02/tx_005_a.tga",
+   "dyn/arts/maps/common/trap/arkvent_005_arkdexbattletable02/tx_005_d.tga"
+  ],
+  "materials": [
+   "mt_trap_005_01",
+   "mt_trap_005_02"
+  ],
+  "textures": [
+   "tx_005_a",
+   "tx_005_d"
+  ]
+ },
+ {
+  "trap": "arkvent_006_arkdexbattletable03",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_arkvent.808ce8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/arkvent_006_arkdexbattletable03/arkvent_006_arkdexbattletable03.fbx",
+   "dyn/arts/maps/common/trap/arkvent_006_arkdexbattletable03/mt_arkvent_006_arkdexbattletable03_01.mat",
+   "dyn/arts/maps/common/trap/arkvent_006_arkdexbattletable03/mt_arkvent_006_arkdexbattletable03_02.mat",
+   "dyn/arts/maps/common/trap/arkvent_006_arkdexbattletable03/tx_arkvent_006_arkdexbattletable03_a.tga",
+   "dyn/arts/maps/common/trap/arkvent_006_arkdexbattletable03/tx_arkvent_006_arkdexbattletable03_d.tga"
+  ],
+  "materials": [
+   "mt_arkvent_006_arkdexbattletable03_01",
+   "mt_arkvent_006_arkdexbattletable03_02"
+  ],
+  "textures": [
+   "tx_arkvent_006_arkdexbattletable03_a",
+   "tx_arkvent_006_arkdexbattletable03_d"
+  ]
+ },
+ {
+  "trap": "arkvent_007_hallbench",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_arkvent.808ce8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/arkvent_007_hallbench/arkvent_007_hallbench.fbx",
+   "dyn/arts/maps/common/trap/arkvent_007_hallbench/arkvent_008_hallstool.fbx",
+   "dyn/arts/maps/common/trap/arkvent_007_hallbench/mt_arkvent_007_hallbench.mat",
+   "dyn/arts/maps/common/trap/arkvent_007_hallbench/tx_arkvent_007_hallbench.tga"
+  ],
+  "materials": [
+   "mt_arkvent_007_hallbench"
+  ],
+  "textures": [
+   "tx_arkvent_007_hallbench"
+  ]
+ },
+ {
+  "trap": "arkvent_009_fieldbench",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_arkvent.808ce8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/arkvent_009_fieldbench/arkvent_009_fieldbench.fbx",
+   "dyn/arts/maps/common/trap/arkvent_009_fieldbench/arkvent_010_fieldstool.fbx",
+   "dyn/arts/maps/common/trap/arkvent_009_fieldbench/mt_arkvent_009_fieldbench.mat",
+   "dyn/arts/maps/common/trap/arkvent_009_fieldbench/tx_arkvent_009_fieldbench.tga"
+  ],
+  "materials": [
+   "mt_arkvent_009_fieldbench"
+  ],
+  "textures": [
+   "tx_arkvent_009_fieldbench"
+  ]
+ },
+ {
+  "trap": "arkvent_011_signpost",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_arkvent.808ce8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/arkvent_011_signpost/arkvent_011_signpost.fbx",
+   "dyn/arts/maps/common/trap/arkvent_011_signpost/mt_arkvent_011_signpost.mat",
+   "dyn/arts/maps/common/trap/arkvent_011_signpost/tx_arkvent_011_signpost_d.tga"
+  ],
+  "materials": [
+   "mt_arkvent_011_signpost"
+  ],
+  "textures": [
+   "tx_arkvent_011_signpost_d"
+  ]
+ },
+ {
+  "trap": "arkvent_013_aggate",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_arkvent.808ce8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/arkvent_013_aggate/arkvent_013_aggate.fbx",
+   "dyn/arts/maps/common/trap/arkvent_013_aggate/mt_arkvent_013_aggate.mat",
+   "dyn/arts/maps/common/trap/arkvent_013_aggate/tx_arkvent_013_aggate_d.png"
+  ],
+  "materials": [
+   "mt_arkvent_013_aggate"
+  ],
+  "textures": [
+   "tx_arkvent_013_aggate_d"
+  ]
+ },
+ {
+  "trap": "arkvent_014_aglobst",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_arkvent.808ce8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/arkvent_014_aglobst/arkvent_014_aglobst.fbx",
+   "dyn/arts/maps/common/trap/arkvent_014_aglobst/mt_arkvent_014_aglobst.mat",
+   "dyn/arts/maps/common/trap/arkvent_014_aglobst/tx_arkvent_014_aglobst_d.png"
+  ],
+  "materials": [
+   "mt_arkvent_014_aglobst"
+  ],
+  "textures": [
+   "tx_arkvent_014_aglobst_d"
+  ]
+ },
+ {
+  "trap": "arkvent_015_agsobst",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_arkvent.808ce8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/arkvent_015_agsobst/arkvent_015_agsobst.fbx",
+   "dyn/arts/maps/common/trap/arkvent_015_agsobst/mt_arkvent_015_agsobst.mat",
+   "dyn/arts/maps/common/trap/arkvent_015_agsobst/tx_arkvent_015_agsobst_d.png"
+  ],
+  "materials": [
+   "mt_arkvent_015_agsobst"
+  ],
+  "textures": [
+   "tx_arkvent_015_agsobst_d"
+  ]
+ },
+ {
+  "trap": "arkvent_016_agtre",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_arkvent.808ce8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/arkvent_016_agtre/arkvent_016_agtre.fbx",
+   "dyn/arts/maps/common/trap/arkvent_016_agtre/mt_arkvent_016_agtre.mat",
+   "dyn/arts/maps/common/trap/arkvent_016_agtre/tx_arkvent_016_agtre_d.png"
+  ],
+  "materials": [
+   "mt_arkvent_016_agtre"
+  ],
+  "textures": [
+   "tx_arkvent_016_agtre_d"
+  ]
+ },
+ {
+  "trap": "arkvent_017_agmine",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_arkvent.808ce8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/arkvent_017_agmine/arkvent_017_agmine.fbx",
+   "dyn/arts/maps/common/trap/arkvent_017_agmine/mt_arkvent_017_agmine.mat",
+   "dyn/arts/maps/common/trap/arkvent_017_agmine/tx_arkvent_017_agmine_d.png",
+   "dyn/arts/maps/common/trap/arkvent_017_agmine/tx_arkvent_017_agmine_e.png"
+  ],
+  "materials": [
+   "mt_arkvent_017_agmine"
+  ],
+  "textures": [
+   "tx_arkvent_017_agmine_d",
+   "tx_arkvent_017_agmine_e"
+  ]
+ },
+ {
+  "trap": "arkvent_018_agngeyser",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_arkvent.808ce8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/arkvent_018_agngeyser/arkvent_018_agngeyser.fbx",
+   "dyn/arts/maps/common/trap/arkvent_018_agngeyser/mt_arkvent_018_agngeyser.mat",
+   "dyn/arts/maps/common/trap/arkvent_018_agngeyser/mt_arkvent_018_agngeyser_water.mat",
+   "dyn/arts/maps/common/trap/arkvent_018_agngeyser/tx_arkvent_018_agngeyser_d.png",
+   "dyn/arts/maps/common/trap/arkvent_018_agngeyser/tx_arkvent_018_agngeyser_water_normal3.jpg",
+   "dyn/arts/maps/common/trap/arkvent_018_agngeyser/tx_arkvent_018_agngeyser_water_normal4.jpg"
+  ],
+  "materials": [
+   "mt_arkvent_018_agngeyser",
+   "mt_arkvent_018_agngeyser_water"
+  ],
+  "textures": [
+   "tx_arkvent_018_agngeyser_d"
+  ]
+ },
+ {
+  "trap": "arkvent_019_aghgeyser",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_arkvent.808ce8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/arkvent_019_aghgeyser/arkvent_019_aghgeyser.fbx",
+   "dyn/arts/maps/common/trap/arkvent_019_aghgeyser/mt_arkvent_019_aghgeyser.mat",
+   "dyn/arts/maps/common/trap/arkvent_019_aghgeyser/mt_arkvent_019_aghgeyser_water.mat",
+   "dyn/arts/maps/common/trap/arkvent_019_aghgeyser/tx_arkvent_019_aghgeyser_d.png",
+   "dyn/arts/maps/common/trap/arkvent_019_aghgeyser/tx_arkvent_019_aghgeyser_water_normal3.jpg",
+   "dyn/arts/maps/common/trap/arkvent_019_aghgeyser/tx_arkvent_019_aghgeyser_water_normal4.jpg"
+  ],
+  "materials": [
+   "mt_arkvent_019_aghgeyser",
+   "mt_arkvent_019_aghgeyser_water"
+  ],
+  "textures": [
+   "tx_arkvent_019_aghgeyser_d"
+  ]
+ },
+ {
+  "trap": "arkvent_020_agbboard",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_arkvent.808ce8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/arkvent_020_agbboard/arkvent_020_agbboard.fbx",
+   "dyn/arts/maps/common/trap/arkvent_020_agbboard/mt_arkvent_020_agbboard_trap.mat",
+   "dyn/arts/maps/common/trap/arkvent_020_agbboard/tx_arkvent_020_agbboard_d.tga",
+   "dyn/arts/maps/common/trap/arkvent_020_agbboard/tx_arkvent_020_agbboard_n.tga"
+  ],
+  "materials": [
+   "mt_arkvent_020_agbboard_trap"
+  ],
+  "textures": [
+   "tx_arkvent_020_agbboard_d",
+   "tx_arkvent_020_agbboard_n"
+  ]
+ },
+ {
+  "trap": "enemy_1334_ristar",
+  "files": [
+   "arts\\maps\\common\\trap\\enemy_1334_ristar\\enemy_1334_ristar.06413f.ab",
+   "arts\\maps\\common\\trap\\enemy_1334_ristar\\mt_1334_ristar.54b67f.ab",
+   "arts\\maps\\common\\trap\\enemy_1334_ristar\\mt_1334_ristar01.d5702a.ab",
+   "arts\\maps\\common\\trap\\enemy_1334_ristar\\mt_1334_ristarshadow.d177f7.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/enemy_1334_ristar/enemy_1334_ristar.fbx",
+   "dyn/arts/maps/common/trap/enemy_1334_ristar/mt_1334_ristar.mat",
+   "dyn/arts/maps/common/trap/enemy_1334_ristar/mt_1334_ristar01.mat",
+   "dyn/arts/maps/common/trap/enemy_1334_ristar/mt_1334_ristarshadow.mat",
+   "dyn/arts/maps/common/trap/enemy_1334_ristar/tx_1334_ristar.tga",
+   "dyn/arts/maps/common/trap/enemy_1334_ristar/tx_1334_ristar01.tga",
+   "dyn/arts/maps/common/trap/enemy_1334_ristar/tx_1334_ristarshadow.tga"
+  ],
+  "materials": [
+   "mt_1334_ristar",
+   "mt_1334_ristar01",
+   "mt_1334_ristarshadow"
+  ],
+  "textures": [
+   "tx_1334_ristar",
+   "tx_1334_ristar01",
+   "tx_1334_ristarshadow"
+  ]
+ },
+ {
+  "trap": "enemy_2047_smtree",
+  "files": [
+   "arts\\maps\\common\\trap\\enemy_2047_smtree\\mt_trap_106_smtree.f7ee42.ab",
+   "arts\\maps\\common\\trap\\enemy_2047_smtree\\trap_106_smtree.f64853.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/enemy_2047_smtree/mt_trap_106_smtree.mat",
+   "dyn/arts/maps/common/trap/enemy_2047_smtree/trap_106_smtree.fbx",
+   "dyn/arts/maps/common/trap/enemy_2047_smtree/tx_trap_106_smtree.tga",
+   "dyn/arts/maps/common/trap/enemy_2047_smtree/tx_trap_106_smtree_e.tga"
+  ],
+  "materials": [
+   "mt_trap_106_smtree"
+  ],
+  "textures": [
+   "tx_trap_106_smtree",
+   "tx_trap_106_smtree_e"
+  ]
+ },
+ {
+  "trap": "enemy_7085_xb2trn",
+  "files": [
+   "arts\\maps\\common\\trap\\enemy_7085_xb2trn\\enemy_7085_xb2trn.e68eda.ab",
+   "arts\\maps\\common\\trap\\enemy_7085_xb2trn\\mt_enemy_7085_xb2trn.50d3bd.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/enemy_7085_xb2trn/enemy_7085_xb2trn.fbx",
+   "dyn/arts/maps/common/trap/enemy_7085_xb2trn/mt_enemy_7085_xb2trn.mat",
+   "dyn/arts/maps/common/trap/enemy_7085_xb2trn/tx_enemy_7085_xb2trn.tga",
+   "dyn/arts/maps/common/trap/enemy_7085_xb2trn/tx_enemy_7085_xb2trn_e.tga"
+  ],
+  "materials": [
+   "mt_enemy_7085_xb2trn"
+  ],
+  "textures": [
+   "tx_enemy_7085_xb2trn",
+   "tx_enemy_7085_xb2trn_e"
+  ]
+ },
+ {
+  "trap": "s_043_dupilr",
+  "files": [
+   "arts\\maps\\common\\trap\\s_043_dupilr\\mt_dupilr_01.43b4b7.ab",
+   "arts\\maps\\common\\trap\\s_043_dupilr\\mt_dupilr_platform.3ea6a8.ab",
+   "arts\\maps\\common\\trap\\s_043_dupilr\\trap_043_dupilr.9bc7fc.ab",
+   "arts\\maps\\common\\trap\\s_043_dupilr\\trap_044_duruin.134ca7.ab",
+   "arts\\maps\\common\\trap\\s_043_dupilr\\tx_dupilr_a.c49be3.ab",
+   "arts\\maps\\common\\trap\\s_043_dupilr\\tx_dupilr_e.a24a76.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_043_dupilr/mt_dupilr_01.mat",
+   "dyn/arts/maps/common/trap/s_043_dupilr/mt_dupilr_platform.mat",
+   "dyn/arts/maps/common/trap/s_043_dupilr/trap_043_dupilr.fbx",
+   "dyn/arts/maps/common/trap/s_043_dupilr/trap_044_duruin.fbx",
+   "dyn/arts/maps/common/trap/s_043_dupilr/tx_dupilr_a.tga",
+   "dyn/arts/maps/common/trap/s_043_dupilr/tx_dupilr_e.tga"
+  ],
+  "materials": [
+   "mt_dupilr_01",
+   "mt_dupilr_platform"
+  ],
+  "textures": [
+   "tx_dupilr_a",
+   "tx_dupilr_e"
+  ]
+ },
+ {
+  "trap": "s_17side_sd",
+  "files": [
+   "arts\\maps\\common\\trap\\s_17side_sd\\mt_sdtrap.0e3908.ab",
+   "arts\\maps\\common\\trap\\s_17side_sd\\mt_sdtrap_shadow.2d0fd5.ab",
+   "arts\\maps\\common\\trap\\s_17side_sd\\s_sdtrap.65253d.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_17side_sd/mt_sdtrap.mat",
+   "dyn/arts/maps/common/trap/s_17side_sd/mt_sdtrap_shadow.mat",
+   "dyn/arts/maps/common/trap/s_17side_sd/s_sdtrap.fbx",
+   "dyn/arts/maps/common/trap/s_17side_sd/tx_sdtrap_d.tga",
+   "dyn/arts/maps/common/trap/s_17side_sd/tx_sdtrap_shadow.tga"
+  ],
+  "materials": [
+   "mt_sdtrap",
+   "mt_sdtrap_shadow"
+  ],
+  "textures": [
+   "tx_sdtrap_d",
+   "tx_sdtrap_shadow"
+  ]
+ },
+ {
+  "trap": "s_boosrush_recorder",
+  "files": [
+   "arts\\maps\\common\\trap\\s_boosrush_recorder\\mt_recorder_trap.f83f3e.ab",
+   "arts\\maps\\common\\trap\\s_boosrush_recorder\\s_recorder_trap.8ae2b6.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_boosrush_recorder/mt_recorder_trap.mat",
+   "dyn/arts/maps/common/trap/s_boosrush_recorder/s_recorder_trap.fbx",
+   "dyn/arts/maps/common/trap/s_boosrush_recorder/tx_recorder_trap_d.tga",
+   "dyn/arts/maps/common/trap/s_boosrush_recorder/tx_recorder_trap_e.tga"
+  ],
+  "materials": [
+   "mt_recorder_trap"
+  ],
+  "textures": [
+   "tx_recorder_trap_d",
+   "tx_recorder_trap_e"
+  ]
+ },
+ {
+  "trap": "s_church_rockfall",
+  "files": [
+   "arts\\maps\\common\\trap\\s_church_rockfall\\mt_church_rockfall.5bc258.ab",
+   "arts\\maps\\common\\trap\\s_church_rockfall\\s_church_rockfall.ba4c3f.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_church_rockfall/mt_church_rockfall.mat",
+   "dyn/arts/maps/common/trap/s_church_rockfall/s_church_rockfall.fbx",
+   "dyn/arts/maps/common/trap/s_church_rockfall/tx_church_rockfall.tga"
+  ],
+  "materials": [
+   "mt_church_rockfall"
+  ],
+  "textures": [
+   "tx_church_rockfall"
+  ]
+ },
+ {
+  "trap": "s_church_statue",
+  "files": [
+   "arts\\maps\\common\\trap\\s_church_statue\\mt_church_statue.eed3e0.ab",
+   "arts\\maps\\common\\trap\\s_church_statue\\s_church_statue.8f1d92.ab",
+   "arts\\maps\\common\\trap\\s_church_statue\\s_church_statuebroken.697fbc.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_church_statue/mt_church_statue.mat",
+   "dyn/arts/maps/common/trap/s_church_statue/s_church_statue.fbx",
+   "dyn/arts/maps/common/trap/s_church_statue/s_church_statuebroken.fbx",
+   "dyn/arts/maps/common/trap/s_church_statue/tx_church_statue.tga",
+   "dyn/arts/maps/common/trap/s_church_statue/tx_church_statue_e.tga"
+  ],
+  "materials": [
+   "mt_church_statue"
+  ],
+  "textures": [
+   "tx_church_statue",
+   "tx_church_statue_e"
+  ]
+ },
+ {
+  "trap": "s_dosshore_water",
+  "files": [
+   "arts\\maps\\common\\trap\\s_dosshore_water\\s_dosshore_water.36f798.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_dosshore_water/s_dosshore_water.fbx"
+  ],
+  "materials": [],
+  "textures": []
+ },
+ {
+  "trap": "s_lakegarden_turngear",
+  "files": [
+   "arts\\maps\\common\\trap\\s_lakegarden_turngear\\mt_trap_081_turngear.8eb403.ab",
+   "arts\\maps\\common\\trap\\s_lakegarden_turngear\\s_trap_080_garage.ed8c9e.ab",
+   "arts\\maps\\common\\trap\\s_lakegarden_turngear\\s_trap_081_turngear.4280cc.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_lakegarden_turngear/mt_trap_081_turngear.mat",
+   "dyn/arts/maps/common/trap/s_lakegarden_turngear/s_trap_080_garage.fbx",
+   "dyn/arts/maps/common/trap/s_lakegarden_turngear/s_trap_081_turngear.fbx",
+   "dyn/arts/maps/common/trap/s_lakegarden_turngear/tx_trap_081_turngear_d.tga",
+   "dyn/arts/maps/common/trap/s_lakegarden_turngear/tx_trap_081_turngear_e.tga"
+  ],
+  "materials": [
+   "mt_trap_081_turngear"
+  ],
+  "textures": [
+   "tx_trap_081_turngear_d",
+   "tx_trap_081_turngear_e"
+  ]
+ },
+ {
+  "trap": "s_latelan_arsenal",
+  "files": [
+   "arts\\maps\\common\\trap\\s_latelan_arsenal\\mt_latelan_trap.721beb.ab",
+   "arts\\maps\\common\\trap\\s_latelan_arsenal\\mt_latelan_trapt1.7435be.ab",
+   "arts\\maps\\common\\trap\\s_latelan_arsenal\\s_latelan_arsenal.ab6265.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_latelan_arsenal/mt_latelan_trap.mat",
+   "dyn/arts/maps/common/trap/s_latelan_arsenal/mt_latelan_trapt1.mat",
+   "dyn/arts/maps/common/trap/s_latelan_arsenal/s_latelan_arsenal.fbx",
+   "dyn/arts/maps/common/trap/s_latelan_arsenal/tx_latelan_trap.tga",
+   "dyn/arts/maps/common/trap/s_latelan_arsenal/tx_latelan_trapt1.tga"
+  ],
+  "materials": [
+   "mt_latelan_trap",
+   "mt_latelan_trapt1"
+  ],
+  "textures": [
+   "tx_latelan_trap",
+   "tx_latelan_trapt1"
+  ]
+ },
+ {
+  "trap": "s_light_pillar",
+  "files": [
+   "arts\\maps\\common\\trap\\s_light_pillar\\mt_light_pillar.5c28e2.ab",
+   "arts\\maps\\common\\trap\\s_light_pillar\\s_light_pillar.7bd587.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_light_pillar/mt_light_pillar.mat",
+   "dyn/arts/maps/common/trap/s_light_pillar/s_light_pillar.fbx",
+   "dyn/arts/maps/common/trap/s_light_pillar/tx_light_pillar_a.tga",
+   "dyn/arts/maps/common/trap/s_light_pillar/tx_light_pillar_e.tga"
+  ],
+  "materials": [
+   "mt_light_pillar"
+  ],
+  "textures": [
+   "tx_light_pillar_a",
+   "tx_light_pillar_e"
+  ]
+ },
+ {
+  "trap": "s_music_mirror",
+  "files": [
+   "arts\\maps\\common\\trap\\s_music_mirror\\mt_music_mirror.fa44c9.ab",
+   "arts\\maps\\common\\trap\\s_music_mirror\\s_music_begin.2982aa.ab",
+   "arts\\maps\\common\\trap\\s_music_mirror\\s_music_turn.a5c1de.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_music_mirror/mt_music_mirror.mat",
+   "dyn/arts/maps/common/trap/s_music_mirror/s_music_begin.fbx",
+   "dyn/arts/maps/common/trap/s_music_mirror/s_music_turn.fbx",
+   "dyn/arts/maps/common/trap/s_music_mirror/tx_music_mirror_a.tga",
+   "dyn/arts/maps/common/trap/s_music_mirror/tx_music_mirror_e.tga"
+  ],
+  "materials": [
+   "mt_music_mirror"
+  ],
+  "textures": [
+   "tx_music_mirror_a",
+   "tx_music_mirror_e"
+  ]
+ },
+ {
+  "trap": "s_spine_bonore",
+  "files": [
+   "arts\\maps\\common\\trap\\s_spine_bonore\\mt_trap_125_bonore.2e8df1.ab",
+   "arts\\maps\\common\\trap\\s_spine_bonore\\mt_trap_127_bldore.d2b4b1.ab",
+   "arts\\maps\\common\\trap\\s_spine_bonore\\trap_125_bonore.cbf985.ab",
+   "arts\\maps\\common\\trap\\s_spine_bonore\\trap_126_outset.87f013.ab",
+   "arts\\maps\\common\\trap\\s_spine_bonore\\trap_127_bldore.78aaf7.ab",
+   "arts\\maps\\common\\trap\\s_spine_bonore\\trap_127_bldore_destroy.a6f0d2.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_spine_bonore/mt_trap_125_bonore.mat",
+   "dyn/arts/maps/common/trap/s_spine_bonore/mt_trap_127_bldore.mat",
+   "dyn/arts/maps/common/trap/s_spine_bonore/trap_125_bonore.fbx",
+   "dyn/arts/maps/common/trap/s_spine_bonore/trap_126_outset.fbx",
+   "dyn/arts/maps/common/trap/s_spine_bonore/trap_127_bldore.fbx",
+   "dyn/arts/maps/common/trap/s_spine_bonore/trap_127_bldore_destroy.fbx",
+   "dyn/arts/maps/common/trap/s_spine_bonore/tx_trap_125_bonore_a.tga",
+   "dyn/arts/maps/common/trap/s_spine_bonore/tx_trap_125_bonore_e.tga",
+   "dyn/arts/maps/common/trap/s_spine_bonore/tx_trap_127_bldore_a.tga",
+   "dyn/arts/maps/common/trap/s_spine_bonore/tx_trap_127_bldore_e.tga"
+  ],
+  "materials": [
+   "mt_trap_125_bonore",
+   "mt_trap_127_bldore"
+  ],
+  "textures": [
+   "tx_trap_125_bonore_a",
+   "tx_trap_125_bonore_e",
+   "tx_trap_127_bldore_a",
+   "tx_trap_127_bldore_e"
+  ]
+ },
+ {
+  "trap": "s_survive_barrier",
+  "files": [
+   "arts\\maps\\common\\trap\\s_survive_barrier\\mt_survive_barrier.bd58ea.ab",
+   "arts\\maps\\common\\trap\\s_survive_barrier\\s_survive_barrier.8dfceb.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_survive_barrier/mt_survive_barrier.mat",
+   "dyn/arts/maps/common/trap/s_survive_barrier/s_survive_barrier.fbx",
+   "dyn/arts/maps/common/trap/s_survive_barrier/tx_survive_barrier_a.tga",
+   "dyn/arts/maps/common/trap/s_survive_barrier/tx_survive_barrier_e.tga"
+  ],
+  "materials": [
+   "mt_survive_barrier"
+  ],
+  "textures": [
+   "tx_survive_barrier_a",
+   "tx_survive_barrier_e"
+  ]
+ },
+ {
+  "trap": "s_survive_building",
+  "files": [
+   "arts\\maps\\common\\trap\\s_survive_building\\mt_survive_building.ecad41.ab",
+   "arts\\maps\\common\\trap\\s_survive_building\\s_survive_building.b7e776.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_survive_building/mt_survive_building.mat",
+   "dyn/arts/maps/common/trap/s_survive_building/s_survive_building.fbx",
+   "dyn/arts/maps/common/trap/s_survive_building/tx_survive_building.tga",
+   "dyn/arts/maps/common/trap/s_survive_building/tx_survive_building_e.tga"
+  ],
+  "materials": [
+   "mt_survive_building"
+  ],
+  "textures": [
+   "tx_survive_building",
+   "tx_survive_building_e"
+  ]
+ },
+ {
+  "trap": "s_survive_bush",
+  "files": [
+   "arts\\maps\\common\\trap\\s_survive_bush\\mt_survive_bush.0e19c7.ab",
+   "arts\\maps\\common\\trap\\s_survive_bush\\s_survive_bush.bec09f.ab",
+   "arts\\maps\\common\\trap\\s_survive_bush\\s_survive_bush_b.0cf249.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_survive_bush/mt_survive_bush.mat",
+   "dyn/arts/maps/common/trap/s_survive_bush/s_survive_bush.fbx",
+   "dyn/arts/maps/common/trap/s_survive_bush/s_survive_bush_b.fbx",
+   "dyn/arts/maps/common/trap/s_survive_bush/tx_survive_bush.tga"
+  ],
+  "materials": [
+   "mt_survive_bush"
+  ],
+  "textures": [
+   "tx_survive_bush"
+  ]
+ },
+ {
+  "trap": "s_survive_core",
+  "files": [
+   "arts\\maps\\common\\trap\\s_survive_core\\mt_survive_core.5f9e42.ab",
+   "arts\\maps\\common\\trap\\s_survive_core\\s_survive_core.9a1176.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_survive_core/mt_survive_core.mat",
+   "dyn/arts/maps/common/trap/s_survive_core/s_survive_core.fbx",
+   "dyn/arts/maps/common/trap/s_survive_core/tx_survive_core_d.tga",
+   "dyn/arts/maps/common/trap/s_survive_core/tx_survive_core_e.tga"
+  ],
+  "materials": [
+   "mt_survive_core"
+  ],
+  "textures": [
+   "tx_survive_core_d",
+   "tx_survive_core_e"
+  ]
+ },
+ {
+  "trap": "s_survive_escape",
+  "files": [
+   "arts\\maps\\common\\trap\\s_survive_escape\\mt_survive_escape.7bf5c0.ab",
+   "arts\\maps\\common\\trap\\s_survive_escape\\s_survive_escape.41c904.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_survive_escape/mt_survive_escape.mat",
+   "dyn/arts/maps/common/trap/s_survive_escape/s_survive_escape.fbx",
+   "dyn/arts/maps/common/trap/s_survive_escape/tx_survive_escape.tga"
+  ],
+  "materials": [
+   "mt_survive_escape"
+  ],
+  "textures": [
+   "tx_survive_escape"
+  ]
+ },
+ {
+  "trap": "s_survive_fortress",
+  "files": [
+   "arts\\maps\\common\\trap\\s_survive_fortress\\mt_survive_fortress.30d0da.ab",
+   "arts\\maps\\common\\trap\\s_survive_fortress\\s_survive_fortress.62425a.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_survive_fortress/mt_survive_fortress.mat",
+   "dyn/arts/maps/common/trap/s_survive_fortress/s_survive_fortress.fbx",
+   "dyn/arts/maps/common/trap/s_survive_fortress/tx_survive_fortress_d.tga",
+   "dyn/arts/maps/common/trap/s_survive_fortress/tx_survive_fortress_e.tga"
+  ],
+  "materials": [
+   "mt_survive_fortress"
+  ],
+  "textures": [
+   "tx_survive_fortress_d",
+   "tx_survive_fortress_e"
+  ]
+ },
+ {
+  "trap": "s_survive_goldmate",
+  "files": [
+   "arts\\maps\\common\\trap\\s_survive_goldmate\\mt_survive_goldmate.3bd9a2.ab",
+   "arts\\maps\\common\\trap\\s_survive_goldmate\\s_survive_goldmate.b82cf8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_survive_goldmate/mt_survive_goldmate.mat",
+   "dyn/arts/maps/common/trap/s_survive_goldmate/s_survive_goldmate.fbx",
+   "dyn/arts/maps/common/trap/s_survive_goldmate/tx_survive_goldmate.tga"
+  ],
+  "materials": [
+   "mt_survive_goldmate"
+  ],
+  "textures": [
+   "tx_survive_goldmate"
+  ]
+ },
+ {
+  "trap": "s_survive_gunturret",
+  "files": [
+   "arts\\maps\\common\\trap\\s_survive_gunturret\\mt_survive_gunturret.4a716f.ab",
+   "arts\\maps\\common\\trap\\s_survive_gunturret\\s_survive_gunturret.a0c7df.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_survive_gunturret/mt_survive_gunturret.mat",
+   "dyn/arts/maps/common/trap/s_survive_gunturret/s_survive_gunturret.fbx",
+   "dyn/arts/maps/common/trap/s_survive_gunturret/tx_survive_gunturret.tga"
+  ],
+  "materials": [
+   "mt_survive_gunturret"
+  ],
+  "textures": [
+   "tx_survive_gunturret"
+  ]
+ },
+ {
+  "trap": "s_survive_iron",
+  "files": [
+   "arts\\maps\\common\\trap\\s_survive_iron\\mt_survive_iron.2587a9.ab",
+   "arts\\maps\\common\\trap\\s_survive_iron\\mt_survive_iron_res.64378b.ab",
+   "arts\\maps\\common\\trap\\s_survive_iron\\s_survive_iron.1a88f0.ab",
+   "arts\\maps\\common\\trap\\s_survive_iron\\s_survive_iron_res.700b21.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_survive_iron/mt_survive_iron.mat",
+   "dyn/arts/maps/common/trap/s_survive_iron/mt_survive_iron_res.mat",
+   "dyn/arts/maps/common/trap/s_survive_iron/s_survive_iron.fbx",
+   "dyn/arts/maps/common/trap/s_survive_iron/s_survive_iron_res.fbx",
+   "dyn/arts/maps/common/trap/s_survive_iron/tx_survive_iron.tga",
+   "dyn/arts/maps/common/trap/s_survive_iron/tx_survive_iron_res.tga"
+  ],
+  "materials": [
+   "mt_survive_iron",
+   "mt_survive_iron_res"
+  ],
+  "textures": [
+   "tx_survive_iron",
+   "tx_survive_iron_res"
+  ]
+ },
+ {
+  "trap": "s_survive_mcv",
+  "files": [
+   "arts\\maps\\common\\trap\\s_survive_mcv\\mt_survive_mcv.d34b2a.ab",
+   "arts\\maps\\common\\trap\\s_survive_mcv\\s_survive_mcv.415a71.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_survive_mcv/mt_survive_mcv.mat",
+   "dyn/arts/maps/common/trap/s_survive_mcv/s_survive_mcv.fbx",
+   "dyn/arts/maps/common/trap/s_survive_mcv/tx_survive_mcv_d.tga",
+   "dyn/arts/maps/common/trap/s_survive_mcv/tx_survive_mcv_e.tga"
+  ],
+  "materials": [
+   "mt_survive_mcv"
+  ],
+  "textures": [
+   "tx_survive_mcv_d",
+   "tx_survive_mcv_e"
+  ]
+ },
+ {
+  "trap": "s_survive_plantation",
+  "files": [
+   "arts\\maps\\common\\trap\\s_survive_plantation\\mt_survive_plantation.107fac.ab",
+   "arts\\maps\\common\\trap\\s_survive_plantation\\s_survive_plantation.97d08a.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_survive_plantation/mt_survive_plantation.mat",
+   "dyn/arts/maps/common/trap/s_survive_plantation/s_survive_plantation.fbx",
+   "dyn/arts/maps/common/trap/s_survive_plantation/tx_survive_plantation.tga"
+  ],
+  "materials": [
+   "mt_survive_plantation"
+  ],
+  "textures": [
+   "tx_survive_plantation"
+  ]
+ },
+ {
+  "trap": "s_survive_quarry",
+  "files": [
+   "arts\\maps\\common\\trap\\s_survive_quarry\\mt_survive_quarry.959d17.ab",
+   "arts\\maps\\common\\trap\\s_survive_quarry\\mt_survive_quarry_res.755d84.ab",
+   "arts\\maps\\common\\trap\\s_survive_quarry\\s_survive_quarry.f80940.ab",
+   "arts\\maps\\common\\trap\\s_survive_quarry\\s_survive_quarry_res.f28c3e.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_survive_quarry/mt_survive_quarry.mat",
+   "dyn/arts/maps/common/trap/s_survive_quarry/mt_survive_quarry_res.mat",
+   "dyn/arts/maps/common/trap/s_survive_quarry/s_survive_quarry.fbx",
+   "dyn/arts/maps/common/trap/s_survive_quarry/s_survive_quarry_res.fbx",
+   "dyn/arts/maps/common/trap/s_survive_quarry/tx_survive_quarry.tga",
+   "dyn/arts/maps/common/trap/s_survive_quarry/tx_survive_quarry_res.tga"
+  ],
+  "materials": [
+   "mt_survive_quarry",
+   "mt_survive_quarry_res"
+  ],
+  "textures": [
+   "tx_survive_quarry",
+   "tx_survive_quarry_res"
+  ]
+ },
+ {
+  "trap": "s_survive_radar",
+  "files": [
+   "arts\\maps\\common\\trap\\s_survive_radar\\mt_survive_radar.ee5800.ab",
+   "arts\\maps\\common\\trap\\s_survive_radar\\s_survive_radar.dd29ff.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_survive_radar/mt_survive_radar.mat",
+   "dyn/arts/maps/common/trap/s_survive_radar/s_survive_radar.fbx",
+   "dyn/arts/maps/common/trap/s_survive_radar/tx_survive_rader_a.tga",
+   "dyn/arts/maps/common/trap/s_survive_radar/tx_survive_rader_e.tga"
+  ],
+  "materials": [
+   "mt_survive_radar"
+  ],
+  "textures": [
+   "tx_survive_rader_a",
+   "tx_survive_rader_e"
+  ]
+ },
+ {
+  "trap": "s_survive_relic",
+  "files": [
+   "arts\\maps\\common\\trap\\s_survive_relic\\mt_survive_relic.19fde3.ab",
+   "arts\\maps\\common\\trap\\s_survive_relic\\mt_survive_relic_2.6f376f.ab",
+   "arts\\maps\\common\\trap\\s_survive_relic\\s_survive_relic.0a2243.ab",
+   "arts\\maps\\common\\trap\\s_survive_relic\\s_survive_relic_2.6cd43a.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_survive_relic/mt_survive_relic.mat",
+   "dyn/arts/maps/common/trap/s_survive_relic/mt_survive_relic_2.mat",
+   "dyn/arts/maps/common/trap/s_survive_relic/s_survive_relic.fbx",
+   "dyn/arts/maps/common/trap/s_survive_relic/s_survive_relic_2.fbx",
+   "dyn/arts/maps/common/trap/s_survive_relic/tx_survive_relic.tga",
+   "dyn/arts/maps/common/trap/s_survive_relic/tx_survive_relic_2.tga"
+  ],
+  "materials": [
+   "mt_survive_relic",
+   "mt_survive_relic_2"
+  ],
+  "textures": [
+   "tx_survive_relic",
+   "tx_survive_relic_2"
+  ]
+ },
+ {
+  "trap": "s_survive_shaw",
+  "files": [
+   "arts\\maps\\common\\trap\\s_survive_shaw\\mt_survive_shaw.7d4685.ab",
+   "arts\\maps\\common\\trap\\s_survive_shaw\\mt_survive_shaw_res.0c19f6.ab",
+   "arts\\maps\\common\\trap\\s_survive_shaw\\s_survive_shaw.c76a08.ab",
+   "arts\\maps\\common\\trap\\s_survive_shaw\\s_survive_shaw_res.b7a71c.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_survive_shaw/mt_survive_shaw.mat",
+   "dyn/arts/maps/common/trap/s_survive_shaw/mt_survive_shaw_res.mat",
+   "dyn/arts/maps/common/trap/s_survive_shaw/s_survive_shaw.fbx",
+   "dyn/arts/maps/common/trap/s_survive_shaw/s_survive_shaw_res.fbx",
+   "dyn/arts/maps/common/trap/s_survive_shaw/tx_survive_shaw.tga",
+   "dyn/arts/maps/common/trap/s_survive_shaw/tx_survive_shaw_res.tga"
+  ],
+  "materials": [
+   "mt_survive_shaw",
+   "mt_survive_shaw_res"
+  ],
+  "textures": [
+   "tx_survive_shaw",
+   "tx_survive_shaw_res"
+  ]
+ },
+ {
+  "trap": "s_survive_sheild",
+  "files": [
+   "arts\\maps\\common\\trap\\s_survive_sheild\\mt_survive_sheild.8b2404.ab",
+   "arts\\maps\\common\\trap\\s_survive_sheild\\s_survive_sheild.1aff04.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_survive_sheild/mt_survive_sheild.mat",
+   "dyn/arts/maps/common/trap/s_survive_sheild/s_survive_sheild.fbx",
+   "dyn/arts/maps/common/trap/s_survive_sheild/tx_survive_sheild.tga"
+  ],
+  "materials": [
+   "mt_survive_sheild"
+  ],
+  "textures": [
+   "tx_survive_sheild"
+  ]
+ },
+ {
+  "trap": "s_survive_shieldhp",
+  "files": [
+   "arts\\maps\\common\\trap\\s_survive_shieldhp\\mt_survive_shieldhp.042f40.ab",
+   "arts\\maps\\common\\trap\\s_survive_shieldhp\\s_survive_shieldhp.67ccf2.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_survive_shieldhp/mt_survive_shieldhp.mat",
+   "dyn/arts/maps/common/trap/s_survive_shieldhp/s_survive_shieldhp.fbx",
+   "dyn/arts/maps/common/trap/s_survive_shieldhp/tx_survive_shieldhp_d.tga",
+   "dyn/arts/maps/common/trap/s_survive_shieldhp/tx_survive_shieldhp_e.tga"
+  ],
+  "materials": [
+   "mt_survive_shieldhp"
+  ],
+  "textures": [
+   "tx_survive_shieldhp_d",
+   "tx_survive_shieldhp_e"
+  ]
+ },
+ {
+  "trap": "s_survive_smi",
+  "files": [
+   "arts\\maps\\common\\trap\\s_survive_smi\\mt_survive_smi.e5327d.ab",
+   "arts\\maps\\common\\trap\\s_survive_smi\\s_survive_smi.316ebe.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_survive_smi/mt_survive_smi.mat",
+   "dyn/arts/maps/common/trap/s_survive_smi/s_survive_smi.fbx",
+   "dyn/arts/maps/common/trap/s_survive_smi/tx_survive_smi.tga",
+   "dyn/arts/maps/common/trap/s_survive_smi/tx_survive_smi_e.tga"
+  ],
+  "materials": [
+   "mt_survive_smi"
+  ],
+  "textures": [
+   "tx_survive_smi",
+   "tx_survive_smi_e"
+  ]
+ },
+ {
+  "trap": "s_survive_sunvalley",
+  "files": [
+   "arts\\maps\\common\\trap\\s_survive_sunvalley\\mt_survive_svi.ba975a.ab",
+   "arts\\maps\\common\\trap\\s_survive_sunvalley\\mt_survive_svii.fd7fbb.ab",
+   "arts\\maps\\common\\trap\\s_survive_sunvalley\\mt_survive_sviii.0afe12.ab",
+   "arts\\maps\\common\\trap\\s_survive_sunvalley\\s_survive_svi.8c0df7.ab",
+   "arts\\maps\\common\\trap\\s_survive_sunvalley\\s_survive_svii.9cf9cb.ab",
+   "arts\\maps\\common\\trap\\s_survive_sunvalley\\s_survive_sviii.34d93d.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_survive_sunvalley/mt_survive_svi.mat",
+   "dyn/arts/maps/common/trap/s_survive_sunvalley/mt_survive_svii.mat",
+   "dyn/arts/maps/common/trap/s_survive_sunvalley/mt_survive_sviii.mat",
+   "dyn/arts/maps/common/trap/s_survive_sunvalley/s_survive_svi.fbx",
+   "dyn/arts/maps/common/trap/s_survive_sunvalley/s_survive_svii.fbx",
+   "dyn/arts/maps/common/trap/s_survive_sunvalley/s_survive_sviii.fbx",
+   "dyn/arts/maps/common/trap/s_survive_sunvalley/tx_survive_svi_d.tga",
+   "dyn/arts/maps/common/trap/s_survive_sunvalley/tx_survive_svii_d.tga",
+   "dyn/arts/maps/common/trap/s_survive_sunvalley/tx_survive_sviii_d.tga"
+  ],
+  "materials": [
+   "mt_survive_svi",
+   "mt_survive_svii",
+   "mt_survive_sviii"
+  ],
+  "textures": [
+   "tx_survive_svi_d",
+   "tx_survive_svii_d",
+   "tx_survive_sviii_d"
+  ]
+ },
+ {
+  "trap": "s_survive_turret",
+  "files": [
+   "arts\\maps\\common\\trap\\s_survive_turret\\mt_survive_turret.a464ed.ab",
+   "arts\\maps\\common\\trap\\s_survive_turret\\s_survive_turret.c52dfa.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_survive_turret/mt_survive_turret.mat",
+   "dyn/arts/maps/common/trap/s_survive_turret/s_survive_turret.fbx",
+   "dyn/arts/maps/common/trap/s_survive_turret/tx_survive_turret.tga"
+  ],
+  "materials": [
+   "mt_survive_turret"
+  ],
+  "textures": [
+   "tx_survive_turret"
+  ]
+ },
+ {
+  "trap": "s_survive_wood",
+  "files": [
+   "arts\\maps\\common\\trap\\s_survive_wood\\mt_survive_wood.53f80d.ab",
+   "arts\\maps\\common\\trap\\s_survive_wood\\s_survive_wood.df0464.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_survive_wood/mt_survive_wood.mat",
+   "dyn/arts/maps/common/trap/s_survive_wood/s_survive_wood.fbx",
+   "dyn/arts/maps/common/trap/s_survive_wood/tx_survive_wood.tga"
+  ],
+  "materials": [
+   "mt_survive_wood"
+  ],
+  "textures": [
+   "tx_survive_wood"
+  ]
+ },
+ {
+  "trap": "s_survive_xiexie",
+  "files": [
+   "arts\\maps\\common\\trap\\s_survive_xiexie\\mt_survive_xiexie.20f8b7.ab",
+   "arts\\maps\\common\\trap\\s_survive_xiexie\\s_survive_xiexie.d92d91.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_survive_xiexie/mt_survive_xiexie.mat",
+   "dyn/arts/maps/common/trap/s_survive_xiexie/s_survive_xiexie.fbx",
+   "dyn/arts/maps/common/trap/s_survive_xiexie/tx_survive_xiexie_d.tga",
+   "dyn/arts/maps/common/trap/s_survive_xiexie/tx_survive_xiexie_e.tga"
+  ],
+  "materials": [
+   "mt_survive_xiexie"
+  ],
+  "textures": [
+   "tx_survive_xiexie_d",
+   "tx_survive_xiexie_e"
+  ]
+ },
+ {
+  "trap": "s_yumen_stonewall",
+  "files": [
+   "arts\\maps\\common\\trap\\s_yumen_stonewall\\mt_yumen_stonewall.f09740.ab",
+   "arts\\maps\\common\\trap\\s_yumen_stonewall\\s_yumen_stonewall.dcc77c.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/s_yumen_stonewall/mt_yumen_stonewall.mat",
+   "dyn/arts/maps/common/trap/s_yumen_stonewall/s_yumen_stonewall.fbx",
+   "dyn/arts/maps/common/trap/s_yumen_stonewall/tx_yumen_stonewall_d.tga"
+  ],
+  "materials": [
+   "mt_yumen_stonewall"
+  ],
+  "textures": [
+   "tx_yumen_stonewall_d"
+  ]
+ },
+ {
+  "trap": "skin_blower_map_blackforest",
+  "files": [
+   "arts\\maps\\common\\trap\\skin_blower_map_blackforest\\mt_sm_blower.3fc76a.ab",
+   "arts\\maps\\common\\trap\\skin_blower_map_blackforest\\trap_sm_blower.2132d4.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/skin_blower_map_blackforest/mt_sm_blower.mat",
+   "dyn/arts/maps/common/trap/skin_blower_map_blackforest/trap_sm_blower.fbx",
+   "dyn/arts/maps/common/trap/skin_blower_map_blackforest/tx_sm_blower.tga"
+  ],
+  "materials": [
+   "mt_sm_blower"
+  ],
+  "textures": [
+   "tx_sm_blower"
+  ]
+ },
+ {
+  "trap": "skin_shruin_default",
+  "files": [
+   "arts\\maps\\common\\trap\\skin_shruin_default\\mt_trap_skin_shruin_default.2470da.ab",
+   "arts\\maps\\common\\trap\\skin_shruin_default\\trap_skin_shruin_default.11ed81.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/skin_shruin_default/mt_trap_skin_shruin_default.mat",
+   "dyn/arts/maps/common/trap/skin_shruin_default/trap_skin_shruin_default.fbx",
+   "dyn/arts/maps/common/trap/skin_shruin_default/tx_trap_skin_shruin_default.tga"
+  ],
+  "materials": [
+   "mt_trap_skin_shruin_default"
+  ],
+  "textures": [
+   "tx_trap_skin_shruin_default"
+  ]
+ },
+ {
+  "trap": "token_10061_nasti_nstbld",
+  "files": [
+   "arts\\maps\\common\\trap\\token_10061_nasti_nstbld\\mt_token_10061_nasti_nstbld_1_01.894765.ab",
+   "arts\\maps\\common\\trap\\token_10061_nasti_nstbld\\mt_token_10061_nasti_nstbld_1_02.015e78.ab",
+   "arts\\maps\\common\\trap\\token_10061_nasti_nstbld\\mt_token_10061_nasti_nstbld_2_01.5e3566.ab",
+   "arts\\maps\\common\\trap\\token_10061_nasti_nstbld\\mt_token_10061_nasti_nstbld_2_02.e81c68.ab",
+   "arts\\maps\\common\\trap\\token_10061_nasti_nstbld\\token_10061_nasti_nstbld_1.f0a1b6.ab",
+   "arts\\maps\\common\\trap\\token_10061_nasti_nstbld\\token_10061_nasti_nstbld_2.db8e38.ab",
+   "arts\\maps\\common\\trap\\token_10061_nasti_nstbld\\tx_token_10061_nasti_nstbld_1_01.a08c6a.ab",
+   "arts\\maps\\common\\trap\\token_10061_nasti_nstbld\\tx_token_10061_nasti_nstbld_2_01.24d8c9.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/token_10061_nasti_nstbld/mt_token_10061_nasti_nstbld_1_01.mat",
+   "dyn/arts/maps/common/trap/token_10061_nasti_nstbld/mt_token_10061_nasti_nstbld_1_02.mat",
+   "dyn/arts/maps/common/trap/token_10061_nasti_nstbld/mt_token_10061_nasti_nstbld_2_01.mat",
+   "dyn/arts/maps/common/trap/token_10061_nasti_nstbld/mt_token_10061_nasti_nstbld_2_02.mat",
+   "dyn/arts/maps/common/trap/token_10061_nasti_nstbld/token_10061_nasti_nstbld_1.fbx",
+   "dyn/arts/maps/common/trap/token_10061_nasti_nstbld/token_10061_nasti_nstbld_2.fbx",
+   "dyn/arts/maps/common/trap/token_10061_nasti_nstbld/tx_token_10061_nasti_nstbld_1_01.tga",
+   "dyn/arts/maps/common/trap/token_10061_nasti_nstbld/tx_token_10061_nasti_nstbld_1_02.tga",
+   "dyn/arts/maps/common/trap/token_10061_nasti_nstbld/tx_token_10061_nasti_nstbld_2_01.tga",
+   "dyn/arts/maps/common/trap/token_10061_nasti_nstbld/tx_token_10061_nasti_nstbld_2_02.tga"
+  ],
+  "materials": [
+   "mt_token_10061_nasti_nstbld_1_01",
+   "mt_token_10061_nasti_nstbld_1_02",
+   "mt_token_10061_nasti_nstbld_2_01",
+   "mt_token_10061_nasti_nstbld_2_02"
+  ],
+  "textures": [
+   "tx_token_10061_nasti_nstbld_1_01",
+   "tx_token_10061_nasti_nstbld_1_02",
+   "tx_token_10061_nasti_nstbld_2_01",
+   "tx_token_10061_nasti_nstbld_2_02"
+  ]
+ },
+ {
+  "trap": "trap",
+  "files": [
+   "arts\\maps\\map_lm_center\\trap\\mt_crsbow.b40fe9.ab",
+   "arts\\maps\\map_lm_center\\trap\\trap_crsbow.154174.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/map_lm_center/trap/mt_crsbow.mat",
+   "dyn/arts/maps/map_lm_center/trap/trap_crsbow.fbx",
+   "dyn/arts/maps/map_lm_center/trap/tx_crsbow.tga"
+  ],
+  "materials": [
+   "mt_crsbow"
+  ],
+  "textures": [
+   "tx_crsbow"
+  ]
+ },
+ {
+  "trap": "trap_107_smpow",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_10.2837b0.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_107_smpow/mt_107_smpow.mat",
+   "dyn/arts/maps/common/trap/trap_107_smpow/trap_107_smpow.fbx",
+   "dyn/arts/maps/common/trap/trap_107_smpow/tx_107_smpow.tga"
+  ],
+  "materials": [
+   "mt_107_smpow"
+  ],
+  "textures": [
+   "tx_107_smpow"
+  ]
+ },
+ {
+  "trap": "trap_1100_acreddoor",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_110.1c6083.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1100_acreddoor/mt_trap_1100_acreddoor.mat",
+   "dyn/arts/maps/common/trap/trap_1100_acreddoor/trap_1100_acreddoor.fbx",
+   "dyn/arts/maps/common/trap/trap_1100_acreddoor/tx_trap_1100_acreddoor.tga"
+  ],
+  "materials": [
+   "mt_trap_1100_acreddoor"
+  ],
+  "textures": [
+   "tx_trap_1100_acreddoor"
+  ]
+ },
+ {
+  "trap": "trap_1101_acplane",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_110.1c6083.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1101_acplane/mt_trap_1101_acplane.mat",
+   "dyn/arts/maps/common/trap/trap_1101_acplane/trap_1101_acplane.fbx",
+   "dyn/arts/maps/common/trap/trap_1101_acplane/tx_trap_1101_acplane_d.tga",
+   "dyn/arts/maps/common/trap/trap_1101_acplane/tx_trap_1101_acplane_e.tga",
+   "dyn/arts/maps/common/trap/trap_1101_acplane/tx_trap_1101_acplane_m.tga",
+   "dyn/arts/maps/common/trap/trap_1101_acplane/tx_trap_1101_acplane_n.tga"
+  ],
+  "materials": [
+   "mt_trap_1101_acplane"
+  ],
+  "textures": [
+   "tx_trap_1101_acplane_d",
+   "tx_trap_1101_acplane_e",
+   "tx_trap_1101_acplane_m",
+   "tx_trap_1101_acplane_n"
+  ]
+ },
+ {
+  "trap": "trap_1104_aclasert",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_110.1c6083.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1104_aclasert/mt_trap_1104_aclasert.mat",
+   "dyn/arts/maps/common/trap/trap_1104_aclasert/trap_1104_aclasert.fbx",
+   "dyn/arts/maps/common/trap/trap_1104_aclasert/tx_trap_1104_aclasert.tga"
+  ],
+  "materials": [
+   "mt_trap_1104_aclasert"
+  ],
+  "textures": [
+   "tx_trap_1104_aclasert"
+  ]
+ },
+ {
+  "trap": "trap_1105_accrate",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_110.1c6083.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1105_accrate/mt_trap_1105_accrate.mat",
+   "dyn/arts/maps/common/trap/trap_1105_accrate/trap_1105_accrate.fbx",
+   "dyn/arts/maps/common/trap/trap_1105_accrate/tx_trap_1105_accrate.tga"
+  ],
+  "materials": [
+   "mt_trap_1105_accrate"
+  ],
+  "textures": [
+   "tx_trap_1105_accrate"
+  ]
+ },
+ {
+  "trap": "trap_1106_achplat",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_110.1c6083.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1106_achplat/mt_trap_1106_achplat.mat",
+   "dyn/arts/maps/common/trap/trap_1106_achplat/trap_1106_achplat.fbx",
+   "dyn/arts/maps/common/trap/trap_1106_achplat/tx_trap_1106_achplat.tga"
+  ],
+  "materials": [
+   "mt_trap_1106_achplat"
+  ],
+  "textures": [
+   "tx_trap_1106_achplat"
+  ]
+ },
+ {
+  "trap": "trap_124_eradio",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_12.88c511.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_124_eradio/mt_trap_124_eradio.mat",
+   "dyn/arts/maps/common/trap/trap_124_eradio/s_trap_124_eradio.fbx",
+   "dyn/arts/maps/common/trap/trap_124_eradio/tx_trap_124_eradio.tga",
+   "dyn/arts/maps/common/trap/trap_124_eradio/tx_trap_124_eradio_e.tga"
+  ],
+  "materials": [
+   "mt_trap_124_eradio"
+  ],
+  "textures": [
+   "tx_trap_124_eradio",
+   "tx_trap_124_eradio_e"
+  ]
+ },
+ {
+  "trap": "trap_128_toolore",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_12.88c511.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_128_toolore/mt_trap_128_toolore.mat",
+   "dyn/arts/maps/common/trap/trap_128_toolore/trap_128_toolore.fbx",
+   "dyn/arts/maps/common/trap/trap_128_toolore/tx_curse_device.tga"
+  ],
+  "materials": [
+   "mt_trap_128_toolore"
+  ],
+  "textures": [
+   "tx_curse_device"
+  ]
+ },
+ {
+  "trap": "trap_129_tooltower",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_12.88c511.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_129_tooltower/mt_trap_129_tooltower.mat",
+   "dyn/arts/maps/common/trap/trap_129_tooltower/tx_trap_129_tooltower.tga"
+  ],
+  "materials": [
+   "mt_trap_129_tooltower"
+  ],
+  "textures": [
+   "tx_trap_129_tooltower"
+  ]
+ },
+ {
+  "trap": "trap_130_tooltree",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_13.3bf772.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_130_tooltree/mt_trap_130_tooltree.mat",
+   "dyn/arts/maps/common/trap/trap_130_tooltree/trap_130_tooltree.fbx",
+   "dyn/arts/maps/common/trap/trap_130_tooltree/tx_trap_130_tooltree.tga"
+  ],
+  "materials": [
+   "mt_trap_130_tooltree"
+  ],
+  "textures": [
+   "tx_trap_130_tooltree"
+  ]
+ },
+ {
+  "trap": "trap_133_toolgarage",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_13.3bf772.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_133_toolgarage/mt_trap_133_toolgarage.mat",
+   "dyn/arts/maps/common/trap/trap_133_toolgarage/trap_133_toolgarage.fbx",
+   "dyn/arts/maps/common/trap/trap_133_toolgarage/tx_trap_081_turngear_e.tga",
+   "dyn/arts/maps/common/trap/trap_133_toolgarage/tx_trap_133_toolgarage.tga"
+  ],
+  "materials": [
+   "mt_trap_133_toolgarage"
+  ],
+  "textures": [
+   "tx_trap_081_turngear_e",
+   "tx_trap_133_toolgarage"
+  ]
+ },
+ {
+  "trap": "trap_134_condtr",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_13.3bf772.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_134_condtr/mt_134_condtr.mat",
+   "dyn/arts/maps/common/trap/trap_134_condtr/trap_134_condtr.fbx",
+   "dyn/arts/maps/common/trap/trap_134_condtr/tx_134_condtr.tga"
+  ],
+  "materials": [
+   "mt_134_condtr"
+  ],
+  "textures": [
+   "tx_134_condtr"
+  ]
+ },
+ {
+  "trap": "trap_135_portlent",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_13.3bf772.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_135_portlent/mt_135_portlent.mat",
+   "dyn/arts/maps/common/trap/trap_135_portlent/trap_135_portlent.fbx",
+   "dyn/arts/maps/common/trap/trap_135_portlent/tx_135_portlent.tga",
+   "dyn/arts/maps/common/trap/trap_135_portlent/tx_135_portlent_e.tga"
+  ],
+  "materials": [
+   "mt_135_portlent"
+  ],
+  "textures": [
+   "tx_135_portlent",
+   "tx_135_portlent_e"
+  ]
+ },
+ {
+  "trap": "trap_137_winfire",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_13.3bf772.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_137_winfire/mt_trap_137_winfire.mat",
+   "dyn/arts/maps/common/trap/trap_137_winfire/mt_trap_137_winfire_turnoff.mat",
+   "dyn/arts/maps/common/trap/trap_137_winfire/trap_137_winfire.fbx",
+   "dyn/arts/maps/common/trap/trap_137_winfire/tx_trap_137_winfire_d.tga",
+   "dyn/arts/maps/common/trap/trap_137_winfire/tx_trap_137_winfire_e.tga"
+  ],
+  "materials": [
+   "mt_trap_137_winfire",
+   "mt_trap_137_winfire_turnoff"
+  ],
+  "textures": [
+   "tx_trap_137_winfire_d",
+   "tx_trap_137_winfire_e"
+  ]
+ },
+ {
+  "trap": "trap_139_dhtl",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_13.3bf772.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_139_dhtl/mt_trap_139_dhtl.mat",
+   "dyn/arts/maps/common/trap/trap_139_dhtl/trap_139_dhtl.fbx",
+   "dyn/arts/maps/common/trap/trap_139_dhtl/tx_trap_139_dhtl.tga",
+   "dyn/arts/maps/common/trap/trap_139_dhtl/tx_trap_139_dhtl_e.tga"
+  ],
+  "materials": [
+   "mt_trap_139_dhtl"
+  ],
+  "textures": [
+   "tx_trap_139_dhtl",
+   "tx_trap_139_dhtl_e"
+  ]
+ },
+ {
+  "trap": "trap_140_dhsb",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_14.87bc01.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_140_dhsb/mt_trap_140_dhsb.mat",
+   "dyn/arts/maps/common/trap/trap_140_dhsb/trap_140_dhsb.fbx",
+   "dyn/arts/maps/common/trap/trap_140_dhsb/tx_trap_140_dhsb.tga",
+   "dyn/arts/maps/common/trap/trap_140_dhsb/tx_trap_140_dhsb_e.tga"
+  ],
+  "materials": [
+   "mt_trap_140_dhsb"
+  ],
+  "textures": [
+   "tx_trap_140_dhsb",
+   "tx_trap_140_dhsb_e"
+  ]
+ },
+ {
+  "trap": "trap_141_sheltr",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_14.87bc01.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_141_sheltr/mt_rwall1.mat",
+   "dyn/arts/maps/common/trap/trap_141_sheltr/mt_rwall2.mat",
+   "dyn/arts/maps/common/trap/trap_141_sheltr/trap_141_sheltr.fbx",
+   "dyn/arts/maps/common/trap/trap_141_sheltr/trap_141_sheltr2.fbx",
+   "dyn/arts/maps/common/trap/trap_141_sheltr/tx_rwall1.tga",
+   "dyn/arts/maps/common/trap/trap_141_sheltr/tx_rwall2.tga"
+  ],
+  "materials": [
+   "mt_rwall1",
+   "mt_rwall2"
+  ],
+  "textures": [
+   "tx_rwall1",
+   "tx_rwall2"
+  ]
+ },
+ {
+  "trap": "trap_142_barrel",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_14.87bc01.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_142_barrel/mt_trap_142_barrel.mat",
+   "dyn/arts/maps/common/trap/trap_142_barrel/trap_142_barrel.fbx",
+   "dyn/arts/maps/common/trap/trap_142_barrel/tx_trap_142_barrel.tga",
+   "dyn/arts/maps/common/trap/trap_142_barrel/tx_trap_142_barrel_e.tga"
+  ],
+  "materials": [
+   "mt_trap_142_barrel"
+  ],
+  "textures": [
+   "tx_trap_142_barrel",
+   "tx_trap_142_barrel_e"
+  ]
+ },
+ {
+  "trap": "trap_147_spblls",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_14.87bc01.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_147_spblls/mt_trap_147_spblls.mat",
+   "dyn/arts/maps/common/trap/trap_147_spblls/trap_147_spblls.fbx",
+   "dyn/arts/maps/common/trap/trap_147_spblls/tx_trap_147_spblls_a.tga",
+   "dyn/arts/maps/common/trap/trap_147_spblls/tx_trap_147_spblls_e.tga"
+  ],
+  "materials": [
+   "mt_trap_147_spblls"
+  ],
+  "textures": [
+   "tx_trap_147_spblls_a",
+   "tx_trap_147_spblls_e"
+  ]
+ },
+ {
+  "trap": "trap_148_amblls",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_14.87bc01.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_148_amblls/mt_148_amblls.mat",
+   "dyn/arts/maps/common/trap/trap_148_amblls/trap_148_amblls.fbx",
+   "dyn/arts/maps/common/trap/trap_148_amblls/tx_148_amblls.tga"
+  ],
+  "materials": [
+   "mt_148_amblls"
+  ],
+  "textures": [
+   "tx_148_amblls"
+  ]
+ },
+ {
+  "trap": "trap_1500_lhgras",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_150.6ec63e.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1500_lhgras/mt_trap_1500_lhgras.mat",
+   "dyn/arts/maps/common/trap/trap_1500_lhgras/trap_1500_lhgras.fbx",
+   "dyn/arts/maps/common/trap/trap_1500_lhgras/tx_trap_1500_lhgras.tga"
+  ],
+  "materials": [
+   "mt_trap_1500_lhgras"
+  ],
+  "textures": [
+   "tx_trap_1500_lhgras"
+  ]
+ },
+ {
+  "trap": "trap_1501_lhpark",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_150.6ec63e.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1501_lhpark/mt_trap_1501_lhpark.mat",
+   "dyn/arts/maps/common/trap/trap_1501_lhpark/trap_1501_lhpark.fbx",
+   "dyn/arts/maps/common/trap/trap_1501_lhpark/tx_trap_1501_lhpark.tga"
+  ],
+  "materials": [
+   "mt_trap_1501_lhpark"
+  ],
+  "textures": [
+   "tx_trap_1501_lhpark"
+  ]
+ },
+ {
+  "trap": "trap_1502_lhrock",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_150.6ec63e.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1502_lhrock/mt_trap_1502_lhrock.mat",
+   "dyn/arts/maps/common/trap/trap_1502_lhrock/trap_1502_lhrock.fbx",
+   "dyn/arts/maps/common/trap/trap_1502_lhrock/tx_trap_1502_lhrock.tga"
+  ],
+  "materials": [
+   "mt_trap_1502_lhrock"
+  ],
+  "textures": [
+   "tx_trap_1502_lhrock"
+  ]
+ },
+ {
+  "trap": "trap_1503_lhshan",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_150.6ec63e.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1503_lhshan/mt_trap_1503_lhshan.mat",
+   "dyn/arts/maps/common/trap/trap_1503_lhshan/trap_1503_lhshan.fbx",
+   "dyn/arts/maps/common/trap/trap_1503_lhshan/tx_trap_1503_lhshan.tga"
+  ],
+  "materials": [
+   "mt_trap_1503_lhshan"
+  ],
+  "textures": [
+   "tx_trap_1503_lhshan"
+  ]
+ },
+ {
+  "trap": "trap_1504_lhtree",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_150.6ec63e.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1504_lhtree/mt_trap_1504_lhtree.mat",
+   "dyn/arts/maps/common/trap/trap_1504_lhtree/trap_1504_lhtree.fbx",
+   "dyn/arts/maps/common/trap/trap_1504_lhtree/tx_trap_1504_lhtree.tga"
+  ],
+  "materials": [
+   "mt_trap_1504_lhtree"
+  ],
+  "textures": [
+   "tx_trap_1504_lhtree"
+  ]
+ },
+ {
+  "trap": "trap_1505_lhfrst",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_150.6ec63e.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1505_lhfrst/mt_trap_1505_lhfrst.mat",
+   "dyn/arts/maps/common/trap/trap_1505_lhfrst/trap_1505_lhfrst.fbx",
+   "dyn/arts/maps/common/trap/trap_1505_lhfrst/trap_1505_lhfrst_h.fbx",
+   "dyn/arts/maps/common/trap/trap_1505_lhfrst/tx_trap_1505_lhfrst.tga"
+  ],
+  "materials": [
+   "mt_trap_1505_lhfrst"
+  ],
+  "textures": [
+   "tx_trap_1505_lhfrst"
+  ]
+ },
+ {
+  "trap": "trap_1506_lhhe",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_150.6ec63e.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1506_lhhe/mt_trap_1506_lhhe.mat",
+   "dyn/arts/maps/common/trap/trap_1506_lhhe/mt_trap_1506_lhhe_water01.mat",
+   "dyn/arts/maps/common/trap/trap_1506_lhhe/mt_trap_1506_lhhe_water02.mat",
+   "dyn/arts/maps/common/trap/trap_1506_lhhe/trap_1506_lhhe_part1.fbx",
+   "dyn/arts/maps/common/trap/trap_1506_lhhe/trap_1506_lhhe_part2.fbx",
+   "dyn/arts/maps/common/trap/trap_1506_lhhe/trap_1506_lhhe_part3.fbx",
+   "dyn/arts/maps/common/trap/trap_1506_lhhe/trap_1506_lhhe_part4.fbx",
+   "dyn/arts/maps/common/trap/trap_1506_lhhe/trap_1506_lhhe_part5.fbx",
+   "dyn/arts/maps/common/trap/trap_1506_lhhe/trap_1506_lhhe_part6.fbx",
+   "dyn/arts/maps/common/trap/trap_1506_lhhe/tx_trap_1506_lhhe_d.tga",
+   "dyn/arts/maps/common/trap/trap_1506_lhhe/tx_trap_1506_lhhe_e.tga",
+   "dyn/arts/maps/common/trap/trap_1506_lhhe/tx_trap_1506_lhhe_m.tga",
+   "dyn/arts/maps/common/trap/trap_1506_lhhe/tx_trap_1506_lhhe_n.tga"
+  ],
+  "materials": [
+   "mt_trap_1506_lhhe",
+   "mt_trap_1506_lhhe_water01",
+   "mt_trap_1506_lhhe_water02"
+  ],
+  "textures": [
+   "tx_trap_1506_lhhe_d",
+   "tx_trap_1506_lhhe_e",
+   "tx_trap_1506_lhhe_m",
+   "tx_trap_1506_lhhe_n"
+  ]
+ },
+ {
+  "trap": "trap_1507_lhukmi",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_150.6ec63e.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1507_lhukmi/mt_trap_1507_lhukmi.mat",
+   "dyn/arts/maps/common/trap/trap_1507_lhukmi/trap_1507_lhukmi.fbx",
+   "dyn/arts/maps/common/trap/trap_1507_lhukmi/tx_trap_1507_lhukmi.tga",
+   "dyn/arts/maps/common/trap/trap_1507_lhukmi/tx_trap_1507_lhukmi_e.tga"
+  ],
+  "materials": [
+   "mt_trap_1507_lhukmi"
+  ],
+  "textures": [
+   "tx_trap_1507_lhukmi",
+   "tx_trap_1507_lhukmi_e"
+  ]
+ },
+ {
+  "trap": "trap_1508_lhmine",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_150.6ec63e.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1508_lhmine/mt_trap_1508_lhmine.mat",
+   "dyn/arts/maps/common/trap/trap_1508_lhmine/trap_1508_lhmine.fbx",
+   "dyn/arts/maps/common/trap/trap_1508_lhmine/tx_trap_1508_lhmine.tga",
+   "dyn/arts/maps/common/trap/trap_1508_lhmine/tx_trap_1508_lhmine_e.tga"
+  ],
+  "materials": [
+   "mt_trap_1508_lhmine"
+  ],
+  "textures": [
+   "tx_trap_1508_lhmine",
+   "tx_trap_1508_lhmine_e"
+  ]
+ },
+ {
+  "trap": "trap_150_muwall",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_15.614e2c.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_150_muwall/mt_150_muwall.mat",
+   "dyn/arts/maps/common/trap/trap_150_muwall/trap_150_muwall.fbx",
+   "dyn/arts/maps/common/trap/trap_150_muwall/tx_150_muwall_a.tga"
+  ],
+  "materials": [
+   "mt_150_muwall"
+  ],
+  "textures": [
+   "tx_150_muwall_a"
+  ]
+ },
+ {
+  "trap": "trap_1510_lhplt",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_151.2ec5d3.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1510_lhplt/mt_trap_1510_lhplt.mat",
+   "dyn/arts/maps/common/trap/trap_1510_lhplt/trap_1510_lhplt.fbx",
+   "dyn/arts/maps/common/trap/trap_1510_lhplt/tx_trap_1510_lhplt.tga",
+   "dyn/arts/maps/common/trap/trap_1510_lhplt/tx_trap_1510_lhplt_e.tga"
+  ],
+  "materials": [
+   "mt_trap_1510_lhplt"
+  ],
+  "textures": [
+   "tx_trap_1510_lhplt",
+   "tx_trap_1510_lhplt_e"
+  ]
+ },
+ {
+  "trap": "trap_1511_lhfac",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_151.2ec5d3.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1511_lhfac/mt_trap_1511_lhfac.mat",
+   "dyn/arts/maps/common/trap/trap_1511_lhfac/trap_1511_lhfac.fbx",
+   "dyn/arts/maps/common/trap/trap_1511_lhfac/tx_trap_1511_lhfac.tga",
+   "dyn/arts/maps/common/trap/trap_1511_lhfac/tx_trap_1511_lhfac_e.tga"
+  ],
+  "materials": [
+   "mt_trap_1511_lhfac"
+  ],
+  "textures": [
+   "tx_trap_1511_lhfac",
+   "tx_trap_1511_lhfac_e"
+  ]
+ },
+ {
+  "trap": "trap_1512_lhfarm",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_151.2ec5d3.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1512_lhfarm/mt_trap_1512_lhfarm.mat",
+   "dyn/arts/maps/common/trap/trap_1512_lhfarm/trap_1512_lhfarm.fbx",
+   "dyn/arts/maps/common/trap/trap_1512_lhfarm/tx_trap_1512_lhfarm.tga",
+   "dyn/arts/maps/common/trap/trap_1512_lhfarm/tx_trap_1512_lhfarm_e.tga"
+  ],
+  "materials": [
+   "mt_trap_1512_lhfarm"
+  ],
+  "textures": [
+   "tx_trap_1512_lhfarm",
+   "tx_trap_1512_lhfarm_e"
+  ]
+ },
+ {
+  "trap": "trap_1513_lhshop",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_151.2ec5d3.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1513_lhshop/mt_trap_1513_lhshop.mat",
+   "dyn/arts/maps/common/trap/trap_1513_lhshop/trap_1513_lhshop.fbx",
+   "dyn/arts/maps/common/trap/trap_1513_lhshop/tx_trap_1513_lhshop.tga",
+   "dyn/arts/maps/common/trap/trap_1513_lhshop/tx_trap_1513_lhshop_e.tga",
+   "dyn/arts/maps/common/trap/trap_1513_lhshop/tx_trap_1513_lhshop_n.tga",
+   "dyn/arts/maps/common/trap/trap_1513_lhshop/tx_trap_1513_lhtown_m.tga"
+  ],
+  "materials": [
+   "mt_trap_1513_lhshop"
+  ],
+  "textures": [
+   "tx_trap_1513_lhshop",
+   "tx_trap_1513_lhshop_e",
+   "tx_trap_1513_lhshop_n",
+   "tx_trap_1513_lhtown_m"
+  ]
+ },
+ {
+  "trap": "trap_1514_lhpad",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_151.2ec5d3.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1514_lhpad/mt_trap_1514_lhpad.mat",
+   "dyn/arts/maps/common/trap/trap_1514_lhpad/trap_1514_lhpad.fbx",
+   "dyn/arts/maps/common/trap/trap_1514_lhpad/tx_trap_1514_lhpad_d.tga",
+   "dyn/arts/maps/common/trap/trap_1514_lhpad/tx_trap_1514_lhpad_m.tga",
+   "dyn/arts/maps/common/trap/trap_1514_lhpad/tx_trap_1514_lhpad_n.tga"
+  ],
+  "materials": [
+   "mt_trap_1514_lhpad"
+  ],
+  "textures": [
+   "tx_trap_1514_lhpad_d",
+   "tx_trap_1514_lhpad_m",
+   "tx_trap_1514_lhpad_n"
+  ]
+ },
+ {
+  "trap": "trap_1515_lhfacp",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_151.2ec5d3.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1515_lhfacp/mt_trap_1515_lhfacp.mat",
+   "dyn/arts/maps/common/trap/trap_1515_lhfacp/trap_1515_lhfacp.fbx",
+   "dyn/arts/maps/common/trap/trap_1515_lhfacp/tx_trap_1515_lhfacp.tga",
+   "dyn/arts/maps/common/trap/trap_1515_lhfacp/tx_trap_1515_lhfacp_e.tga"
+  ],
+  "materials": [
+   "mt_trap_1515_lhfacp"
+  ],
+  "textures": [
+   "tx_trap_1515_lhfacp",
+   "tx_trap_1515_lhfacp_e"
+  ]
+ },
+ {
+  "trap": "trap_1516_lhnat",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_151.2ec5d3.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1516_lhnat/mt_trap_1516_lhnat.mat",
+   "dyn/arts/maps/common/trap/trap_1516_lhnat/trap_1516_lhnat.fbx",
+   "dyn/arts/maps/common/trap/trap_1516_lhnat/tx_trap_1516_lhnat.tga",
+   "dyn/arts/maps/common/trap/trap_1516_lhnat/tx_trap_1516_lhnat_e.tga"
+  ],
+  "materials": [
+   "mt_trap_1516_lhnat"
+  ],
+  "textures": [
+   "tx_trap_1516_lhnat",
+   "tx_trap_1516_lhnat_e"
+  ]
+ },
+ {
+  "trap": "trap_1517_lhcol",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_151.2ec5d3.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1517_lhcol/mt_trap_1517_lhcol.mat",
+   "dyn/arts/maps/common/trap/trap_1517_lhcol/trap_1517_lhcol.fbx",
+   "dyn/arts/maps/common/trap/trap_1517_lhcol/tx_trap_1517_lhcol_a.tga",
+   "dyn/arts/maps/common/trap/trap_1517_lhcol/tx_trap_1517_lhcol_e.tga"
+  ],
+  "materials": [
+   "mt_trap_1517_lhcol"
+  ],
+  "textures": [
+   "tx_trap_1517_lhcol_a",
+   "tx_trap_1517_lhcol_e"
+  ]
+ },
+ {
+  "trap": "trap_151_muruinw",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_15.614e2c.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_151_muruinw/mt_151_muruinw.mat",
+   "dyn/arts/maps/common/trap/trap_151_muruinw/trap_151_muruinw.fbx",
+   "dyn/arts/maps/common/trap/trap_151_muruinw/tx_151_muruinw_a.tga",
+   "dyn/arts/maps/common/trap/trap_151_muruinw/tx_151_muruinw_e.tga"
+  ],
+  "materials": [
+   "mt_151_muruinw"
+  ],
+  "textures": [
+   "tx_151_muruinw_a",
+   "tx_151_muruinw_e"
+  ]
+ },
+ {
+  "trap": "trap_1520_lhcolb",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_152.86adb6.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1520_lhcolb/mt_trap_1520_lhcolb.mat",
+   "dyn/arts/maps/common/trap/trap_1520_lhcolb/trap_1520_lhcolb.fbx",
+   "dyn/arts/maps/common/trap/trap_1520_lhcolb/tx_trap_1520_lhcolb_a.tga",
+   "dyn/arts/maps/common/trap/trap_1520_lhcolb/tx_trap_1520_lhcolb_e.tga"
+  ],
+  "materials": [
+   "mt_trap_1520_lhcolb"
+  ],
+  "textures": [
+   "tx_trap_1520_lhcolb_a",
+   "tx_trap_1520_lhcolb_e"
+  ]
+ },
+ {
+  "trap": "trap_1521_lhmagd",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_152.86adb6.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1521_lhmagd/mt_trap_1521_lhmagd.mat",
+   "dyn/arts/maps/common/trap/trap_1521_lhmagd/trap_1521_lhmagd.fbx",
+   "dyn/arts/maps/common/trap/trap_1521_lhmagd/tx_trap_1521_lhmagd.tga"
+  ],
+  "materials": [
+   "mt_trap_1521_lhmagd"
+  ],
+  "textures": [
+   "tx_trap_1521_lhmagd"
+  ]
+ },
+ {
+  "trap": "trap_1522_lhvlg",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_152.86adb6.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1522_lhvlg/mt_trap_1522_lhvlg.mat",
+   "dyn/arts/maps/common/trap/trap_1522_lhvlg/trap_1522_lhvlg.fbx",
+   "dyn/arts/maps/common/trap/trap_1522_lhvlg/tx_trap_1522_lhvlg_d.tga",
+   "dyn/arts/maps/common/trap/trap_1522_lhvlg/tx_trap_1522_lhvlg_e.tga",
+   "dyn/arts/maps/common/trap/trap_1522_lhvlg/tx_trap_1522_lhvlg_m.tga",
+   "dyn/arts/maps/common/trap/trap_1522_lhvlg/tx_trap_1522_lhvlg_n.tga"
+  ],
+  "materials": [
+   "mt_trap_1522_lhvlg"
+  ],
+  "textures": [
+   "tx_trap_1522_lhvlg_d",
+   "tx_trap_1522_lhvlg_e",
+   "tx_trap_1522_lhvlg_m",
+   "tx_trap_1522_lhvlg_n"
+  ]
+ },
+ {
+  "trap": "trap_1523_lhtown",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_152.86adb6.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1523_lhtown/mt_trap_1523_lhtown.mat",
+   "dyn/arts/maps/common/trap/trap_1523_lhtown/trap_1523_lhtown.fbx",
+   "dyn/arts/maps/common/trap/trap_1523_lhtown/tx_trap_1523_lhtown.tga",
+   "dyn/arts/maps/common/trap/trap_1523_lhtown/tx_trap_1523_lhtown_e.tga",
+   "dyn/arts/maps/common/trap/trap_1523_lhtown/tx_trap_1523_lhtown_m.tga",
+   "dyn/arts/maps/common/trap/trap_1523_lhtown/tx_trap_1523_lhtown_n.tga"
+  ],
+  "materials": [
+   "mt_trap_1523_lhtown"
+  ],
+  "textures": [
+   "tx_trap_1523_lhtown",
+   "tx_trap_1523_lhtown_e",
+   "tx_trap_1523_lhtown_m",
+   "tx_trap_1523_lhtown_n"
+  ]
+ },
+ {
+  "trap": "trap_1524_lhport",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_152.86adb6.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1524_lhport/mt_trap_1524_lhport.mat",
+   "dyn/arts/maps/common/trap/trap_1524_lhport/trap_1524_lhport.fbx",
+   "dyn/arts/maps/common/trap/trap_1524_lhport/tx_trap_1524_lhport.tga",
+   "dyn/arts/maps/common/trap/trap_1524_lhport/tx_trap_1524_lhport_e.tga"
+  ],
+  "materials": [
+   "mt_trap_1524_lhport"
+  ],
+  "textures": [
+   "tx_trap_1524_lhport",
+   "tx_trap_1524_lhport_e"
+  ]
+ },
+ {
+  "trap": "trap_1527_lhtwer",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_152.86adb6.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1527_lhtwer/mt_trap_1527_lhtwer.mat",
+   "dyn/arts/maps/common/trap/trap_1527_lhtwer/trap_1527_lhtwer.fbx",
+   "dyn/arts/maps/common/trap/trap_1527_lhtwer/tx_trap_1527_lhtwer.tga"
+  ],
+  "materials": [
+   "mt_trap_1527_lhtwer"
+  ],
+  "textures": [
+   "tx_trap_1527_lhtwer"
+  ]
+ },
+ {
+  "trap": "trap_1528_lhruin",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_152.86adb6.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1528_lhruin/mt_trap_1528_lhruin.mat",
+   "dyn/arts/maps/common/trap/trap_1528_lhruin/trap_1528_lhruin.fbx",
+   "dyn/arts/maps/common/trap/trap_1528_lhruin/tx_trap_1528_lhruin.tga"
+  ],
+  "materials": [
+   "mt_trap_1528_lhruin"
+  ],
+  "textures": [
+   "tx_trap_1528_lhruin"
+  ]
+ },
+ {
+  "trap": "trap_1529_lhsht",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_152.86adb6.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1529_lhsht/mt_trap_1529_lhsht.mat",
+   "dyn/arts/maps/common/trap/trap_1529_lhsht/trap_1529_lhsht.fbx",
+   "dyn/arts/maps/common/trap/trap_1529_lhsht/txtrap_1529_lhsht.tga"
+  ],
+  "materials": [
+   "mt_trap_1529_lhsht"
+  ],
+  "textures": [
+   "txtrap_1529_lhsht"
+  ]
+ },
+ {
+  "trap": "trap_152_muruino",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_15.614e2c.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_152_muruino/mt_152_muruino.mat",
+   "dyn/arts/maps/common/trap/trap_152_muruino/trap_152_muruino.fbx",
+   "dyn/arts/maps/common/trap/trap_152_muruino/tx_152_muruino_a.tga",
+   "dyn/arts/maps/common/trap/trap_152_muruino/tx_152_muruino_e.tga"
+  ],
+  "materials": [
+   "mt_152_muruino"
+  ],
+  "textures": [
+   "tx_152_muruino_a",
+   "tx_152_muruino_e"
+  ]
+ },
+ {
+  "trap": "trap_1537_lhside",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_153.2879c8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1537_lhside/mt_trap_1537_lhside.mat",
+   "dyn/arts/maps/common/trap/trap_1537_lhside/trap_1537_lhside.fbx",
+   "dyn/arts/maps/common/trap/trap_1537_lhside/tx_trap_1537_lhside_e.tga"
+  ],
+  "materials": [
+   "mt_trap_1537_lhside"
+  ],
+  "textures": [
+   "tx_trap_1537_lhside_e"
+  ]
+ },
+ {
+  "trap": "trap_1538_lhblod",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_153.2879c8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1538_lhblod/mt_trap_1538_lhblod.mat",
+   "dyn/arts/maps/common/trap/trap_1538_lhblod/trap_1538_lhblod.fbx",
+   "dyn/arts/maps/common/trap/trap_1538_lhblod/tx_trap_1538_lhblod.tga",
+   "dyn/arts/maps/common/trap/trap_1538_lhblod/tx_trap_1538_lhblod_e.tga"
+  ],
+  "materials": [
+   "mt_trap_1538_lhblod"
+  ],
+  "textures": [
+   "tx_trap_1538_lhblod",
+   "tx_trap_1538_lhblod_e"
+  ]
+ },
+ {
+  "trap": "trap_1540_lhpad2",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_154.a2b96d.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_1540_lhpad2/mt_trap_1540_lhpad2.mat",
+   "dyn/arts/maps/common/trap/trap_1540_lhpad2/trap_1540_lhpad2.fbx",
+   "dyn/arts/maps/common/trap/trap_1540_lhpad2/trap_1540_lhpad2_h.fbx",
+   "dyn/arts/maps/common/trap/trap_1540_lhpad2/tx_trap_1540_lhpad2_d.tga",
+   "dyn/arts/maps/common/trap/trap_1540_lhpad2/tx_trap_1540_lhpad2_m.tga",
+   "dyn/arts/maps/common/trap/trap_1540_lhpad2/tx_trap_1540_lhpad2_n.tga"
+  ],
+  "materials": [
+   "mt_trap_1540_lhpad2"
+  ],
+  "textures": [
+   "tx_trap_1540_lhpad2_d",
+   "tx_trap_1540_lhpad2_m",
+   "tx_trap_1540_lhpad2_n"
+  ]
+ },
+ {
+  "trap": "trap_154_mugtps",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_15.614e2c.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_154_mugtps/mt_154_mugtps.mat",
+   "dyn/arts/maps/common/trap/trap_154_mugtps/trap_154_mugtps.fbx",
+   "dyn/arts/maps/common/trap/trap_154_mugtps/tx_154_mugtps.tga"
+  ],
+  "materials": [
+   "mt_154_mugtps"
+  ],
+  "textures": [
+   "tx_154_mugtps"
+  ]
+ },
+ {
+  "trap": "trap_155_aegiret",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_15.614e2c.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_155_aegiret/mt_trap_155_aegiret.mat",
+   "dyn/arts/maps/common/trap/trap_155_aegiret/trap_155_aegiret.fbx",
+   "dyn/arts/maps/common/trap/trap_155_aegiret/tx_trap_155_aegiret.tga",
+   "dyn/arts/maps/common/trap/trap_155_aegiret/tx_trap_155_aegiretl_e.tga"
+  ],
+  "materials": [
+   "mt_trap_155_aegiret"
+  ],
+  "textures": [
+   "tx_trap_155_aegiret",
+   "tx_trap_155_aegiretl_e"
+  ]
+ },
+ {
+  "trap": "trap_156_dsshell",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_15.614e2c.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_156_dsshell/mt_trap_156_dsshell.mat",
+   "dyn/arts/maps/common/trap/trap_156_dsshell/trap_156_dsshell.fbx",
+   "dyn/arts/maps/common/trap/trap_156_dsshell/tx_trap_156_dsshell.tga",
+   "dyn/arts/maps/common/trap/trap_156_dsshell/tx_trap_156_dsshelll_e.tga"
+  ],
+  "materials": [
+   "mt_trap_156_dsshell"
+  ],
+  "textures": [
+   "tx_trap_156_dsshell",
+   "tx_trap_156_dsshelll_e"
+  ]
+ },
+ {
+  "trap": "trap_159_lrcore",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_15.614e2c.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_159_lrcore/mt_trap_159_lrcore.mat",
+   "dyn/arts/maps/common/trap/trap_159_lrcore/trap_159_lrcore.fbx",
+   "dyn/arts/maps/common/trap/trap_159_lrcore/tx_trap_159_lrcore_d.tga",
+   "dyn/arts/maps/common/trap/trap_159_lrcore/tx_trap_159_lrcore_e.tga"
+  ],
+  "materials": [
+   "mt_trap_159_lrcore"
+  ],
+  "textures": [
+   "tx_trap_159_lrcore_d",
+   "tx_trap_159_lrcore_e"
+  ]
+ },
+ {
+  "trap": "trap_160_lrlgun",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_16.f825ff.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_160_lrlgun/mt_trap_160_lrlgun.mat",
+   "dyn/arts/maps/common/trap/trap_160_lrlgun/trap_160_lrlgun.fbx",
+   "dyn/arts/maps/common/trap/trap_160_lrlgun/tx_trap_160_lrlgun_d.tga",
+   "dyn/arts/maps/common/trap/trap_160_lrlgun/tx_trap_160_lrlgun_e.tga"
+  ],
+  "materials": [
+   "mt_trap_160_lrlgun"
+  ],
+  "textures": [
+   "tx_trap_160_lrlgun_d",
+   "tx_trap_160_lrlgun_e"
+  ]
+ },
+ {
+  "trap": "trap_167_muruinf",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_16.f825ff.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_167_muruinf/mt_trap_167_muruinf.mat",
+   "dyn/arts/maps/common/trap/trap_167_muruinf/trap_167_muruinf1.fbx",
+   "dyn/arts/maps/common/trap/trap_167_muruinf/trap_167_muruinf2.fbx",
+   "dyn/arts/maps/common/trap/trap_167_muruinf/tx_trap_167_muruinf.tga"
+  ],
+  "materials": [
+   "mt_trap_167_muruinf"
+  ],
+  "textures": [
+   "tx_trap_167_muruinf"
+  ]
+ },
+ {
+  "trap": "trap_169_muruinb",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_16.f825ff.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_169_muruinb/mt_trap_169_muruinb.mat",
+   "dyn/arts/maps/common/trap/trap_169_muruinb/trap_169_muruinb1.fbx",
+   "dyn/arts/maps/common/trap/trap_169_muruinb/trap_169_muruinb2.fbx",
+   "dyn/arts/maps/common/trap/trap_169_muruinb/tx_trap_169_muruinb.tga"
+  ],
+  "materials": [
+   "mt_trap_169_muruinb"
+  ],
+  "textures": [
+   "tx_trap_169_muruinb"
+  ]
+ },
+ {
+  "trap": "trap_171_trpot",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_17.eb69c3.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_171_trpot/mt_171_trpot.mat",
+   "dyn/arts/maps/common/trap/trap_171_trpot/trap_171_trpot.fbx",
+   "dyn/arts/maps/common/trap/trap_171_trpot/tx_171_trpot.tga"
+  ],
+  "materials": [
+   "mt_171_trpot"
+  ],
+  "textures": [
+   "tx_171_trpot"
+  ]
+ },
+ {
+  "trap": "trap_181_sgray",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_18.82df5c.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_181_sgray/mt_trap_181_sgray.mat",
+   "dyn/arts/maps/common/trap/trap_181_sgray/trap_181_sgray.fbx",
+   "dyn/arts/maps/common/trap/trap_181_sgray/tx_trap_181_sgray.tga"
+  ],
+  "materials": [
+   "mt_trap_181_sgray"
+  ],
+  "textures": [
+   "tx_trap_181_sgray"
+  ]
+ },
+ {
+  "trap": "trap_183_sheltk",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_18.82df5c.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_183_sheltk/mt_trap_183_sheltk.mat",
+   "dyn/arts/maps/common/trap/trap_183_sheltk/trap_183_sheltk.fbx",
+   "dyn/arts/maps/common/trap/trap_183_sheltk/trap_183_sheltk2.fbx",
+   "dyn/arts/maps/common/trap/trap_183_sheltk/tx_trap_183_sheltk.tga"
+  ],
+  "materials": [
+   "mt_trap_183_sheltk"
+  ],
+  "textures": [
+   "tx_trap_183_sheltk"
+  ]
+ },
+ {
+  "trap": "trap_184_vtarsn",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_18.82df5c.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_184_vtarsn/mt_trap_184_vtarsn.mat",
+   "dyn/arts/maps/common/trap/trap_184_vtarsn/trap_184_vtarsn.fbx",
+   "dyn/arts/maps/common/trap/trap_184_vtarsn/tx_trap_184_vtarsn.tga"
+  ],
+  "materials": [
+   "mt_trap_184_vtarsn"
+  ],
+  "textures": [
+   "tx_trap_184_vtarsn"
+  ]
+ },
+ {
+  "trap": "trap_192_archook",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_19.7682a2.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_192_archook/trap_192_archook.fbx",
+   "dyn/arts/maps/common/trap/trap_192_archook/tx_trap_192_archook.tga"
+  ],
+  "materials": [],
+  "textures": [
+   "tx_trap_192_archook"
+  ]
+ },
+ {
+  "trap": "trap_193_arctoll",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_19.7682a2.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_193_arctoll/trap_193_arctoll.fbx",
+   "dyn/arts/maps/common/trap/trap_193_arctoll/tx_trap_193_arctoll.tga"
+  ],
+  "materials": [],
+  "textures": [
+   "tx_trap_193_arctoll"
+  ]
+ },
+ {
+  "trap": "trap_196_cnnon",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_19.7682a2.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_196_cnnon/mt_trap_196_cnnon.mat",
+   "dyn/arts/maps/common/trap/trap_196_cnnon/trap_196_cnnon.fbx",
+   "dyn/arts/maps/common/trap/trap_196_cnnon/tx_trap_196_cnnon_d.tga",
+   "dyn/arts/maps/common/trap/trap_196_cnnon/tx_trap_196_cnnon_e.tga",
+   "dyn/arts/maps/common/trap/trap_196_cnnon/tx_trap_196_cnnon_m.tga",
+   "dyn/arts/maps/common/trap/trap_196_cnnon/tx_trap_196_cnnon_n.tga"
+  ],
+  "materials": [
+   "mt_trap_196_cnnon"
+  ],
+  "textures": [
+   "tx_trap_196_cnnon_d",
+   "tx_trap_196_cnnon_e",
+   "tx_trap_196_cnnon_m",
+   "tx_trap_196_cnnon_n"
+  ]
+ },
+ {
+  "trap": "trap_2000_acclsr",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_200.4c55b8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_2000_acclsr/trap_2000_acclsr_01.fbx",
+   "dyn/arts/maps/common/trap/trap_2000_acclsr/trap_2000_acclsr_02.fbx",
+   "dyn/arts/maps/common/trap/trap_2000_acclsr/tx_trap_2000_acclsr_d.tga"
+  ],
+  "materials": [],
+  "textures": [
+   "tx_trap_2000_acclsr_d"
+  ]
+ },
+ {
+  "trap": "trap_205_mufrfm1",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_20.b02851.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_205_mufrfm1/mt_trap_205_mufrfm.mat",
+   "dyn/arts/maps/common/trap/trap_205_mufrfm1/mt_trap_205_mufrfm_1.mat",
+   "dyn/arts/maps/common/trap/trap_205_mufrfm1/mt_trap_205_mufrfm_2.mat",
+   "dyn/arts/maps/common/trap/trap_205_mufrfm1/mt_trap_205_mufrfm_3.mat",
+   "dyn/arts/maps/common/trap/trap_205_mufrfm1/trap_205_mufrfm.fbx",
+   "dyn/arts/maps/common/trap/trap_205_mufrfm1/trap_205_mufrfm_1.fbx",
+   "dyn/arts/maps/common/trap/trap_205_mufrfm1/trap_205_mufrfm_2.fbx",
+   "dyn/arts/maps/common/trap/trap_205_mufrfm1/trap_205_mufrfm_3.fbx",
+   "dyn/arts/maps/common/trap/trap_205_mufrfm1/tx_trap_205_mufrfm.tga"
+  ],
+  "materials": [
+   "mt_trap_205_mufrfm",
+   "mt_trap_205_mufrfm_1",
+   "mt_trap_205_mufrfm_2",
+   "mt_trap_205_mufrfm_3"
+  ],
+  "textures": [
+   "tx_trap_205_mufrfm"
+  ]
+ },
+ {
+  "trap": "trap_206_mufrbk1",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_20.b02851.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_206_mufrbk1/mt_trap_206_mufrbk.mat",
+   "dyn/arts/maps/common/trap/trap_206_mufrbk1/mt_trap_206_mufrbk1.mat",
+   "dyn/arts/maps/common/trap/trap_206_mufrbk1/mt_trap_206_mufrbk2.mat",
+   "dyn/arts/maps/common/trap/trap_206_mufrbk1/mt_trap_206_mufrbk3.mat",
+   "dyn/arts/maps/common/trap/trap_206_mufrbk1/trap_206_mufrbk.fbx",
+   "dyn/arts/maps/common/trap/trap_206_mufrbk1/trap_206_mufrbk1.fbx",
+   "dyn/arts/maps/common/trap/trap_206_mufrbk1/trap_206_mufrbk2.fbx",
+   "dyn/arts/maps/common/trap/trap_206_mufrbk1/trap_206_mufrbk3.fbx",
+   "dyn/arts/maps/common/trap/trap_206_mufrbk1/tx_trap_206_mufrbk.tga",
+   "dyn/arts/maps/common/trap/trap_206_mufrbk1/tx_trap_206_mufrbk1.tga",
+   "dyn/arts/maps/common/trap/trap_206_mufrbk1/tx_trap_206_mufrbk2.tga",
+   "dyn/arts/maps/common/trap/trap_206_mufrbk1/tx_trap_206_mufrbk3.tga"
+  ],
+  "materials": [
+   "mt_trap_206_mufrbk",
+   "mt_trap_206_mufrbk1",
+   "mt_trap_206_mufrbk2",
+   "mt_trap_206_mufrbk3"
+  ],
+  "textures": [
+   "tx_trap_206_mufrbk",
+   "tx_trap_206_mufrbk1",
+   "tx_trap_206_mufrbk2",
+   "tx_trap_206_mufrbk3"
+  ]
+ },
+ {
+  "trap": "trap_207_mufrwl1",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_20.b02851.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_207_mufrwl1/mt_207_mufrwl1.mat",
+   "dyn/arts/maps/common/trap/trap_207_mufrwl1/mt_207_mufrwl2.mat",
+   "dyn/arts/maps/common/trap/trap_207_mufrwl1/mt_207_mufrwl3.mat",
+   "dyn/arts/maps/common/trap/trap_207_mufrwl1/mt_trap_207_mufrwl.mat",
+   "dyn/arts/maps/common/trap/trap_207_mufrwl1/trap_207_mufrwl.fbx",
+   "dyn/arts/maps/common/trap/trap_207_mufrwl1/trap_207_mufrwl1.fbx",
+   "dyn/arts/maps/common/trap/trap_207_mufrwl1/trap_207_mufrwl2.fbx",
+   "dyn/arts/maps/common/trap/trap_207_mufrwl1/trap_207_mufrwl3.fbx",
+   "dyn/arts/maps/common/trap/trap_207_mufrwl1/tx_207_mufrwl1.tga",
+   "dyn/arts/maps/common/trap/trap_207_mufrwl1/tx_207_mufrwl2.tga",
+   "dyn/arts/maps/common/trap/trap_207_mufrwl1/tx_207_mufrwl3.tga",
+   "dyn/arts/maps/common/trap/trap_207_mufrwl1/tx_trap_207_mufrwl.tga"
+  ],
+  "materials": [
+   "mt_207_mufrwl1",
+   "mt_207_mufrwl2",
+   "mt_207_mufrwl3",
+   "mt_trap_207_mufrwl"
+  ],
+  "textures": [
+   "tx_207_mufrwl1",
+   "tx_207_mufrwl2",
+   "tx_207_mufrwl3",
+   "tx_trap_207_mufrwl"
+  ]
+ },
+ {
+  "trap": "trap_208_mufrst1",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_20.b02851.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_208_mufrst1/mt_208_mufrst1.mat",
+   "dyn/arts/maps/common/trap/trap_208_mufrst1/mt_208_mufrst2.mat",
+   "dyn/arts/maps/common/trap/trap_208_mufrst1/mt_208_mufrst3.mat",
+   "dyn/arts/maps/common/trap/trap_208_mufrst1/mt_trap_208_mufrst.mat",
+   "dyn/arts/maps/common/trap/trap_208_mufrst1/trap_208_mufrst.fbx",
+   "dyn/arts/maps/common/trap/trap_208_mufrst1/trap_208_mufrst1.fbx",
+   "dyn/arts/maps/common/trap/trap_208_mufrst1/trap_208_mufrst2.fbx",
+   "dyn/arts/maps/common/trap/trap_208_mufrst1/trap_208_mufrst3.fbx",
+   "dyn/arts/maps/common/trap/trap_208_mufrst1/tx_208_mufrst1.tga",
+   "dyn/arts/maps/common/trap/trap_208_mufrst1/tx_208_mufrst2.tga",
+   "dyn/arts/maps/common/trap/trap_208_mufrst1/tx_208_mufrst3.tga",
+   "dyn/arts/maps/common/trap/trap_208_mufrst1/tx_trap_208_mufrst.tga"
+  ],
+  "materials": [
+   "mt_208_mufrst1",
+   "mt_208_mufrst2",
+   "mt_208_mufrst3",
+   "mt_trap_208_mufrst"
+  ],
+  "textures": [
+   "tx_208_mufrst1",
+   "tx_208_mufrst2",
+   "tx_208_mufrst3",
+   "tx_trap_208_mufrst"
+  ]
+ },
+ {
+  "trap": "trap_209_mufrbs1",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_20.b02851.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_209_mufrbs1/mt_trap_209_mufrbs.mat",
+   "dyn/arts/maps/common/trap/trap_209_mufrbs1/mt_trap_209_mufrbs_1.mat",
+   "dyn/arts/maps/common/trap/trap_209_mufrbs1/mt_trap_209_mufrbs_2.mat",
+   "dyn/arts/maps/common/trap/trap_209_mufrbs1/mt_trap_209_mufrbs_3.mat",
+   "dyn/arts/maps/common/trap/trap_209_mufrbs1/trap_209_mufrbs.fbx",
+   "dyn/arts/maps/common/trap/trap_209_mufrbs1/trap_209_mufrbs_1.fbx",
+   "dyn/arts/maps/common/trap/trap_209_mufrbs1/trap_209_mufrbs_2.fbx",
+   "dyn/arts/maps/common/trap/trap_209_mufrbs1/trap_209_mufrbs_3.fbx",
+   "dyn/arts/maps/common/trap/trap_209_mufrbs1/tx_trap_209_mufrbs.tga"
+  ],
+  "materials": [
+   "mt_trap_209_mufrbs",
+   "mt_trap_209_mufrbs_1",
+   "mt_trap_209_mufrbs_2",
+   "mt_trap_209_mufrbs_3"
+  ],
+  "textures": [
+   "tx_trap_209_mufrbs"
+  ]
+ },
+ {
+  "trap": "trap_211_cjgtow",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_21.e9adef.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_211_cjgtow/mt_211_cjgtow.mat",
+   "dyn/arts/maps/common/trap/trap_211_cjgtow/mt_212_cjbtow.mat",
+   "dyn/arts/maps/common/trap/trap_211_cjgtow/trap_211_cjgtow.fbx",
+   "dyn/arts/maps/common/trap/trap_211_cjgtow/trap_212_cjbtow.fbx",
+   "dyn/arts/maps/common/trap/trap_211_cjgtow/tx_211_cjgtow.tga",
+   "dyn/arts/maps/common/trap/trap_211_cjgtow/tx_211_cjgtow_e.tga",
+   "dyn/arts/maps/common/trap/trap_211_cjgtow/tx_212_cjbtow.tga",
+   "dyn/arts/maps/common/trap/trap_211_cjgtow/tx_212_cjbtow_e.tga"
+  ],
+  "materials": [
+   "mt_211_cjgtow",
+   "mt_212_cjbtow"
+  ],
+  "textures": [
+   "tx_211_cjgtow",
+   "tx_211_cjgtow_e",
+   "tx_212_cjbtow",
+   "tx_212_cjbtow_e"
+  ]
+ },
+ {
+  "trap": "trap_218_fttree",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_21.e9adef.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_218_fttree/mt_trap_218_fttree.mat",
+   "dyn/arts/maps/common/trap/trap_218_fttree/trap_218_fttree.fbx",
+   "dyn/arts/maps/common/trap/trap_218_fttree/tx_trap_218_fttree.tga"
+  ],
+  "materials": [
+   "mt_trap_218_fttree"
+  ],
+  "textures": [
+   "tx_trap_218_fttree"
+  ]
+ },
+ {
+  "trap": "trap_219_fttreant",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_21.e9adef.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_219_fttreant/mt_trap_219_fttreant.mat",
+   "dyn/arts/maps/common/trap/trap_219_fttreant/trap_219_fttreant.fbx",
+   "dyn/arts/maps/common/trap/trap_219_fttreant/tx_trap_219_fttreant.tga"
+  ],
+  "materials": [
+   "mt_trap_219_fttreant"
+  ],
+  "textures": [
+   "tx_trap_219_fttreant"
+  ]
+ },
+ {
+  "trap": "trap_220_ftbone",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_22.3bcd58.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_220_ftbone/mt_trap_220_ftbone.mat",
+   "dyn/arts/maps/common/trap/trap_220_ftbone/trap_220_ftbone.fbx",
+   "dyn/arts/maps/common/trap/trap_220_ftbone/tx_trap_220_ftbone.tga",
+   "dyn/arts/maps/common/trap/trap_220_ftbone/tx_trap_220_ftbone_e.tga"
+  ],
+  "materials": [
+   "mt_trap_220_ftbone"
+  ],
+  "textures": [
+   "tx_trap_220_ftbone",
+   "tx_trap_220_ftbone_e"
+  ]
+ },
+ {
+  "trap": "trap_227_mpweak",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_22.3bcd58.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_227_mpweak/enemy_10082_mpweak.fbx",
+   "dyn/arts/maps/common/trap/trap_227_mpweak/mt_trap_227_mpweak.mat",
+   "dyn/arts/maps/common/trap/trap_227_mpweak/trap_227_mpweak.fbx",
+   "dyn/arts/maps/common/trap/trap_227_mpweak/tx_trap_227_mpweak_d.tga",
+   "dyn/arts/maps/common/trap/trap_227_mpweak/tx_trap_227_mpweak_m.tga",
+   "dyn/arts/maps/common/trap/trap_227_mpweak/tx_trap_227_mpweak_n.tga"
+  ],
+  "materials": [
+   "mt_trap_227_mpweak"
+  ],
+  "textures": [
+   "tx_trap_227_mpweak_d",
+   "tx_trap_227_mpweak_m",
+   "tx_trap_227_mpweak_n"
+  ]
+ },
+ {
+  "trap": "trap_238_dydfst",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_23.c31f96.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_238_dydfst/mt_trap_238_dydfst.mat",
+   "dyn/arts/maps/common/trap/trap_238_dydfst/trap_238_dydfst.fbx",
+   "dyn/arts/maps/common/trap/trap_238_dydfst/tx_trap_238_dydfst_a.tga",
+   "dyn/arts/maps/common/trap/trap_238_dydfst/tx_trap_238_dydfst_e.tga",
+   "dyn/arts/maps/common/trap/trap_238_dydfst/tx_trap_238_dydfst_n.tga"
+  ],
+  "materials": [
+   "mt_trap_238_dydfst"
+  ],
+  "textures": [
+   "tx_trap_238_dydfst_a",
+   "tx_trap_238_dydfst_e",
+   "tx_trap_238_dydfst_n"
+  ]
+ },
+ {
+  "trap": "trap_239_dyffgd",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_23.c31f96.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_239_dyffgd/mt_trap_239_dyffgd.mat",
+   "dyn/arts/maps/common/trap/trap_239_dyffgd/trap_239_dyffgd.fbx",
+   "dyn/arts/maps/common/trap/trap_239_dyffgd/tx_trap_239_dyffgd_a.tga",
+   "dyn/arts/maps/common/trap/trap_239_dyffgd/tx_trap_239_dyffgd_e.tga",
+   "dyn/arts/maps/common/trap/trap_239_dyffgd/tx_trap_239_dyffgd_m.tga",
+   "dyn/arts/maps/common/trap/trap_239_dyffgd/tx_trap_239_dyffgd_n.tga"
+  ],
+  "materials": [
+   "mt_trap_239_dyffgd"
+  ],
+  "textures": [
+   "tx_trap_239_dyffgd_a",
+   "tx_trap_239_dyffgd_e",
+   "tx_trap_239_dyffgd_m",
+   "tx_trap_239_dyffgd_n"
+  ]
+ },
+ {
+  "trap": "trap_240_dyffdd",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_24.236cc2.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_240_dyffdd/mt_trap_240_dyffdd.mat",
+   "dyn/arts/maps/common/trap/trap_240_dyffdd/trap_240_dyffdd.fbx",
+   "dyn/arts/maps/common/trap/trap_240_dyffdd/tx_trap_240_dyffdd_a.tga",
+   "dyn/arts/maps/common/trap/trap_240_dyffdd/tx_trap_240_dyffdd_e.tga",
+   "dyn/arts/maps/common/trap/trap_240_dyffdd/tx_trap_240_dyffdd_m.tga",
+   "dyn/arts/maps/common/trap/trap_240_dyffdd/tx_trap_240_dyffdd_n.tga"
+  ],
+  "materials": [
+   "mt_trap_240_dyffdd"
+  ],
+  "textures": [
+   "tx_trap_240_dyffdd_a",
+   "tx_trap_240_dyffdd_e",
+   "tx_trap_240_dyffdd_m",
+   "tx_trap_240_dyffdd_n"
+  ]
+ },
+ {
+  "trap": "trap_247_crfilm",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_24.236cc2.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_247_crfilm/mt_trap_247_crfilm.mat",
+   "dyn/arts/maps/common/trap/trap_247_crfilm/trap_247_crfilm.fbx",
+   "dyn/arts/maps/common/trap/trap_247_crfilm/tx_trap_247_crfilm.tga"
+  ],
+  "materials": [
+   "mt_trap_247_crfilm"
+  ],
+  "textures": [
+   "tx_trap_247_crfilm"
+  ]
+ },
+ {
+  "trap": "trap_252_pckstp",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_25.48a59f.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_252_pckstp/mt_252_pckstp.mat",
+   "dyn/arts/maps/common/trap/trap_252_pckstp/trap_252_pckstp.fbx",
+   "dyn/arts/maps/common/trap/trap_252_pckstp/tx_trap_252_pckstp.tga"
+  ],
+  "materials": [
+   "mt_252_pckstp"
+  ],
+  "textures": [
+   "tx_trap_252_pckstp"
+  ]
+ },
+ {
+  "trap": "trap_259_murjet",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_25.48a59f.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_259_murjet/mt_trap_259_murjet.mat",
+   "dyn/arts/maps/common/trap/trap_259_murjet/trap_259_murjet.fbx",
+   "dyn/arts/maps/common/trap/trap_259_murjet/tx_trap_259_murjet.tga"
+  ],
+  "materials": [
+   "mt_trap_259_murjet"
+  ],
+  "textures": [
+   "tx_trap_259_murjet"
+  ]
+ },
+ {
+  "trap": "trap_260_murbas",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_26.87fde8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_260_murbas/mt_trap_260_murbas.mat",
+   "dyn/arts/maps/common/trap/trap_260_murbas/trap_260_murbas.fbx",
+   "dyn/arts/maps/common/trap/trap_260_murbas/tx_trap_260_murbas.tga"
+  ],
+  "materials": [
+   "mt_trap_260_murbas"
+  ],
+  "textures": [
+   "tx_trap_260_murbas"
+  ]
+ },
+ {
+  "trap": "trap_261_murmag",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_26.87fde8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_261_murmag/mt_trap_261_murmag.mat",
+   "dyn/arts/maps/common/trap/trap_261_murmag/trap_261_murmag.fbx",
+   "dyn/arts/maps/common/trap/trap_261_murmag/tx_trap_261_murmag.tga"
+  ],
+  "materials": [
+   "mt_trap_261_murmag"
+  ],
+  "textures": [
+   "tx_trap_261_murmag"
+  ]
+ },
+ {
+  "trap": "trap_262_murtre",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_26.87fde8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_262_murtre/mt_trap_262_murtre.mat",
+   "dyn/arts/maps/common/trap/trap_262_murtre/trap_262_murtre.fbx",
+   "dyn/arts/maps/common/trap/trap_262_murtre/tx_trap_262_murtre.tga"
+  ],
+  "materials": [
+   "mt_trap_262_murtre"
+  ],
+  "textures": [
+   "tx_trap_262_murtre"
+  ]
+ },
+ {
+  "trap": "trap_263_murbox",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_26.87fde8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_263_murbox/mt_trap_263_murbox.mat",
+   "dyn/arts/maps/common/trap/trap_263_murbox/trap_263_murbox.fbx",
+   "dyn/arts/maps/common/trap/trap_263_murbox/tx_trap_263_murbox.tga"
+  ],
+  "materials": [
+   "mt_trap_263_murbox"
+  ],
+  "textures": [
+   "tx_trap_263_murbox"
+  ]
+ },
+ {
+  "trap": "trap_264_xdplat",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_26.87fde8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_264_xdplat/mt_trap_264_xdplat.mat",
+   "dyn/arts/maps/common/trap/trap_264_xdplat/mt_trap_264_xdplat2.mat",
+   "dyn/arts/maps/common/trap/trap_264_xdplat/mt_trap_264_xdplat_old.mat",
+   "dyn/arts/maps/common/trap/trap_264_xdplat/trap_264_xdplat.fbx",
+   "dyn/arts/maps/common/trap/trap_264_xdplat/trap_264_xdplat_old.fbx",
+   "dyn/arts/maps/common/trap/trap_264_xdplat/tx_trap_264_xdplat_d.tga",
+   "dyn/arts/maps/common/trap/trap_264_xdplat/tx_trap_264_xdplat_e.tga",
+   "dyn/arts/maps/common/trap/trap_264_xdplat/tx_trap_264_xdplat_m.tga",
+   "dyn/arts/maps/common/trap/trap_264_xdplat/tx_trap_264_xdplat_n.tga"
+  ],
+  "materials": [
+   "mt_trap_264_xdplat",
+   "mt_trap_264_xdplat2",
+   "mt_trap_264_xdplat_old"
+  ],
+  "textures": [
+   "tx_trap_264_xdplat_d",
+   "tx_trap_264_xdplat_e",
+   "tx_trap_264_xdplat_m",
+   "tx_trap_264_xdplat_n"
+  ]
+ },
+ {
+  "trap": "trap_265_xdice1",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_26.87fde8.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_265_xdice1/mt_trap_265_xdice1.mat",
+   "dyn/arts/maps/common/trap/trap_265_xdice1/mt_trap_265_xdice1_dizuo.mat",
+   "dyn/arts/maps/common/trap/trap_265_xdice1/mt_trap_265_xdice1_old.mat",
+   "dyn/arts/maps/common/trap/trap_265_xdice1/trap_265_xdice1.fbx",
+   "dyn/arts/maps/common/trap/trap_265_xdice1/trap_265_xdice1_old.fbx",
+   "dyn/arts/maps/common/trap/trap_265_xdice1/tx_trap_265_xdice1_d.tga",
+   "dyn/arts/maps/common/trap/trap_265_xdice1/tx_trap_265_xdice1_e.tga",
+   "dyn/arts/maps/common/trap/trap_265_xdice1/tx_trap_265_xdice1_m.tga",
+   "dyn/arts/maps/common/trap/trap_265_xdice1/tx_trap_265_xdice1_n.tga"
+  ],
+  "materials": [
+   "mt_trap_265_xdice1",
+   "mt_trap_265_xdice1_dizuo",
+   "mt_trap_265_xdice1_old"
+  ],
+  "textures": [
+   "tx_trap_265_xdice1_d",
+   "tx_trap_265_xdice1_e",
+   "tx_trap_265_xdice1_m",
+   "tx_trap_265_xdice1_n"
+  ]
+ },
+ {
+  "trap": "trap_270_spawnp",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_27.162ba4.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_270_spawnp/mt_trap_270_spawnp.mat",
+   "dyn/arts/maps/common/trap/trap_270_spawnp/trap_270_spawnp.fbx",
+   "dyn/arts/maps/common/trap/trap_270_spawnp/tx_trap_270_spawnp.tga",
+   "dyn/arts/maps/common/trap/trap_270_spawnp/tx_trap_270_spawnp_e.tga"
+  ],
+  "materials": [
+   "mt_trap_270_spawnp"
+  ],
+  "textures": [
+   "tx_trap_270_spawnp",
+   "tx_trap_270_spawnp_e"
+  ]
+ },
+ {
+  "trap": "trap_271_fowstn",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_27.162ba4.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_271_fowstn/mt_trap_271_fowstn.mat",
+   "dyn/arts/maps/common/trap/trap_271_fowstn/trap_271_fowstn.fbx",
+   "dyn/arts/maps/common/trap/trap_271_fowstn/tx_trap_271_fowstn.tga"
+  ],
+  "materials": [
+   "mt_trap_271_fowstn"
+  ],
+  "textures": [
+   "tx_trap_271_fowstn"
+  ]
+ },
+ {
+  "trap": "trap_272_nomstn",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_27.162ba4.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_272_nomstn/mt_trap_272_nomstn.mat",
+   "dyn/arts/maps/common/trap/trap_272_nomstn/trap_272_nomstn.fbx",
+   "dyn/arts/maps/common/trap/trap_272_nomstn/tx_trap_272_nomstn.tga"
+  ],
+  "materials": [
+   "mt_trap_272_nomstn"
+  ],
+  "textures": [
+   "tx_trap_272_nomstn"
+  ]
+ },
+ {
+  "trap": "trap_277_pycblk",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_27.162ba4.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_277_pycblk/mt_trap_277_pycblk.mat",
+   "dyn/arts/maps/common/trap/trap_277_pycblk/trap_277_pycblk.fbx",
+   "dyn/arts/maps/common/trap/trap_277_pycblk/tx_trap_277_pycblk_d.tga",
+   "dyn/arts/maps/common/trap/trap_277_pycblk/tx_trap_277_pycblk_m.tga",
+   "dyn/arts/maps/common/trap/trap_277_pycblk/tx_trap_277_pycblk_n.tga"
+  ],
+  "materials": [
+   "mt_trap_277_pycblk"
+  ],
+  "textures": [
+   "tx_trap_277_pycblk_d",
+   "tx_trap_277_pycblk_m",
+   "tx_trap_277_pycblk_n"
+  ]
+ },
+ {
+  "trap": "trap_280_pycfbd",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_28.175d97.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_280_pycfbd/mt_trap_280_pycfbd.mat",
+   "dyn/arts/maps/common/trap/trap_280_pycfbd/trap_280_pycfbd.fbx",
+   "dyn/arts/maps/common/trap/trap_280_pycfbd/tx_trap_280_pycfbd_d.tga",
+   "dyn/arts/maps/common/trap/trap_280_pycfbd/tx_trap_280_pycfbd_m.tga",
+   "dyn/arts/maps/common/trap/trap_280_pycfbd/tx_trap_280_pycfbd_n.tga"
+  ],
+  "materials": [
+   "mt_trap_280_pycfbd"
+  ],
+  "textures": [
+   "tx_trap_280_pycfbd_d",
+   "tx_trap_280_pycfbd_m",
+   "tx_trap_280_pycfbd_n"
+  ]
+ },
+ {
+  "trap": "trap_285_tjggt",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_28.175d97.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_285_tjggt/mt_trap_285_tjggt.mat",
+   "dyn/arts/maps/common/trap/trap_285_tjggt/trap_285_tjggt.fbx",
+   "dyn/arts/maps/common/trap/trap_285_tjggt/tx_trap_285_tjggt_d.tga"
+  ],
+  "materials": [
+   "mt_trap_285_tjggt"
+  ],
+  "textures": [
+   "tx_trap_285_tjggt_d"
+  ]
+ },
+ {
+  "trap": "trap_288_sunmao",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_28.175d97.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_288_sunmao/mt_trap_288_sunmao.mat",
+   "dyn/arts/maps/common/trap/trap_288_sunmao/sunmaoanimation.anim",
+   "dyn/arts/maps/common/trap/trap_288_sunmao/trap_288_sunmao.controller",
+   "dyn/arts/maps/common/trap/trap_288_sunmao/tx_trap_288_sunmao_d.tga",
+   "dyn/arts/maps/common/trap/trap_288_sunmao/tx_trap_288_sunmao_e.tga"
+  ],
+  "materials": [
+   "mt_trap_288_sunmao"
+  ],
+  "textures": [
+   "tx_trap_288_sunmao_d",
+   "tx_trap_288_sunmao_e"
+  ]
+ },
+ {
+  "trap": "trap_310_mumidt",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_31.0c2d2d.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_310_mumidt/mt_trap_310_mumidt.mat",
+   "dyn/arts/maps/common/trap/trap_310_mumidt/trap_310_mumidt.fbx",
+   "dyn/arts/maps/common/trap/trap_310_mumidt/tx_trap_310_mumidt.tga",
+   "dyn/arts/maps/common/trap/trap_310_mumidt/tx_trap_310_mumidt_e.tga"
+  ],
+  "materials": [
+   "mt_trap_310_mumidt"
+  ],
+  "textures": [
+   "tx_trap_310_mumidt",
+   "tx_trap_310_mumidt_e"
+  ]
+ },
+ {
+  "trap": "trap_316_ubtower",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_31.0c2d2d.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_316_ubtower/mt_trap_316_ubtower.mat",
+   "dyn/arts/maps/common/trap/trap_316_ubtower/trap_316_ubtower.fbx",
+   "dyn/arts/maps/common/trap/trap_316_ubtower/tx_trap_316_ubtower.tga"
+  ],
+  "materials": [
+   "mt_trap_316_ubtower"
+  ],
+  "textures": [
+   "tx_trap_316_ubtower"
+  ]
+ },
+ {
+  "trap": "trap_317_ubprison",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_31.0c2d2d.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_317_ubprison/mt_trap_317_ubprison.mat",
+   "dyn/arts/maps/common/trap/trap_317_ubprison/trap_317_ubprison.fbx",
+   "dyn/arts/maps/common/trap/trap_317_ubprison/tx_trap_317_ubprison.tga",
+   "dyn/arts/maps/common/trap/trap_317_ubprison/tx_trap_317_ubprison_e.tga"
+  ],
+  "materials": [
+   "mt_trap_317_ubprison"
+  ],
+  "textures": [
+   "tx_trap_317_ubprison",
+   "tx_trap_317_ubprison_e"
+  ]
+ },
+ {
+  "trap": "trap_325_shfort",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_32.2e18dc.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_325_shfort/mt_trap_325_shfort.mat",
+   "dyn/arts/maps/common/trap/trap_325_shfort/trap_325_shfort.fbx",
+   "dyn/arts/maps/common/trap/trap_325_shfort/tx_trap_325_shfort.tga"
+  ],
+  "materials": [
+   "mt_trap_325_shfort"
+  ],
+  "textures": [
+   "tx_trap_325_shfort"
+  ]
+ },
+ {
+  "trap": "trap_329_rift",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_32.2e18dc.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_329_rift/mt_trap_329_rift.mat",
+   "dyn/arts/maps/common/trap/trap_329_rift/trap_329_rift.fbx",
+   "dyn/arts/maps/common/trap/trap_329_rift/tx_trap_329_rift.tga"
+  ],
+  "materials": [
+   "mt_trap_329_rift"
+  ],
+  "textures": [
+   "tx_trap_329_rift"
+  ]
+ },
+ {
+  "trap": "trap_331_spksum",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_33.a83670.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_331_spksum/mt_trap_331_spksum.mat",
+   "dyn/arts/maps/common/trap/trap_331_spksum/trap_331_spksum.fbx",
+   "dyn/arts/maps/common/trap/trap_331_spksum/tx_trap_331_spksum_d.tga",
+   "dyn/arts/maps/common/trap/trap_331_spksum/tx_trap_331_spksum_e.tga",
+   "dyn/arts/maps/common/trap/trap_331_spksum/tx_trap_331_spksum_m.tga",
+   "dyn/arts/maps/common/trap/trap_331_spksum/tx_trap_331_spksum_n.tga"
+  ],
+  "materials": [
+   "mt_trap_331_spksum"
+  ],
+  "textures": [
+   "tx_trap_331_spksum_d",
+   "tx_trap_331_spksum_e",
+   "tx_trap_331_spksum_m",
+   "tx_trap_331_spksum_n"
+  ]
+ },
+ {
+  "trap": "trap_338_almytw",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_33.a83670.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_338_almytw/mt_trap_338_almytw.mat",
+   "dyn/arts/maps/common/trap/trap_338_almytw/mt_trap_338_almytw_plant.mat",
+   "dyn/arts/maps/common/trap/trap_338_almytw/trap_338_almytw.fbx",
+   "dyn/arts/maps/common/trap/trap_338_almytw/tx_trap_338_almytw_d.tga",
+   "dyn/arts/maps/common/trap/trap_338_almytw/tx_trap_338_almytw_plant_d.tga"
+  ],
+  "materials": [
+   "mt_trap_338_almytw",
+   "mt_trap_338_almytw_plant"
+  ],
+  "textures": [
+   "tx_trap_338_almytw_d",
+   "tx_trap_338_almytw_plant_d"
+  ]
+ },
+ {
+  "trap": "trap_342_dsjhye",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_34.1b242f.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_342_dsjhye/mt_trap_342_dsjhye.mat",
+   "dyn/arts/maps/common/trap/trap_342_dsjhye/trap_342_dsjhye.fbx",
+   "dyn/arts/maps/common/trap/trap_342_dsjhye/tx_342_dsjhye.tga",
+   "dyn/arts/maps/common/trap/trap_342_dsjhye/tx_342_dsjhye_m.tga"
+  ],
+  "materials": [
+   "mt_trap_342_dsjhye"
+  ],
+  "textures": [
+   "tx_342_dsjhye",
+   "tx_342_dsjhye_m"
+  ]
+ },
+ {
+  "trap": "trap_343_shmetr",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_34.1b242f.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_343_shmetr/mt_trap_343_shmetr.mat",
+   "dyn/arts/maps/common/trap/trap_343_shmetr/trap_343_shmetr.fbx",
+   "dyn/arts/maps/common/trap/trap_343_shmetr/tx_trap_343_shmetr.tga"
+  ],
+  "materials": [
+   "mt_trap_343_shmetr"
+  ],
+  "textures": [
+   "tx_trap_343_shmetr"
+  ]
+ },
+ {
+  "trap": "trap_346_msos",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_34.1b242f.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_346_msos/mt_trap_346_msos.mat",
+   "dyn/arts/maps/common/trap/trap_346_msos/trap_346_msos.fbx",
+   "dyn/arts/maps/common/trap/trap_346_msos/tx_trap_346_msos_d.tga",
+   "dyn/arts/maps/common/trap/trap_346_msos/tx_trap_346_msos_e.tga"
+  ],
+  "materials": [
+   "mt_trap_346_msos"
+  ],
+  "textures": [
+   "tx_trap_346_msos_d",
+   "tx_trap_346_msos_e"
+  ]
+ },
+ {
+  "trap": "trap_347_dsjfye",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_34.1b242f.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_347_dsjfye/mt_trap_347_dsjfye.mat",
+   "dyn/arts/maps/common/trap/trap_347_dsjfye/trap_347_dsjfye.fbx",
+   "dyn/arts/maps/common/trap/trap_347_dsjfye/tx_347_dsjfye.tga",
+   "dyn/arts/maps/common/trap/trap_347_dsjfye/tx_347_dsjfye_m.tga"
+  ],
+  "materials": [
+   "mt_trap_347_dsjfye"
+  ],
+  "textures": [
+   "tx_347_dsjfye",
+   "tx_347_dsjfye_m"
+  ]
+ },
+ {
+  "trap": "trap_355_dsjsye",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_35.193779.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_355_dsjsye/mt_trap_355_dsjsye.mat",
+   "dyn/arts/maps/common/trap/trap_355_dsjsye/trap_355_dsjsye.fbx",
+   "dyn/arts/maps/common/trap/trap_355_dsjsye/tx_355_dsjsye.tga",
+   "dyn/arts/maps/common/trap/trap_355_dsjsye/tx_355_dsjsye_m.tga"
+  ],
+  "materials": [
+   "mt_trap_355_dsjsye"
+  ],
+  "textures": [
+   "tx_355_dsjsye",
+   "tx_355_dsjsye_m"
+  ]
+ },
+ {
+  "trap": "trap_440_xbalis",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_44.ac2dec.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_440_xbalis/mt_trap_440_xbalis.mat",
+   "dyn/arts/maps/common/trap/trap_440_xbalis/trap_440_xbalis.fbx",
+   "dyn/arts/maps/common/trap/trap_440_xbalis/tx_trap_440_xbalis.tga"
+  ],
+  "materials": [
+   "mt_trap_440_xbalis"
+  ],
+  "textures": [
+   "tx_trap_440_xbalis"
+  ]
+ },
+ {
+  "trap": "trap_443_xbtent",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_44.ac2dec.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_443_xbtent/mt_shiptower.mat",
+   "dyn/arts/maps/common/trap/trap_443_xbtent/trap_443_xbtent.fbx",
+   "dyn/arts/maps/common/trap/trap_443_xbtent/tx_shiptpwer.tga"
+  ],
+  "materials": [
+   "mt_shiptower"
+  ],
+  "textures": [
+   "tx_shiptpwer"
+  ]
+ },
+ {
+  "trap": "trap_444_xbexbi",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_44.ac2dec.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_444_xbexbi/mt_trap_444_xbexbi.mat",
+   "dyn/arts/maps/common/trap/trap_444_xbexbi/trap_444_xbexbi.fbx",
+   "dyn/arts/maps/common/trap/trap_444_xbexbi/tx_trap_444_xbexbi.tga",
+   "dyn/arts/maps/common/trap/trap_444_xbexbi/tx_trap_444_xbexbi_e.tga"
+  ],
+  "materials": [
+   "mt_trap_444_xbexbi"
+  ],
+  "textures": [
+   "tx_trap_444_xbexbi",
+   "tx_trap_444_xbexbi_e"
+  ]
+ },
+ {
+  "trap": "trap_445_xbfence",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_44.ac2dec.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_445_xbfence/mt_trap_445_xbfence.mat",
+   "dyn/arts/maps/common/trap/trap_445_xbfence/trap_445_xbfence_01.fbx",
+   "dyn/arts/maps/common/trap/trap_445_xbfence/trap_445_xbfence_02.fbx",
+   "dyn/arts/maps/common/trap/trap_445_xbfence/trap_445_xbfence_03.fbx",
+   "dyn/arts/maps/common/trap/trap_445_xbfence/trap_445_xbfence_04.fbx",
+   "dyn/arts/maps/common/trap/trap_445_xbfence/trap_445_xbfence_05.fbx",
+   "dyn/arts/maps/common/trap/trap_445_xbfence/trap_445_xbfence_06.fbx",
+   "dyn/arts/maps/common/trap/trap_445_xbfence/tx_trap_445_xbfence.tga"
+  ],
+  "materials": [
+   "mt_trap_445_xbfence"
+  ],
+  "textures": [
+   "tx_trap_445_xbfence"
+  ]
+ },
+ {
+  "trap": "trap_446_xbfdtion",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_44.ac2dec.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_446_xbfdtion/mt_base1.mat",
+   "dyn/arts/maps/common/trap/trap_446_xbfdtion/mt_base2.mat",
+   "dyn/arts/maps/common/trap/trap_446_xbfdtion/mt_base3.mat",
+   "dyn/arts/maps/common/trap/trap_446_xbfdtion/mt_base4.mat",
+   "dyn/arts/maps/common/trap/trap_446_xbfdtion/trap_446_xbfdtion.fbx",
+   "dyn/arts/maps/common/trap/trap_446_xbfdtion/trap_446_xbfdtion1.fbx",
+   "dyn/arts/maps/common/trap/trap_446_xbfdtion/trap_446_xbfdtion2.fbx",
+   "dyn/arts/maps/common/trap/trap_446_xbfdtion/trap_446_xbfdtion3.fbx",
+   "dyn/arts/maps/common/trap/trap_446_xbfdtion/tx_base1.tga",
+   "dyn/arts/maps/common/trap/trap_446_xbfdtion/tx_base2.tga",
+   "dyn/arts/maps/common/trap/trap_446_xbfdtion/tx_base3.tga",
+   "dyn/arts/maps/common/trap/trap_446_xbfdtion/tx_base4.tga"
+  ],
+  "materials": [
+   "mt_base1",
+   "mt_base2",
+   "mt_base3",
+   "mt_base4"
+  ],
+  "textures": [
+   "tx_base1",
+   "tx_base2",
+   "tx_base3",
+   "tx_base4"
+  ]
+ },
+ {
+  "trap": "trap_447_xbmcv",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_44.ac2dec.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_447_xbmcv/mt_carstation.mat",
+   "dyn/arts/maps/common/trap/trap_447_xbmcv/t_carstation.tga",
+   "dyn/arts/maps/common/trap/trap_447_xbmcv/trap_447_xbmcv.fbx"
+  ],
+  "materials": [
+   "mt_carstation"
+  ],
+  "textures": [
+   "t_carstation"
+  ]
+ },
+ {
+  "trap": "trap_448_xbmire",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_44.ac2dec.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_448_xbmire/mt_trap_448_xbmire.mat",
+   "dyn/arts/maps/common/trap/trap_448_xbmire/trap_448_xbmire.fbx",
+   "dyn/arts/maps/common/trap/trap_448_xbmire/tx_trap_448_xbmire.tga"
+  ],
+  "materials": [
+   "mt_trap_448_xbmire"
+  ],
+  "textures": [
+   "tx_trap_448_xbmire"
+  ]
+ },
+ {
+  "trap": "trap_449_xbspgun",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_44.ac2dec.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_449_xbspgun/mt_trap_449_xbspgun.mat",
+   "dyn/arts/maps/common/trap/trap_449_xbspgun/trap_449_xbspgun.fbx",
+   "dyn/arts/maps/common/trap/trap_449_xbspgun/tx_trap_449_xbspgun.tga"
+  ],
+  "materials": [
+   "mt_trap_449_xbspgun"
+  ],
+  "textures": [
+   "tx_trap_449_xbspgun"
+  ]
+ },
+ {
+  "trap": "trap_450_xbdrill",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_45.72f5ad.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_450_xbdrill/mt_trap_450_xbdrill.mat",
+   "dyn/arts/maps/common/trap/trap_450_xbdrill/trap_450_xbdrill.fbx",
+   "dyn/arts/maps/common/trap/trap_450_xbdrill/tx_trap_450_xbdrill.tga"
+  ],
+  "materials": [
+   "mt_trap_450_xbdrill"
+  ],
+  "textures": [
+   "tx_trap_450_xbdrill"
+  ]
+ },
+ {
+  "trap": "trap_456_xbfarmm",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_45.72f5ad.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_456_xbfarmm/mt_trap_456_xbfarmm_01.mat",
+   "dyn/arts/maps/common/trap/trap_456_xbfarmm/mt_trap_456_xbfarmm_02.mat",
+   "dyn/arts/maps/common/trap/trap_456_xbfarmm/mt_trap_456_xbfarmm_03.mat",
+   "dyn/arts/maps/common/trap/trap_456_xbfarmm/trap_456_xbfarmm_01.fbx",
+   "dyn/arts/maps/common/trap/trap_456_xbfarmm/trap_456_xbfarmm_02.fbx",
+   "dyn/arts/maps/common/trap/trap_456_xbfarmm/trap_456_xbfarmm_03.fbx",
+   "dyn/arts/maps/common/trap/trap_456_xbfarmm/tx_trap_456_xbfarmm_01.tga",
+   "dyn/arts/maps/common/trap/trap_456_xbfarmm/tx_trap_456_xbfarmm_02.tga",
+   "dyn/arts/maps/common/trap/trap_456_xbfarmm/tx_trap_456_xbfarmm_03.tga"
+  ],
+  "materials": [
+   "mt_trap_456_xbfarmm_01",
+   "mt_trap_456_xbfarmm_02",
+   "mt_trap_456_xbfarmm_03"
+  ],
+  "textures": [
+   "tx_trap_456_xbfarmm_01",
+   "tx_trap_456_xbfarmm_02",
+   "tx_trap_456_xbfarmm_03"
+  ]
+ },
+ {
+  "trap": "trap_457_xbfort",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_45.72f5ad.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_457_xbfort/mt_trap_457_xbfort.mat",
+   "dyn/arts/maps/common/trap/trap_457_xbfort/trap_457_xbfort.fbx",
+   "dyn/arts/maps/common/trap/trap_457_xbfort/tx_trap_457_xbfort.tga"
+  ],
+  "materials": [
+   "mt_trap_457_xbfort"
+  ],
+  "textures": [
+   "tx_trap_457_xbfort"
+  ]
+ },
+ {
+  "trap": "trap_458_xbbarir",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_45.72f5ad.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_458_xbbarir/mt_trap_458_xbbarir.mat",
+   "dyn/arts/maps/common/trap/trap_458_xbbarir/mt_trap_458_xbbarir_1.mat",
+   "dyn/arts/maps/common/trap/trap_458_xbbarir/trap_458_xbbarir.fbx",
+   "dyn/arts/maps/common/trap/trap_458_xbbarir/trap_458_xbbarir_1.fbx",
+   "dyn/arts/maps/common/trap/trap_458_xbbarir/tx_trap_458_xbbarir.tga",
+   "dyn/arts/maps/common/trap/trap_458_xbbarir/tx_trap_458_xbbarir_1.tga"
+  ],
+  "materials": [
+   "mt_trap_458_xbbarir",
+   "mt_trap_458_xbbarir_1"
+  ],
+  "textures": [
+   "tx_trap_458_xbbarir",
+   "tx_trap_458_xbbarir_1"
+  ]
+ },
+ {
+  "trap": "trap_459_xblight",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_45.72f5ad.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_459_xblight/mt_trap_459_xblight.mat",
+   "dyn/arts/maps/common/trap/trap_459_xblight/trap_459_xblight.fbx",
+   "dyn/arts/maps/common/trap/trap_459_xblight/tx_trap_459_xblight_a.tga",
+   "dyn/arts/maps/common/trap/trap_459_xblight/tx_trap_459_xblight_e.tga"
+  ],
+  "materials": [
+   "mt_trap_459_xblight"
+  ],
+  "textures": [
+   "tx_trap_459_xblight_a",
+   "tx_trap_459_xblight_e"
+  ]
+ },
+ {
+  "trap": "trap_460_xbdiam",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_46.0e7791.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_460_xbdiam/mt_trap_460_xbdiam.mat",
+   "dyn/arts/maps/common/trap/trap_460_xbdiam/trap_460_xbdiam.fbx",
+   "dyn/arts/maps/common/trap/trap_460_xbdiam/trap_460_xbdiam_broken.fbx",
+   "dyn/arts/maps/common/trap/trap_460_xbdiam/tx_trap_460_xbdiam.tga",
+   "dyn/arts/maps/common/trap/trap_460_xbdiam/tx_trap_460_xbdiam_e.tga"
+  ],
+  "materials": [
+   "mt_trap_460_xbdiam"
+  ],
+  "textures": [
+   "tx_trap_460_xbdiam",
+   "tx_trap_460_xbdiam_e"
+  ]
+ },
+ {
+  "trap": "trap_461_xbhydr",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_46.0e7791.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_461_xbhydr/mt_trap_461_xbhydr.mat",
+   "dyn/arts/maps/common/trap/trap_461_xbhydr/trap_461_xbhydr.fbx",
+   "dyn/arts/maps/common/trap/trap_461_xbhydr/tx_trap_461_xbhydr.tga"
+  ],
+  "materials": [
+   "mt_trap_461_xbhydr"
+  ],
+  "textures": [
+   "tx_trap_461_xbhydr"
+  ]
+ },
+ {
+  "trap": "trap_462_xbsight",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_46.0e7791.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_462_xbsight/mt_462_xbsighta.mat",
+   "dyn/arts/maps/common/trap/trap_462_xbsight/mt_463_xbsightb.mat",
+   "dyn/arts/maps/common/trap/trap_462_xbsight/mt_464_xbsightc.mat",
+   "dyn/arts/maps/common/trap/trap_462_xbsight/trap_462_xbsighta.fbx",
+   "dyn/arts/maps/common/trap/trap_462_xbsight/trap_463_xbsightb.fbx",
+   "dyn/arts/maps/common/trap/trap_462_xbsight/trap_464_xbsightc.fbx",
+   "dyn/arts/maps/common/trap/trap_462_xbsight/tx_462_xbsighta.tga",
+   "dyn/arts/maps/common/trap/trap_462_xbsight/tx_463_xbsightb.tga",
+   "dyn/arts/maps/common/trap/trap_462_xbsight/tx_464_xbsightc.tga"
+  ],
+  "materials": [
+   "mt_462_xbsighta",
+   "mt_463_xbsightb",
+   "mt_464_xbsightc"
+  ],
+  "textures": [
+   "tx_462_xbsighta",
+   "tx_463_xbsightb",
+   "tx_464_xbsightc"
+  ]
+ },
+ {
+  "trap": "trap_465_xbstation",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_46.0e7791.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_465_xbstation/mt_trap_465_xbstation.mat",
+   "dyn/arts/maps/common/trap/trap_465_xbstation/trap_465_xbstation.fbx",
+   "dyn/arts/maps/common/trap/trap_465_xbstation/tx_trap_465_xbstation_a.tga",
+   "dyn/arts/maps/common/trap/trap_465_xbstation/tx_trap_465_xbstation_e.tga"
+  ],
+  "materials": [
+   "mt_trap_465_xbstation"
+  ],
+  "textures": [
+   "tx_trap_465_xbstation_a",
+   "tx_trap_465_xbstation_e"
+  ]
+ },
+ {
+  "trap": "trap_482_xbblure",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_48.a2d35e.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_482_xbblure/mt_482_xbblure.mat",
+   "dyn/arts/maps/common/trap/trap_482_xbblure/trap_482_xbblure.fbx",
+   "dyn/arts/maps/common/trap/trap_482_xbblure/tx_482_xbblure.tga"
+  ],
+  "materials": [
+   "mt_482_xbblure"
+  ],
+  "textures": [
+   "tx_482_xbblure"
+  ]
+ },
+ {
+  "trap": "trap_483_xbtrophy",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_48.a2d35e.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_483_xbtrophy/mt_trap_483_xbtrophy.mat",
+   "dyn/arts/maps/common/trap/trap_483_xbtrophy/trap_483_xbtrophy.fbx",
+   "dyn/arts/maps/common/trap/trap_483_xbtrophy/tx_trap_483_xbtrophy.tga"
+  ],
+  "materials": [
+   "mt_trap_483_xbtrophy"
+  ],
+  "textures": [
+   "tx_trap_483_xbtrophy"
+  ]
+ },
+ {
+  "trap": "trap_485_xbrandprop",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_48.a2d35e.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_485_xbrandprop/mt_trap_485_xbrandprop.mat",
+   "dyn/arts/maps/common/trap/trap_485_xbrandprop/trap_485_xbrandprop.fbx",
+   "dyn/arts/maps/common/trap/trap_485_xbrandprop/tx_trap_485_xbrandprop.tga"
+  ],
+  "materials": [
+   "mt_trap_485_xbrandprop"
+  ],
+  "textures": [
+   "tx_trap_485_xbrandprop"
+  ]
+ },
+ {
+  "trap": "trap_487_xblfen",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_48.a2d35e.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_487_xblfen/mt_trap_487_xblfen.mat",
+   "dyn/arts/maps/common/trap/trap_487_xblfen/trap_487_xblfen.fbx",
+   "dyn/arts/maps/common/trap/trap_487_xblfen/tx_trap_487_xblfen .tga"
+  ],
+  "materials": [
+   "mt_trap_487_xblfen"
+  ],
+  "textures": [
+   "tx_trap_487_xblfen "
+  ]
+ },
+ {
+  "trap": "trap_488_xbtwod",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_48.a2d35e.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_488_xbtwod/mt_488_xbtwod.mat",
+   "dyn/arts/maps/common/trap/trap_488_xbtwod/trap_488_xbtwod.fbx",
+   "dyn/arts/maps/common/trap/trap_488_xbtwod/tx_488_xbtwod.tga"
+  ],
+  "materials": [
+   "mt_488_xbtwod"
+  ],
+  "textures": [
+   "tx_488_xbtwod"
+  ]
+ },
+ {
+  "trap": "trap_489_xbtrok",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_48.a2d35e.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_489_xbtrok/mt_trap_489_xbtrok.mat",
+   "dyn/arts/maps/common/trap/trap_489_xbtrok/trap_489_xbtrok.fbx",
+   "dyn/arts/maps/common/trap/trap_489_xbtrok/tx_trap_489_xbtrok.tga"
+  ],
+  "materials": [
+   "mt_trap_489_xbtrok"
+  ],
+  "textures": [
+   "tx_trap_489_xbtrok"
+  ]
+ },
+ {
+  "trap": "trap_490_xbtiro",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_49.d8f923.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_490_xbtiro/mt_trap_490_xbtiro.mat",
+   "dyn/arts/maps/common/trap/trap_490_xbtiro/trap_490_xbtiro.fbx",
+   "dyn/arts/maps/common/trap/trap_490_xbtiro/tx_trap_490_xbtiro_a.tga",
+   "dyn/arts/maps/common/trap/trap_490_xbtiro/tx_trap_490_xbtiro_e.tga"
+  ],
+  "materials": [
+   "mt_trap_490_xbtiro"
+  ],
+  "textures": [
+   "tx_trap_490_xbtiro_a",
+   "tx_trap_490_xbtiro_e"
+  ]
+ },
+ {
+  "trap": "trap_491_xbtwal",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_49.d8f923.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_491_xbtwal/mt_491_xbtwal.mat",
+   "dyn/arts/maps/common/trap/trap_491_xbtwal/trap_491_xbtwal.fbx",
+   "dyn/arts/maps/common/trap/trap_491_xbtwal/tx_491_xbtwal.tga"
+  ],
+  "materials": [
+   "mt_491_xbtwal"
+  ],
+  "textures": [
+   "tx_491_xbtwal"
+  ]
+ },
+ {
+  "trap": "trap_493_xbabal",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_49.d8f923.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_493_xbabal/mt_493_xbabal.mat",
+   "dyn/arts/maps/common/trap/trap_493_xbabal/trap_493_xbabal.fbx",
+   "dyn/arts/maps/common/trap/trap_493_xbabal/tx_493_xbabal.tga"
+  ],
+  "materials": [
+   "mt_493_xbabal"
+  ],
+  "textures": [
+   "tx_493_xbabal"
+  ]
+ },
+ {
+  "trap": "trap_513_xb2bas",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_51.ab15dd.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_513_xb2bas/mt_513_xb2bas.mat",
+   "dyn/arts/maps/common/trap/trap_513_xb2bas/trap_513_xb2bas.fbx",
+   "dyn/arts/maps/common/trap/trap_513_xb2bas/tx_513_xb2bas.tga"
+  ],
+  "materials": [
+   "mt_513_xb2bas"
+  ],
+  "textures": [
+   "tx_513_xb2bas"
+  ]
+ },
+ {
+  "trap": "trap_514_xb2brh",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_51.ab15dd.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_514_xb2brh/mt_514_xb2brh.mat",
+   "dyn/arts/maps/common/trap/trap_514_xb2brh/trap_514_xb2brh.fbx",
+   "dyn/arts/maps/common/trap/trap_514_xb2brh/tx_514_xb2brh.tga"
+  ],
+  "materials": [
+   "mt_514_xb2brh"
+  ],
+  "textures": [
+   "tx_514_xb2brh"
+  ]
+ },
+ {
+  "trap": "trap_516_xb2wod",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_51.ab15dd.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_516_xb2wod/mt_trap_516_xb2wod.mat",
+   "dyn/arts/maps/common/trap/trap_516_xb2wod/trap_516_xb2wod.fbx",
+   "dyn/arts/maps/common/trap/trap_516_xb2wod/tx_trap_516_xb2wod.tga"
+  ],
+  "materials": [
+   "mt_trap_516_xb2wod"
+  ],
+  "textures": [
+   "tx_trap_516_xb2wod"
+  ]
+ },
+ {
+  "trap": "trap_517_xb2stn",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_51.ab15dd.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_517_xb2stn/mt_trap_517_xb2stn.mat",
+   "dyn/arts/maps/common/trap/trap_517_xb2stn/trap_517_xb2stn.fbx",
+   "dyn/arts/maps/common/trap/trap_517_xb2stn/tx_trap_517_xb2stn.tga"
+  ],
+  "materials": [
+   "mt_trap_517_xb2stn"
+  ],
+  "textures": [
+   "tx_trap_517_xb2stn"
+  ]
+ },
+ {
+  "trap": "trap_518_xb2irn",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_51.ab15dd.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_518_xb2irn/mt_trap_518_xb2irn.mat",
+   "dyn/arts/maps/common/trap/trap_518_xb2irn/trap_518_xb2irn.fbx",
+   "dyn/arts/maps/common/trap/trap_518_xb2irn/tx_trap_518_xb2irn.tga"
+  ],
+  "materials": [
+   "mt_trap_518_xb2irn"
+  ],
+  "textures": [
+   "tx_trap_518_xb2irn"
+  ]
+ },
+ {
+  "trap": "trap_519_xb2dmn",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_51.ab15dd.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_519_xb2dmn/mt_trap_519_xb2dmn.mat",
+   "dyn/arts/maps/common/trap/trap_519_xb2dmn/trap_519_xb2dmn.fbx",
+   "dyn/arts/maps/common/trap/trap_519_xb2dmn/tx_trap_519_xb2dmn.tga",
+   "dyn/arts/maps/common/trap/trap_519_xb2dmn/tx_trap_519_xb2dmn_e.tga"
+  ],
+  "materials": [
+   "mt_trap_519_xb2dmn"
+  ],
+  "textures": [
+   "tx_trap_519_xb2dmn",
+   "tx_trap_519_xb2dmn_e"
+  ]
+ },
+ {
+  "trap": "trap_521_xb2cmp",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_52.4b94be.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_521_xb2cmp/mt_trap_521_xb2cmp.mat",
+   "dyn/arts/maps/common/trap/trap_521_xb2cmp/trap_521_xb2cmp.fbx",
+   "dyn/arts/maps/common/trap/trap_521_xb2cmp/tx_trap_521_xb2cmp.tga"
+  ],
+  "materials": [
+   "mt_trap_521_xb2cmp"
+  ],
+  "textures": [
+   "tx_trap_521_xb2cmp"
+  ]
+ },
+ {
+  "trap": "trap_522_xb2dor",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_52.4b94be.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_522_xb2dor/mt_trap_522_xb2dor.mat",
+   "dyn/arts/maps/common/trap/trap_522_xb2dor/trap_522_xb2dor.fbx",
+   "dyn/arts/maps/common/trap/trap_522_xb2dor/tx_trap_522_xb2dor.tga"
+  ],
+  "materials": [
+   "mt_trap_522_xb2dor"
+  ],
+  "textures": [
+   "tx_trap_522_xb2dor"
+  ]
+ },
+ {
+  "trap": "trap_524_xb2onf",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_52.4b94be.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_524_xb2onf/mt_trap_524_xb2onf.mat",
+   "dyn/arts/maps/common/trap/trap_524_xb2onf/trap_524_xb2onf.fbx",
+   "dyn/arts/maps/common/trap/trap_524_xb2onf/tx_trap_524_xb2onf.tga",
+   "dyn/arts/maps/common/trap/trap_524_xb2onf/tx_trap_524_xb2onf_e.tga"
+  ],
+  "materials": [
+   "mt_trap_524_xb2onf"
+  ],
+  "textures": [
+   "tx_trap_524_xb2onf",
+   "tx_trap_524_xb2onf_e"
+  ]
+ },
+ {
+  "trap": "trap_525_xb2sta",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_52.4b94be.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_525_xb2sta/mt_trap_525_xb2sta.mat",
+   "dyn/arts/maps/common/trap/trap_525_xb2sta/trap_525_xb2sta.fbx",
+   "dyn/arts/maps/common/trap/trap_525_xb2sta/tx_trap_525_xb2sta.tga",
+   "dyn/arts/maps/common/trap/trap_525_xb2sta/tx_trap_525_xb2sta_e.tga"
+  ],
+  "materials": [
+   "mt_trap_525_xb2sta"
+  ],
+  "textures": [
+   "tx_trap_525_xb2sta",
+   "tx_trap_525_xb2sta_e"
+  ]
+ },
+ {
+  "trap": "trap_526_xb2sit",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_52.4b94be.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_526_xb2sit/mt_trap_526_xb2sit.mat",
+   "dyn/arts/maps/common/trap/trap_526_xb2sit/trap_526_xb2sit .fbx",
+   "dyn/arts/maps/common/trap/trap_526_xb2sit/tx_trap_526_xb2sit.tga",
+   "dyn/arts/maps/common/trap/trap_526_xb2sit/tx_trap_526_xb2sit_e.tga"
+  ],
+  "materials": [
+   "mt_trap_526_xb2sit"
+  ],
+  "textures": [
+   "tx_trap_526_xb2sit",
+   "tx_trap_526_xb2sit_e"
+  ]
+ },
+ {
+  "trap": "trap_527_xb2tml",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_52.4b94be.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_527_xb2tml/mt_trap_527_xb2tml.mat",
+   "dyn/arts/maps/common/trap/trap_527_xb2tml/trap_527_xb2tml.fbx",
+   "dyn/arts/maps/common/trap/trap_527_xb2tml/tx_trap_527_xb2tml.tga",
+   "dyn/arts/maps/common/trap/trap_527_xb2tml/tx_trap_527_xb2tml_e.tga"
+  ],
+  "materials": [
+   "mt_trap_527_xb2tml"
+  ],
+  "textures": [
+   "tx_trap_527_xb2tml",
+   "tx_trap_527_xb2tml_e"
+  ]
+ },
+ {
+  "trap": "trap_529_xb2crv",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_52.4b94be.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_529_xb2crv/mt_trap_529_xb2crv.mat",
+   "dyn/arts/maps/common/trap/trap_529_xb2crv/trap_529_xb2crv.fbx",
+   "dyn/arts/maps/common/trap/trap_529_xb2crv/tx_trap_529_xb2crv.tga",
+   "dyn/arts/maps/common/trap/trap_529_xb2crv/tx_trap_529_xb2crv_e.tga"
+  ],
+  "materials": [
+   "mt_trap_529_xb2crv"
+  ],
+  "textures": [
+   "tx_trap_529_xb2crv",
+   "tx_trap_529_xb2crv_e"
+  ]
+ },
+ {
+  "trap": "trap_529_xb2trk",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_52.4b94be.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_529_xb2trk/mt_trap_529_xb2trk.mat",
+   "dyn/arts/maps/common/trap/trap_529_xb2trk/trap_529_xb2trk.fbx",
+   "dyn/arts/maps/common/trap/trap_529_xb2trk/tx_trap_529_xb2trk.tga",
+   "dyn/arts/maps/common/trap/trap_529_xb2trk/tx_trap_529_xb2trk_e.tga"
+  ],
+  "materials": [
+   "mt_trap_529_xb2trk"
+  ],
+  "textures": [
+   "tx_trap_529_xb2trk",
+   "tx_trap_529_xb2trk_e"
+  ]
+ },
+ {
+  "trap": "trap_532_xb2shb",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_53.f6e462.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_532_xb2shb/mt_trap_532_xb2shb.mat",
+   "dyn/arts/maps/common/trap/trap_532_xb2shb/trap_532_xb2shb.fbx",
+   "dyn/arts/maps/common/trap/trap_532_xb2shb/tx_trap_532_xb2shb.tga"
+  ],
+  "materials": [
+   "mt_trap_532_xb2shb"
+  ],
+  "textures": [
+   "tx_trap_532_xb2shb"
+  ]
+ },
+ {
+  "trap": "trap_534_xb2cmu",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_53.f6e462.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_534_xb2cmu/mt_trap_534_xb2cmu.mat",
+   "dyn/arts/maps/common/trap/trap_534_xb2cmu/trap_534_xb2cmu.fbx",
+   "dyn/arts/maps/common/trap/trap_534_xb2cmu/tx_trap_534_xb2cmu.tga"
+  ],
+  "materials": [
+   "mt_trap_534_xb2cmu"
+  ],
+  "textures": [
+   "tx_trap_534_xb2cmu"
+  ]
+ },
+ {
+  "trap": "trap_544_xb2fmr",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_54.a7c920.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_544_xb2fmr/mt_trap_544_xb2fmr.mat",
+   "dyn/arts/maps/common/trap/trap_544_xb2fmr/trap_544_xb2fmr.fbx",
+   "dyn/arts/maps/common/trap/trap_544_xb2fmr/tx_trap_544_xb2fmr.tga"
+  ],
+  "materials": [
+   "mt_trap_544_xb2fmr"
+  ],
+  "textures": [
+   "tx_trap_544_xb2fmr"
+  ]
+ },
+ {
+  "trap": "trap_545_xb2fmf",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_54.a7c920.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_545_xb2fmf/mt_trap_545_xb2fmf.mat",
+   "dyn/arts/maps/common/trap/trap_545_xb2fmf/trap_545_xb2fmf.fbx",
+   "dyn/arts/maps/common/trap/trap_545_xb2fmf/tx_trap_545_xb2fmf.tga"
+  ],
+  "materials": [
+   "mt_trap_545_xb2fmf"
+  ],
+  "textures": [
+   "tx_trap_545_xb2fmf"
+  ]
+ },
+ {
+  "trap": "trap_546_xb2fmr2",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_54.a7c920.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_546_xb2fmr2/mt_trap_546_xb2fmr2.mat",
+   "dyn/arts/maps/common/trap/trap_546_xb2fmr2/trap_546_xb2fmr2.fbx",
+   "dyn/arts/maps/common/trap/trap_546_xb2fmr2/tx_trap_546_xb2fmr2.tga"
+  ],
+  "materials": [
+   "mt_trap_546_xb2fmr2"
+  ],
+  "textures": [
+   "tx_trap_546_xb2fmr2"
+  ]
+ },
+ {
+  "trap": "trap_547_xb2fmf2",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_54.a7c920.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_547_xb2fmf2/mt_trap_547_xb2fmf2.mat",
+   "dyn/arts/maps/common/trap/trap_547_xb2fmf2/trap_547_xb2fmf2.fbx",
+   "dyn/arts/maps/common/trap/trap_547_xb2fmf2/tx_trap_547_xb2fmf2.tga"
+  ],
+  "materials": [
+   "mt_trap_547_xb2fmf2"
+  ],
+  "textures": [
+   "tx_trap_547_xb2fmf2"
+  ]
+ },
+ {
+  "trap": "trap_548_xb2spk",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_54.a7c920.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_548_xb2spk/mt_trap_548_xb2spk.mat",
+   "dyn/arts/maps/common/trap/trap_548_xb2spk/trap_548_xb2spk.fbx",
+   "dyn/arts/maps/common/trap/trap_548_xb2spk/tx_trap_548_xb2spk.tga"
+  ],
+  "materials": [
+   "mt_trap_548_xb2spk"
+  ],
+  "textures": [
+   "tx_trap_548_xb2spk"
+  ]
+ },
+ {
+  "trap": "trap_549_xb2pwr",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_54.a7c920.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_549_xb2pwr/mt_trap_549_xb2pwr.mat",
+   "dyn/arts/maps/common/trap/trap_549_xb2pwr/trap_549_xb2pwr.fbx",
+   "dyn/arts/maps/common/trap/trap_549_xb2pwr/tx_trap_549_xb2pwr.tga"
+  ],
+  "materials": [
+   "mt_trap_549_xb2pwr"
+  ],
+  "textures": [
+   "tx_trap_549_xb2pwr"
+  ]
+ },
+ {
+  "trap": "trap_550_xb2ltr",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_55.70aedc.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_550_xb2ltr/mt_trap_550_xb2ltr.mat",
+   "dyn/arts/maps/common/trap/trap_550_xb2ltr/trap_550_xb2ltr.fbx",
+   "dyn/arts/maps/common/trap/trap_550_xb2ltr/tx_trap_550_xb2ltr.tga"
+  ],
+  "materials": [
+   "mt_trap_550_xb2ltr"
+  ],
+  "textures": [
+   "tx_trap_550_xb2ltr"
+  ]
+ },
+ {
+  "trap": "trap_555_xb2cbp",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_55.70aedc.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_555_xb2cbp/mt_trap_555_xb2cbp.mat",
+   "dyn/arts/maps/common/trap/trap_555_xb2cbp/trap_555_xb2cbp_01.fbx",
+   "dyn/arts/maps/common/trap/trap_555_xb2cbp/trap_555_xb2cbp_02.fbx",
+   "dyn/arts/maps/common/trap/trap_555_xb2cbp/tx_trap_555_xb2cbp.tga"
+  ],
+  "materials": [
+   "mt_trap_555_xb2cbp"
+  ],
+  "textures": [
+   "tx_trap_555_xb2cbp"
+  ]
+ },
+ {
+  "trap": "trap_556_xb2cbp2",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_55.70aedc.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_556_xb2cbp2/mt_trap_556_xb2cbp2.mat",
+   "dyn/arts/maps/common/trap/trap_556_xb2cbp2/trap_556_xb2cbp2.fbx",
+   "dyn/arts/maps/common/trap/trap_556_xb2cbp2/tx_trap_556_xb2cbp2.tga"
+  ],
+  "materials": [
+   "mt_trap_556_xb2cbp2"
+  ],
+  "textures": [
+   "tx_trap_556_xb2cbp2"
+  ]
+ },
+ {
+  "trap": "trap_558_xb2ppt",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_55.70aedc.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_558_xb2ppt/mt_trap_558_xb2ppt.mat",
+   "dyn/arts/maps/common/trap/trap_558_xb2ppt/trap_558_xb2ppt.fbx",
+   "dyn/arts/maps/common/trap/trap_558_xb2ppt/tx_trap_558_xb2ppt.tga"
+  ],
+  "materials": [
+   "mt_trap_558_xb2ppt"
+  ],
+  "textures": [
+   "tx_trap_558_xb2ppt"
+  ]
+ },
+ {
+  "trap": "trap_579_xb2efc2",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_57.e9e854.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_579_xb2efc2/mt_trap_579_xb2efc2.mat",
+   "dyn/arts/maps/common/trap/trap_579_xb2efc2/trap_579_xb2efc2.fbx",
+   "dyn/arts/maps/common/trap/trap_579_xb2efc2/tx_trap_579_xb2efc2.tga"
+  ],
+  "materials": [
+   "mt_trap_579_xb2efc2"
+  ],
+  "textures": [
+   "tx_trap_579_xb2efc2"
+  ]
+ },
+ {
+  "trap": "trap_582_xb2dstr",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_58.b34fb4.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_582_xb2dstr/mt_trap_582_xb2dstr.mat",
+   "dyn/arts/maps/common/trap/trap_582_xb2dstr/trap_582_xb2dstr.fbx",
+   "dyn/arts/maps/common/trap/trap_582_xb2dstr/tx_trap_582_xb2dstr.tga"
+  ],
+  "materials": [
+   "mt_trap_582_xb2dstr"
+  ],
+  "textures": [
+   "tx_trap_582_xb2dstr"
+  ]
+ },
+ {
+  "trap": "trap_583_xb2fstr",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_58.b34fb4.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_583_xb2fstr/mt_trap_583_xb2fstr.mat",
+   "dyn/arts/maps/common/trap/trap_583_xb2fstr/trap_583_xb2fstr.fbx",
+   "dyn/arts/maps/common/trap/trap_583_xb2fstr/tx_trap_583_xb2fstr.tga"
+  ],
+  "materials": [
+   "mt_trap_583_xb2fstr"
+  ],
+  "textures": [
+   "tx_trap_583_xb2fstr"
+  ]
+ },
+ {
+  "trap": "trap_584_xb2mkstr",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_58.b34fb4.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_584_xb2mkstr/mt_trap_584_xb2mkstr.mat",
+   "dyn/arts/maps/common/trap/trap_584_xb2mkstr/trap_584_xb2mkstr.fbx",
+   "dyn/arts/maps/common/trap/trap_584_xb2mkstr/tx_trap_584_xb2mkstr.tga"
+  ],
+  "materials": [
+   "mt_trap_584_xb2mkstr"
+  ],
+  "textures": [
+   "tx_trap_584_xb2mkstr"
+  ]
+ },
+ {
+  "trap": "trap_585_xb2hwstr",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_58.b34fb4.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_585_xb2hwstr/mt_trap_585_xb2hwstr.mat",
+   "dyn/arts/maps/common/trap/trap_585_xb2hwstr/trap_585_xb2hwstr.fbx",
+   "dyn/arts/maps/common/trap/trap_585_xb2hwstr/tx_trap_585_xb2hwstr.tga"
+  ],
+  "materials": [
+   "mt_trap_585_xb2hwstr"
+  ],
+  "textures": [
+   "tx_trap_585_xb2hwstr"
+  ]
+ },
+ {
+  "trap": "trap_586_xb2eqstr",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_58.b34fb4.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_586_xb2eqstr/mt_trap_586_xb2eqstr.mat",
+   "dyn/arts/maps/common/trap/trap_586_xb2eqstr/trap_586_xb2eqstr.fbx",
+   "dyn/arts/maps/common/trap/trap_586_xb2eqstr/tx_trap_586_xb2eqstr.tga"
+  ],
+  "materials": [
+   "mt_trap_586_xb2eqstr"
+  ],
+  "textures": [
+   "tx_trap_586_xb2eqstr"
+  ]
+ },
+ {
+  "trap": "trap_587_xb2sqr",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_58.b34fb4.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_587_xb2sqr/mt_trap_587_xb2sqr.mat",
+   "dyn/arts/maps/common/trap/trap_587_xb2sqr/trap_587_xb2sqr.fbx",
+   "dyn/arts/maps/common/trap/trap_587_xb2sqr/tx_trap_587_xb2sqr.tga",
+   "dyn/arts/maps/common/trap/trap_587_xb2sqr/tx_trap_587_xb2sqr_e.tga"
+  ],
+  "materials": [
+   "mt_trap_587_xb2sqr"
+  ],
+  "textures": [
+   "tx_trap_587_xb2sqr",
+   "tx_trap_587_xb2sqr_e"
+  ]
+ },
+ {
+  "trap": "trap_588_xb2ord",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_58.b34fb4.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_588_xb2ord/mt_trap_588_xb2ord.mat",
+   "dyn/arts/maps/common/trap/trap_588_xb2ord/trap_588_xb2ord_1.fbx",
+   "dyn/arts/maps/common/trap/trap_588_xb2ord/trap_588_xb2ord_2.fbx",
+   "dyn/arts/maps/common/trap/trap_588_xb2ord/trap_588_xb2ord_3.fbx",
+   "dyn/arts/maps/common/trap/trap_588_xb2ord/trap_588_xb2ord_4.fbx",
+   "dyn/arts/maps/common/trap/trap_588_xb2ord/trap_588_xb2ord_5.fbx",
+   "dyn/arts/maps/common/trap/trap_588_xb2ord/trap_588_xb2ord_6.fbx",
+   "dyn/arts/maps/common/trap/trap_588_xb2ord/tx_trap_588_xb2ord.tga"
+  ],
+  "materials": [
+   "mt_trap_588_xb2ord"
+  ],
+  "textures": [
+   "tx_trap_588_xb2ord"
+  ]
+ },
+ {
+  "trap": "trap_589_xb2ocnl",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_58.b34fb4.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_589_xb2ocnl/mt_trap_589_qiao.mat",
+   "dyn/arts/maps/common/trap/trap_589_xb2ocnl/mt_trap_589_xb2ocnl.mat",
+   "dyn/arts/maps/common/trap/trap_589_xb2ocnl/mt_trap_589_xb2ocnl_water01.mat",
+   "dyn/arts/maps/common/trap/trap_589_xb2ocnl/trap_589_xb2ocnl.fbx",
+   "dyn/arts/maps/common/trap/trap_589_xb2ocnl/trap_589_xb2ocnl_1.fbx",
+   "dyn/arts/maps/common/trap/trap_589_xb2ocnl/trap_589_xb2ocnl_10.fbx",
+   "dyn/arts/maps/common/trap/trap_589_xb2ocnl/trap_589_xb2ocnl_2.fbx",
+   "dyn/arts/maps/common/trap/trap_589_xb2ocnl/trap_589_xb2ocnl_3.fbx",
+   "dyn/arts/maps/common/trap/trap_589_xb2ocnl/trap_589_xb2ocnl_4.fbx",
+   "dyn/arts/maps/common/trap/trap_589_xb2ocnl/trap_589_xb2ocnl_5.fbx",
+   "dyn/arts/maps/common/trap/trap_589_xb2ocnl/trap_589_xb2ocnl_6.fbx",
+   "dyn/arts/maps/common/trap/trap_589_xb2ocnl/trap_589_xb2ocnl_7.fbx",
+   "dyn/arts/maps/common/trap/trap_589_xb2ocnl/trap_589_xb2ocnl_8.fbx",
+   "dyn/arts/maps/common/trap/trap_589_xb2ocnl/trap_589_xb2ocnl_9.fbx",
+   "dyn/arts/maps/common/trap/trap_589_xb2ocnl/tx_trap_589_qiao.tga",
+   "dyn/arts/maps/common/trap/trap_589_xb2ocnl/tx_trap_589_xb2ocnl.tga",
+   "dyn/arts/maps/common/trap/trap_589_xb2ocnl/tx_trap_589_xb2ocnl_e.tga",
+   "dyn/arts/maps/common/trap/trap_589_xb2ocnl/tx_trap_589_xb2ocnl_water_normal3.jpg",
+   "dyn/arts/maps/common/trap/trap_589_xb2ocnl/tx_trap_589_xb2ocnl_water_normal4.jpg"
+  ],
+  "materials": [
+   "mt_trap_589_qiao",
+   "mt_trap_589_xb2ocnl",
+   "mt_trap_589_xb2ocnl_water01"
+  ],
+  "textures": [
+   "tx_trap_589_qiao",
+   "tx_trap_589_xb2ocnl",
+   "tx_trap_589_xb2ocnl_e"
+  ]
+ },
+ {
+  "trap": "trap_590_xb2oflr",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_59.e23b07.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_590_xb2oflr/mt_trap_590_xb2oflr_1.mat",
+   "dyn/arts/maps/common/trap/trap_590_xb2oflr/mt_trap_590_xb2oflr_2.mat",
+   "dyn/arts/maps/common/trap/trap_590_xb2oflr/mt_trap_590_xb2oflr_3.mat",
+   "dyn/arts/maps/common/trap/trap_590_xb2oflr/trap_590_xb2oflr.fbx",
+   "dyn/arts/maps/common/trap/trap_590_xb2oflr/tx_trap_590_xb2oflr_1.tga",
+   "dyn/arts/maps/common/trap/trap_590_xb2oflr/tx_trap_590_xb2oflr_2.tga",
+   "dyn/arts/maps/common/trap/trap_590_xb2oflr/tx_trap_590_xb2oflr_3.tga"
+  ],
+  "materials": [
+   "mt_trap_590_xb2oflr_1",
+   "mt_trap_590_xb2oflr_2",
+   "mt_trap_590_xb2oflr_3"
+  ],
+  "textures": [
+   "tx_trap_590_xb2oflr_1",
+   "tx_trap_590_xb2oflr_2",
+   "tx_trap_590_xb2oflr_3"
+  ]
+ },
+ {
+  "trap": "trap_591_xb2orm",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_59.e23b07.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_591_xb2orm/mt_trap_591_xb2orm.mat",
+   "dyn/arts/maps/common/trap/trap_591_xb2orm/trap_591_xb2orm.fbx",
+   "dyn/arts/maps/common/trap/trap_591_xb2orm/tx_trap_591_xb2orm.tga"
+  ],
+  "materials": [
+   "mt_trap_591_xb2orm"
+  ],
+  "textures": [
+   "tx_trap_591_xb2orm"
+  ]
+ },
+ {
+  "trap": "trap_592_xb2orm2",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_59.e23b07.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_592_xb2orm2/mt_trap_592_xb2orm2.mat",
+   "dyn/arts/maps/common/trap/trap_592_xb2orm2/trap_592_xb2orm2.fbx",
+   "dyn/arts/maps/common/trap/trap_592_xb2orm2/tx_trap_592_xb2orm2.tga"
+  ],
+  "materials": [
+   "mt_trap_592_xb2orm2"
+  ],
+  "textures": [
+   "tx_trap_592_xb2orm2"
+  ]
+ },
+ {
+  "trap": "trap_593_xb2obdg",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_59.e23b07.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_593_xb2obdg/mt_trap_593_xb2obdg.mat",
+   "dyn/arts/maps/common/trap/trap_593_xb2obdg/trap_593_xb2obdg.fbx",
+   "dyn/arts/maps/common/trap/trap_593_xb2obdg/tx_trap_593_xb2obdg.tga"
+  ],
+  "materials": [
+   "mt_trap_593_xb2obdg"
+  ],
+  "textures": [
+   "tx_trap_593_xb2obdg"
+  ]
+ },
+ {
+  "trap": "trap_594_xb2ostn",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_59.e23b07.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_594_xb2ostn/mt_trap_594_xb2ostn.mat",
+   "dyn/arts/maps/common/trap/trap_594_xb2ostn/trap_594_xb2ostn.fbx",
+   "dyn/arts/maps/common/trap/trap_594_xb2ostn/tx_trap_594_xb2ostn_d.tga",
+   "dyn/arts/maps/common/trap/trap_594_xb2ostn/tx_trap_594_xb2ostn_e.tga",
+   "dyn/arts/maps/common/trap/trap_594_xb2ostn/tx_trap_594_xb2ostn_m.tga",
+   "dyn/arts/maps/common/trap/trap_594_xb2ostn/tx_trap_594_xb2ostn_n.tga"
+  ],
+  "materials": [
+   "mt_trap_594_xb2ostn"
+  ],
+  "textures": [
+   "tx_trap_594_xb2ostn_d",
+   "tx_trap_594_xb2ostn_e",
+   "tx_trap_594_xb2ostn_m",
+   "tx_trap_594_xb2ostn_n"
+  ]
+ },
+ {
+  "trap": "trap_595_xb2otph",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_59.e23b07.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_595_xb2otph/mt_trap_595_xb2otph_1.mat",
+   "dyn/arts/maps/common/trap/trap_595_xb2otph/mt_trap_595_xb2otph_2.mat",
+   "dyn/arts/maps/common/trap/trap_595_xb2otph/mt_trap_595_xb2otph_3.mat",
+   "dyn/arts/maps/common/trap/trap_595_xb2otph/trap_595_xb2otph.fbx",
+   "dyn/arts/maps/common/trap/trap_595_xb2otph/tx_trap_595_xb2otph_1.tga",
+   "dyn/arts/maps/common/trap/trap_595_xb2otph/tx_trap_595_xb2otph_2.tga",
+   "dyn/arts/maps/common/trap/trap_595_xb2otph/tx_trap_595_xb2otph_3.tga"
+  ],
+  "materials": [
+   "mt_trap_595_xb2otph_1",
+   "mt_trap_595_xb2otph_2",
+   "mt_trap_595_xb2otph_3"
+  ],
+  "textures": [
+   "tx_trap_595_xb2otph_1",
+   "tx_trap_595_xb2otph_2",
+   "tx_trap_595_xb2otph_3"
+  ]
+ },
+ {
+  "trap": "trap_596_xb2obds",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_59.e23b07.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_596_xb2obds/mt_trap_596_xb2obds.mat",
+   "dyn/arts/maps/common/trap/trap_596_xb2obds/trap_596_xb2obds.fbx",
+   "dyn/arts/maps/common/trap/trap_596_xb2obds/tx_trap_596_xb2obds.tga"
+  ],
+  "materials": [
+   "mt_trap_596_xb2obds"
+  ],
+  "textures": [
+   "tx_trap_596_xb2obds"
+  ]
+ },
+ {
+  "trap": "trap_604_xb2ofb",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_60.eff0ac.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb/mt_trap_604_xb2ofb.mat",
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb/mt_trap_604_xb2ofb_a.mat",
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb/trap_604_xb2ofb.fbx",
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb/tx_trap_604_xb2ofb_d.tga",
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb/tx_trap_604_xb2ofb_e.tga",
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb/tx_trap_604_xb2ofb_n.tga",
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb/tx_trap_604_xb2ofb_r.tga"
+  ],
+  "materials": [
+   "mt_trap_604_xb2ofb",
+   "mt_trap_604_xb2ofb_a"
+  ],
+  "textures": [
+   "tx_trap_604_xb2ofb_d",
+   "tx_trap_604_xb2ofb_e",
+   "tx_trap_604_xb2ofb_n",
+   "tx_trap_604_xb2ofb_r"
+  ]
+ },
+ {
+  "trap": "trap_604_xb2ofb2",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_60.eff0ac.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb2/mt_trap_604_xb2ofb2.mat",
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb2/mt_trap_604_xb2ofb2_a.mat",
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb2/trap_604_xb2ofb2.fbx",
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb2/tx_trap_604_xb2ofb2_d.tga",
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb2/tx_trap_604_xb2ofb2_e.tga",
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb2/tx_trap_604_xb2ofb2_n.tga",
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb2/tx_trap_604_xb2ofb2_r.tga"
+  ],
+  "materials": [
+   "mt_trap_604_xb2ofb2",
+   "mt_trap_604_xb2ofb2_a"
+  ],
+  "textures": [
+   "tx_trap_604_xb2ofb2_d",
+   "tx_trap_604_xb2ofb2_e",
+   "tx_trap_604_xb2ofb2_n",
+   "tx_trap_604_xb2ofb2_r"
+  ]
+ },
+ {
+  "trap": "trap_604_xb2ofb3",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_60.eff0ac.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb3/mt_trap_604_xb2ofb3.mat",
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb3/mt_trap_604_xb2ofb3_a.mat",
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb3/trap_604_xb2ofb3.fbx",
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb3/tx_trap_604_xb2ofb3_d.tga",
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb3/tx_trap_604_xb2ofb3_e.tga",
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb3/tx_trap_604_xb2ofb3_n.tga",
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb3/tx_trap_604_xb2ofb3_r.tga"
+  ],
+  "materials": [
+   "mt_trap_604_xb2ofb3",
+   "mt_trap_604_xb2ofb3_a"
+  ],
+  "textures": [
+   "tx_trap_604_xb2ofb3_d",
+   "tx_trap_604_xb2ofb3_e",
+   "tx_trap_604_xb2ofb3_n",
+   "tx_trap_604_xb2ofb3_r"
+  ]
+ },
+ {
+  "trap": "trap_604_xb2ofb4",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_60.eff0ac.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb4/mt_trap_604_xb2ofb4.mat",
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb4/mt_trap_604_xb2ofb4_a.mat",
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb4/trap_604_xb2ofb4.fbx",
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb4/tx_trap_604_xb2ofb4_d.tga",
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb4/tx_trap_604_xb2ofb4_e.tga",
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb4/tx_trap_604_xb2ofb4_n.tga",
+   "dyn/arts/maps/common/trap/trap_604_xb2ofb4/tx_trap_604_xb2ofb4_r.tga"
+  ],
+  "materials": [
+   "mt_trap_604_xb2ofb4",
+   "mt_trap_604_xb2ofb4_a"
+  ],
+  "textures": [
+   "tx_trap_604_xb2ofb4_d",
+   "tx_trap_604_xb2ofb4_e",
+   "tx_trap_604_xb2ofb4_n",
+   "tx_trap_604_xb2ofb4_r"
+  ]
+ },
+ {
+  "trap": "trap_605_xb2ofct",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_60.eff0ac.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_605_xb2ofct/mt_trap_605_xb2ofct.mat",
+   "dyn/arts/maps/common/trap/trap_605_xb2ofct/trap_605_xb2ofct.fbx",
+   "dyn/arts/maps/common/trap/trap_605_xb2ofct/tx_trap_605_xb2ofct.tga",
+   "dyn/arts/maps/common/trap/trap_605_xb2ofct/tx_trap_605_xb2ofct_e.tga"
+  ],
+  "materials": [
+   "mt_trap_605_xb2ofct"
+  ],
+  "textures": [
+   "tx_trap_605_xb2ofct",
+   "tx_trap_605_xb2ofct_e"
+  ]
+ },
+ {
+  "trap": "trap_606_xb2org",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_60.eff0ac.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_606_xb2org/mt_trap_606_xb2org.mat",
+   "dyn/arts/maps/common/trap/trap_606_xb2org/trap_606_xb2org.fbx",
+   "dyn/arts/maps/common/trap/trap_606_xb2org/tx_trap_606_xb2org.tga"
+  ],
+  "materials": [
+   "mt_trap_606_xb2org"
+  ],
+  "textures": [
+   "tx_trap_606_xb2org"
+  ]
+ },
+ {
+  "trap": "trap_606_xb2org2",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_60.eff0ac.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_606_xb2org2/mt_trap_606_xb2org2.mat",
+   "dyn/arts/maps/common/trap/trap_606_xb2org2/trap_606_xb2org2.fbx",
+   "dyn/arts/maps/common/trap/trap_606_xb2org2/tx_trap_606_xb2org2.tga"
+  ],
+  "materials": [
+   "mt_trap_606_xb2org2"
+  ],
+  "textures": [
+   "tx_trap_606_xb2org2"
+  ]
+ },
+ {
+  "trap": "trap_606_xb2org3",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_60.eff0ac.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_606_xb2org3/mt_trap_606_xb2org3.mat",
+   "dyn/arts/maps/common/trap/trap_606_xb2org3/trap_606_xb2org3.fbx",
+   "dyn/arts/maps/common/trap/trap_606_xb2org3/tx_trap_606_xb2org3.tga"
+  ],
+  "materials": [
+   "mt_trap_606_xb2org3"
+  ],
+  "textures": [
+   "tx_trap_606_xb2org3"
+  ]
+ },
+ {
+  "trap": "trap_609_xb2opwr",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_60.eff0ac.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_609_xb2opwr/mt_trap_609_xb2opwr.mat",
+   "dyn/arts/maps/common/trap/trap_609_xb2opwr/mt_trap_609_xb2opwr2.mat",
+   "dyn/arts/maps/common/trap/trap_609_xb2opwr/trap_609_xb2opwr.fbx",
+   "dyn/arts/maps/common/trap/trap_609_xb2opwr/trap_609_xb2opwr2.fbx",
+   "dyn/arts/maps/common/trap/trap_609_xb2opwr/tx_trap_609_xb2opwr.tga",
+   "dyn/arts/maps/common/trap/trap_609_xb2opwr/tx_trap_609_xb2opwr2.tga"
+  ],
+  "materials": [
+   "mt_trap_609_xb2opwr",
+   "mt_trap_609_xb2opwr2"
+  ],
+  "textures": [
+   "tx_trap_609_xb2opwr",
+   "tx_trap_609_xb2opwr2"
+  ]
+ },
+ {
+  "trap": "trap_610_xb2ofnt",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_61.78fabd.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_610_xb2ofnt/mt_trap_610_xb2ofnt.mat",
+   "dyn/arts/maps/common/trap/trap_610_xb2ofnt/mt_trap_610_xb2ofnt_water01.mat",
+   "dyn/arts/maps/common/trap/trap_610_xb2ofnt/trap_610_xb2ofnt.fbx",
+   "dyn/arts/maps/common/trap/trap_610_xb2ofnt/tx_trap_610_xb2ofnt.tga",
+   "dyn/arts/maps/common/trap/trap_610_xb2ofnt/tx_trap_610_xb2ofnt_water_normal3.jpg",
+   "dyn/arts/maps/common/trap/trap_610_xb2ofnt/tx_trap_610_xb2ofnt_water_normal4.jpg"
+  ],
+  "materials": [
+   "mt_trap_610_xb2ofnt",
+   "mt_trap_610_xb2ofnt_water01"
+  ],
+  "textures": [
+   "tx_trap_610_xb2ofnt"
+  ]
+ },
+ {
+  "trap": "trap_612_xb2obch",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_61.78fabd.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_612_xb2obch/mt_trap_612_xb2obch.mat",
+   "dyn/arts/maps/common/trap/trap_612_xb2obch/trap_612_xb2obch.fbx",
+   "dyn/arts/maps/common/trap/trap_612_xb2obch/tx_612_xb2obch.tga"
+  ],
+  "materials": [
+   "mt_trap_612_xb2obch"
+  ],
+  "textures": [
+   "tx_612_xb2obch"
+  ]
+ },
+ {
+  "trap": "trap_629_xb2frt",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_62.d85228.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_629_xb2frt/mt_trap_629_xb2frt.mat",
+   "dyn/arts/maps/common/trap/trap_629_xb2frt/trap_629_xb2frt.fbx",
+   "dyn/arts/maps/common/trap/trap_629_xb2frt/tx_trap_629_xb2frt.tga"
+  ],
+  "materials": [
+   "mt_trap_629_xb2frt"
+  ],
+  "textures": [
+   "tx_trap_629_xb2frt"
+  ]
+ },
+ {
+  "trap": "trap_630_xb2als",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_63.e942c4.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_630_xb2als/mt_trap_630_xb2als.mat",
+   "dyn/arts/maps/common/trap/trap_630_xb2als/trap_630_xb2als.fbx",
+   "dyn/arts/maps/common/trap/trap_630_xb2als/tx_trap_630_xb2als.tga"
+  ],
+  "materials": [
+   "mt_trap_630_xb2als"
+  ],
+  "textures": [
+   "tx_trap_630_xb2als"
+  ]
+ },
+ {
+  "trap": "trap_635_xb2owdp",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_63.e942c4.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_635_xb2owdp/mt_trap_635_xb2owdp.mat",
+   "dyn/arts/maps/common/trap/trap_635_xb2owdp/trap_635_xb2owdp.fbx",
+   "dyn/arts/maps/common/trap/trap_635_xb2owdp/tx_trap_635_xb2owdp.tga"
+  ],
+  "materials": [
+   "mt_trap_635_xb2owdp"
+  ],
+  "textures": [
+   "tx_trap_635_xb2owdp"
+  ]
+ },
+ {
+  "trap": "trap_636_xb2ostnp",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_63.e942c4.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_636_xb2ostnp/mt_trap_636_xb2ostnp.mat",
+   "dyn/arts/maps/common/trap/trap_636_xb2ostnp/trap_636_xb2ostnp.fbx",
+   "dyn/arts/maps/common/trap/trap_636_xb2ostnp/tx_trap_636_xb2ostnp.tga"
+  ],
+  "materials": [
+   "mt_trap_636_xb2ostnp"
+  ],
+  "textures": [
+   "tx_trap_636_xb2ostnp"
+  ]
+ },
+ {
+  "trap": "trap_637_xb2oirnp",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_63.e942c4.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_637_xb2oirnp/mt_trap_637_xb2oirnp.mat",
+   "dyn/arts/maps/common/trap/trap_637_xb2oirnp/trap_637_xb2oirnp.fbx",
+   "dyn/arts/maps/common/trap/trap_637_xb2oirnp/tx_trap_637_xb2oirnp_a.tga",
+   "dyn/arts/maps/common/trap/trap_637_xb2oirnp/tx_trap_637_xb2oirnp_e.tga"
+  ],
+  "materials": [
+   "mt_trap_637_xb2oirnp"
+  ],
+  "textures": [
+   "tx_trap_637_xb2oirnp_a",
+   "tx_trap_637_xb2oirnp_e"
+  ]
+ },
+ {
+  "trap": "trap_638_xb2oafkp",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_63.e942c4.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_638_xb2oafkp/mt_trap_638_xb2oafkp.mat",
+   "dyn/arts/maps/common/trap/trap_638_xb2oafkp/trap_638_xb2oafkp.fbx",
+   "dyn/arts/maps/common/trap/trap_638_xb2oafkp/tx_trap_638_xb2oafkp.tga"
+  ],
+  "materials": [
+   "mt_trap_638_xb2oafkp"
+  ],
+  "textures": [
+   "tx_trap_638_xb2oafkp"
+  ]
+ },
+ {
+  "trap": "trap_639_xb2ohfct",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_63.e942c4.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_639_xb2ohfct/mt_trap_639_xb2ohfct.mat",
+   "dyn/arts/maps/common/trap/trap_639_xb2ohfct/trap_639_xb2ohfct.fbx",
+   "dyn/arts/maps/common/trap/trap_639_xb2ohfct/tx_trap_639_xb2ohfct.tga"
+  ],
+  "materials": [
+   "mt_trap_639_xb2ohfct"
+  ],
+  "textures": [
+   "tx_trap_639_xb2ohfct"
+  ]
+ },
+ {
+  "trap": "trap_766_duelwal",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_76.d34a3d.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_766_duelwal/mt_trap_766_duelwal.mat",
+   "dyn/arts/maps/common/trap/trap_766_duelwal/trap_766_duelwal.fbx",
+   "dyn/arts/maps/common/trap/trap_766_duelwal/tx_trap_766_duelwal.tga"
+  ],
+  "materials": [
+   "mt_trap_766_duelwal"
+  ],
+  "textures": [
+   "tx_trap_766_duelwal"
+  ]
+ },
+ {
+  "trap": "trap_778_giatow",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_77.df2b69.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_778_giatow/mt_778_giatow.mat",
+   "dyn/arts/maps/common/trap/trap_778_giatow/trap_778_giatow.fbx",
+   "dyn/arts/maps/common/trap/trap_778_giatow/tx_778_giatow.tga"
+  ],
+  "materials": [
+   "mt_778_giatow"
+  ],
+  "textures": [
+   "tx_778_giatow"
+  ]
+ },
+ {
+  "trap": "trap_stamp",
+  "files": [
+   "arts\\maps\\common\\trap\\trap_stamp\\mt_trap_stamp.57970d.ab",
+   "arts\\maps\\common\\trap\\trap_stamp\\trap_stamp.d92002.ab"
+  ],
+  "addresses": [
+   "dyn/arts/maps/common/trap/trap_stamp/mt_trap_stamp.mat",
+   "dyn/arts/maps/common/trap/trap_stamp/trap_stamp.fbx",
+   "dyn/arts/maps/common/trap/trap_stamp/tx_trap_stamp_d.tga"
+  ],
+  "materials": [
+   "mt_trap_stamp"
+  ],
+  "textures": [
+   "tx_trap_stamp_d"
+  ]
+ }
+]

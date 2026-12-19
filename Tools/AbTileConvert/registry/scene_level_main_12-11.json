@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "limit": 128,
+  "scope": [
+    "scene",
+    "level_main_12-11"
+  ],
+  "entries": {
+    "ground_03a096be0eab": {
+      "id": "ground_001",
+      "part": 1
+    },
+    "ground_07174bc3840d": {
+      "id": "ground_002",
+      "part": 1
+    },
+    "ground_1b65e27d9be8": {
+      "id": "ground_003",
+      "part": 1
+    },
+    "ground_23073f6dd7c5": {
+      "id": "ground_004",
+      "part": 1
+    },
+    "ground_3e6c463ef256": {
+      "id": "ground_005",
+      "part": 1
+    },
+    "ground_49715d5bf5f8": {
+      "id": "ground_006",
+      "part": 1
+    },
+    "ground_504e433b2da8": {
+      "id": "ground_007",
+      "part": 1
+    },
+    "ground_5bdd35f68253": {
+      "id": "ground_008",
+      "part": 1
+    },
+    "ground_6104adb93295": {
+      "id": "ground_009",
+      "part": 1
+    },
+    "ground_6c47190f7a14": {
+      "id": "ground_010",
+      "part": 1
+    },
+    "ground_ad2e7c84a7d2": {
+      "id": "ground_011",
+      "part": 1
+    },
+    "ground_bebb2014a4d7": {
+      "id": "ground_012",
+      "part": 1
+    },
+    "ground_c0ffc9f4a51b": {
+      "id": "ground_013",
+      "part": 1
+    },
+    "ground_c2160796979f": {
+      "id": "ground_014",
+      "part": 1
+    },
+    "ground_d543f013d82a": {
+      "id": "ground_015",
+      "part": 1
+    },
+    "ground_d685b3dae22a": {
+      "id": "ground_016",
+      "part": 1
+    },
+    "ground_d692def1ef29": {
+      "id": "ground_017",
+      "part": 1
+    },
+    "ground_dcf83e8f7479": {
+      "id": "ground_018",
+      "part": 1
+    },
+    "ground_f114fdb17c36": {
+      "id": "ground_019",
+      "part": 1
+    },
+    "high_02a8428a4fc1": {
+      "id": "high_001",
+      "part": 1
+    },
+    "high_3c6321db6341": {
+      "id": "high_002",
+      "part": 1
+    },
+    "high_4f2950f0d3bf": {
+      "id": "high_003",
+      "part": 1
+    },
+    "high_703d0ca3f2c6": {
+      "id": "high_004",
+      "part": 1
+    },
+    "high_db6bd6d0b9a9": {
+      "id": "high_005",
+      "part": 1
+    }
+  }
+}

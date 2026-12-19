@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "limit": 128,
+  "scope": [
+    "scene",
+    "level_act14side_ex03"
+  ],
+  "entries": {
+    "ground_2411de139033": {
+      "id": "ground_001",
+      "part": 1
+    },
+    "ground_24908aeaf694": {
+      "id": "ground_002",
+      "part": 1
+    },
+    "ground_382d938f3393": {
+      "id": "ground_003",
+      "part": 1
+    },
+    "ground_3e7e5063e47b": {
+      "id": "ground_004",
+      "part": 1
+    },
+    "ground_47b14761556a": {
+      "id": "ground_005",
+      "part": 1
+    },
+    "ground_504c56cb5517": {
+      "id": "ground_006",
+      "part": 1
+    },
+    "ground_618122e32655": {
+      "id": "ground_007",
+      "part": 1
+    },
+    "ground_796cce210f73": {
+      "id": "ground_008",
+      "part": 1
+    },
+    "ground_864fd726f522": {
+      "id": "ground_009",
+      "part": 1
+    },
+    "ground_88a1745a0d18": {
+      "id": "ground_010",
+      "part": 1
+    },
+    "ground_8c18ce30a6ff": {
+      "id": "ground_011",
+      "part": 1
+    },
+    "ground_9259c189de04": {
+      "id": "ground_012",
+      "part": 1
+    },
+    "ground_9322916fd4a6": {
+      "id": "ground_013",
+      "part": 1
+    },
+    "ground_a301483d9cd6": {
+      "id": "ground_014",
+      "part": 1
+    },
+    "ground_afb409436ed7": {
+      "id": "ground_015",
+      "part": 1
+    },
+    "ground_d309c44b5ef3": {
+      "id": "ground_016",
+      "part": 1
+    },
+    "ground_d3a8a187e023": {
+      "id": "ground_017",
+      "part": 1
+    },
+    "ground_d448b27976e1": {
+      "id": "ground_018",
+      "part": 1
+    },
+    "ground_f467ad99ed5c": {
+      "id": "ground_019",
+      "part": 1
+    },
+    "ground_fa13264118f0": {
+      "id": "ground_020",
+      "part": 1
+    },
+    "ground_fcfe9a391c85": {
+      "id": "ground_021",
+      "part": 1
+    },
+    "high_1440dcea6d1e": {
+      "id": "high_001",
+      "part": 1
+    }
+  },
+  "materialDefaults": {
+    "MT_Kjerag": "e714e4fbe48871a6967b2c43bd7f3ad4ee0f68e5f12e239d3bfab98e7baeb86e",
+    "MT_Kjerag_reflection": "657f5bcdea546a7a4ebd2de4b59b916dc62746cb73c58594e35978081dbd5b2a"
+  }
+}

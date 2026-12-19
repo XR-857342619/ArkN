@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "limit": 128,
+  "scope": [
+    "scene",
+    "level_main_00-01"
+  ],
+  "entries": {
+    "ground_3dc964edd2fc": {
+      "id": "ground_001",
+      "part": 1
+    },
+    "ground_5375dcb56317": {
+      "id": "ground_002",
+      "part": 1
+    },
+    "ground_b414d8e7b5ab": {
+      "id": "ground_003",
+      "part": 1
+    }
+  },
+  "materialDefaults": {
+    "MT_Qcity": "51787f67894754f65adbae3b36ccffc40d5e58035a44d6ffb3c291a27b7221f8"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "limit": 128,
+  "scope": [
+    "scene",
+    "level_main_08-10"
+  ],
+  "entries": {
+    "ground_01b8376fe991": {
+      "id": "ground_001",
+      "part": 1
+    },
+    "ground_03f9cb135c69": {
+      "id": "ground_002",
+      "part": 1
+    },
+    "ground_055e55391609": {
+      "id": "ground_003",
+      "part": 1
+    },
+    "ground_0a77703751d0": {
+      "id": "ground_004",
+      "part": 1
+    },
+    "ground_0e9e7d544ddb": {
+      "id": "ground_005",
+      "part": 1
+    },
+    "ground_0ed1ad045a1a": {
+      "id": "ground_006",
+      "part": 1
+    },
+    "ground_1119edb37093": {
+      "id": "ground_007",
+      "part": 1
+    },
+    "ground_1cba659a1097": {
+      "id": "ground_008",
+      "part": 1
+    },
+    "ground_2375bc5282d9": {
+      "id": "ground_009",
+      "part": 1
+    },
+    "ground_467abd5442b3": {
+      "id": "ground_010",
+      "part": 1
+    },
+    "ground_48c120e252b1": {
+      "id": "ground_011",
+      "part": 1
+    },
+    "ground_55181fe61fe9": {
+      "id": "ground_012",
+      "part": 1
+    },
+    "ground_56ae92074f51": {
+      "id": "ground_013",
+      "part": 1
+    },
+    "ground_60d43b41bb38": {
+      "id": "ground_014",
+      "part": 1
+    },
+    "ground_62f44bb73a13": {
+      "id": "ground_015",
+      "part": 1
+    },
+    "ground_69f10326003e": {
+      "id": "ground_016",
+      "part": 1
+    },
+    "ground_711ab5dd9b87": {
+      "id": "ground_017",
+      "part": 1
+    },
+    "ground_7a0af3056eb6": {
+      "id": "ground_018",
+      "part": 1
+    },
+    "ground_8fe6ca306343": {
+      "id": "ground_019",
+      "part": 1
+    },
+    "ground_9446383ba6b5": {
+      "id": "ground_020",
+      "part": 1
+    },
+    "ground_953a0db03d5c": {
+      "id": "ground_021",
+      "part": 1
+    },
+    "ground_992faefb76ca": {
+      "id": "ground_022",
+      "part": 1
+    },
+    "ground_a609a5019475": {
+      "id": "ground_023",
+      "part": 1
+    },
+    "ground_cbb159e337ce": {
+      "id": "ground_024",
+      "part": 1
+    },
+    "ground_e05746cb8968": {
+      "id": "ground_025",
+      "part": 1
+    },
+    "ground_fe317d0803c9": {
+      "id": "ground_026",
+      "part": 1
+    },
+    "ground_fe359b284adc": {
+      "id": "ground_027",
+      "part": 1
+    },
+    "high_310fe9e069fb": {
+      "id": "high_001",
+      "part": 1
+    },
+    "high_49a8282e307f": {
+      "id": "high_002",
+      "part": 1
+    }
+  }
+}

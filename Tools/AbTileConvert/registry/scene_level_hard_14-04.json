@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "limit": 128,
+  "scope": [
+    "scene",
+    "level_hard_14-04"
+  ],
+  "entries": {
+    "ground_42b64aafe3f1": {
+      "id": "ground_001",
+      "part": 1
+    },
+    "ground_bb2b26b8d6a4": {
+      "id": "ground_002",
+      "part": 1
+    }
+  }
+}

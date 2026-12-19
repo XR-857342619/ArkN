@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "limit": 128,
+  "scope": [
+    "scene",
+    "level_main_12-03"
+  ],
+  "entries": {
+    "ground_0320017e7dd1": {
+      "id": "ground_001",
+      "part": 1
+    },
+    "ground_0fd042ab02f2": {
+      "id": "ground_002",
+      "part": 1
+    },
+    "ground_20cddd8e6c1b": {
+      "id": "ground_003",
+      "part": 1
+    },
+    "ground_2e87502ad5ae": {
+      "id": "ground_004",
+      "part": 1
+    },
+    "ground_40fda0f5f7e0": {
+      "id": "ground_005",
+      "part": 1
+    },
+    "ground_540352cce4b3": {
+      "id": "ground_006",
+      "part": 1
+    },
+    "ground_54cd2fd67746": {
+      "id": "ground_007",
+      "part": 1
+    },
+    "ground_64106647e87d": {
+      "id": "ground_008",
+      "part": 1
+    },
+    "ground_97e0f946834f": {
+      "id": "ground_009",
+      "part": 1
+    },
+    "ground_9a8b9024a622": {
+      "id": "ground_010",
+      "part": 1
+    },
+    "ground_b74fdc6019fe": {
+      "id": "ground_011",
+      "part": 1
+    },
+    "ground_c149844a0f6a": {
+      "id": "ground_012",
+      "part": 1
+    },
+    "ground_c791f7b34ef2": {
+      "id": "ground_013",
+      "part": 1
+    },
+    "ground_da3782677fc1": {
+      "id": "ground_014",
+      "part": 1
+    },
+    "ground_e55f1264faed": {
+      "id": "ground_015",
+      "part": 1
+    },
+    "high_4831961fd6ed": {
+      "id": "high_001",
+      "part": 1
+    },
+    "high_8c6ba55cec90": {
+      "id": "high_002",
+      "part": 1
+    },
+    "high_95113df6c792": {
+      "id": "high_003",
+      "part": 1
+    },
+    "high_9c86ed78599e": {
+      "id": "high_004",
+      "part": 1
+    },
+    "high_b5dcdba8e3e7": {
+      "id": "high_005",
+      "part": 1
+    },
+    "high_cc525c6f073a": {
+      "id": "high_006",
+      "part": 1
+    },
+    "high_cdfe085fd5b0": {
+      "id": "high_007",
+      "part": 1
+    },
+    "high_e0cf02c23667": {
+      "id": "high_008",
+      "part": 1
+    },
+    "high_e238119ab29e": {
+      "id": "high_009",
+      "part": 1
+    }
+  }
+}

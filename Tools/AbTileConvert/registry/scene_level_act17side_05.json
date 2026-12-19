@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "limit": 128,
+  "scope": [
+    "scene",
+    "level_act17side_05"
+  ],
+  "entries": {
+    "ground_0ec3c6a503bf": {
+      "id": "ground_001",
+      "part": 1
+    },
+    "ground_1a5b310a42be": {
+      "id": "ground_002",
+      "part": 1
+    },
+    "ground_1afff1e9a434": {
+      "id": "ground_003",
+      "part": 1
+    },
+    "ground_1b0569a2754d": {
+      "id": "ground_004",
+      "part": 1
+    },
+    "ground_299337fc062a": {
+      "id": "ground_005",
+      "part": 1
+    },
+    "ground_5511d88c44dd": {
+      "id": "ground_006",
+      "part": 1
+    },
+    "ground_5ed14a82bfdc": {
+      "id": "ground_007",
+      "part": 1
+    },
+    "ground_681558433f6f": {
+      "id": "ground_008",
+      "part": 1
+    },
+    "ground_78e69115fce8": {
+      "id": "ground_009",
+      "part": 1
+    },
+    "ground_92725147fa26": {
+      "id": "ground_010",
+      "part": 1
+    },
+    "ground_965a6d9bff40": {
+      "id": "ground_011",
+      "part": 1
+    },
+    "ground_a0f919a716ed": {
+      "id": "ground_012",
+      "part": 1
+    },
+    "ground_a75c5e589c00": {
+      "id": "ground_013",
+      "part": 1
+    },
+    "ground_acd670421619": {
+      "id": "ground_014",
+      "part": 1
+    },
+    "ground_b5871a6ab7f2": {
+      "id": "ground_015",
+      "part": 1
+    },
+    "ground_c39c7e58f6ac": {
+      "id": "ground_016",
+      "part": 1
+    },
+    "ground_d180fea4120d": {
+      "id": "ground_017",
+      "part": 1
+    },
+    "ground_e84eee2be2c5": {
+      "id": "ground_018",
+      "part": 1
+    },
+    "ground_f41835edefdc": {
+      "id": "ground_019",
+      "part": 1
+    },
+    "high_71347fbfe5c8": {
+      "id": "high_001",
+      "part": 1
+    },
+    "high_87882a47e855": {
+      "id": "high_002",
+      "part": 1
+    },
+    "high_9659856e0131": {
+      "id": "high_003",
+      "part": 1
+    },
+    "high_b40ef42465c6": {
+      "id": "high_004",
+      "part": 1
+    },
+    "high_d0999a22f0f7": {
+      "id": "high_005",
+      "part": 1
+    },
+    "high_e9bfb1c01cd1": {
+      "id": "high_006",
+      "part": 1
+    }
+  },
+  "materialDefaults": {
+    "MT_LHouse": "0170c9e5d9365140108652ff7527930936fb0dba531092377b978f50d60fe3d5"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "limit": 128,
+  "scope": [
+    "scene",
+    "level_hard_17-02"
+  ],
+  "entries": {
+    "high_2e2b5ea79198": {
+      "id": "high_001",
+      "part": 1
+    },
+    "high_679291b3530a": {
+      "id": "high_002",
+      "part": 1
+    },
+    "high_83d34e724168": {
+      "id": "high_003",
+      "part": 1
+    },
+    "high_935210061233": {
+      "id": "high_004",
+      "part": 1
+    },
+    "high_abbfb156d82d": {
+      "id": "high_005",
+      "part": 1
+    },
+    "high_ae858ae8776d": {
+      "id": "high_006",
+      "part": 1
+    },
+    "high_e0c7d7857bf0": {
+      "id": "high_007",
+      "part": 1
+    }
+  }
+}

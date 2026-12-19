@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "limit": 128,
+  "scope": [
+    "scene",
+    "level_main_15-01"
+  ],
+  "entries": {
+    "ground_bb2b26b8d6a4": {
+      "id": "ground_001",
+      "part": 1
+    },
+    "high_d2da7f93c37f": {
+      "id": "high_001",
+      "part": 1
+    }
+  },
+  "materialDefaults": {
+    "MT_InsideOriginium": "61713bc7d02fa35a7b3bf335203f498e4d674165d36f5bbb413800cc24a8e193",
+    "MT_InsideOriginium_Fade": "4581dfc5d6c5d343a79596df423296a68c6b1f2fb4e63a1b4f09913571435c8f"
+  }
+}

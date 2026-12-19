@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "limit": 128,
+  "scope": [
+    "scene",
+    "level_act17side_ex03"
+  ],
+  "entries": {
+    "ground_07198826709e": {
+      "id": "ground_001",
+      "part": 1
+    },
+    "ground_12e0686bd147": {
+      "id": "ground_002",
+      "part": 1
+    },
+    "ground_331fc870e7ae": {
+      "id": "ground_003",
+      "part": 1
+    },
+    "ground_3c4e65c69997": {
+      "id": "ground_004",
+      "part": 1
+    },
+    "ground_5c3adacaefc0": {
+      "id": "ground_005",
+      "part": 1
+    },
+    "ground_76a82e359fa8": {
+      "id": "ground_006",
+      "part": 1
+    },
+    "ground_7c6c86ae0591": {
+      "id": "ground_007",
+      "part": 1
+    },
+    "ground_7c7b3eb3fa24": {
+      "id": "ground_008",
+      "part": 1
+    },
+    "ground_89e5f6bc5318": {
+      "id": "ground_009",
+      "part": 1
+    },
+    "ground_8d5e4b4fc1b7": {
+      "id": "ground_010",
+      "part": 1
+    },
+    "ground_94e30e297a66": {
+      "id": "ground_011",
+      "part": 1
+    },
+    "ground_cb5f86d17060": {
+      "id": "ground_012",
+      "part": 1
+    },
+    "ground_d741bc9c5f93": {
+      "id": "ground_013",
+      "part": 1
+    },
+    "ground_e86117243104": {
+      "id": "ground_014",
+      "part": 1
+    },
+    "high_15136ee81561": {
+      "id": "high_001",
+      "part": 1
+    },
+    "high_63854b61be21": {
+      "id": "high_002",
+      "part": 1
+    },
+    "high_6aeaa6ca079e": {
+      "id": "high_003",
+      "part": 1
+    },
+    "high_8f0ee0e0ae73": {
+      "id": "high_004",
+      "part": 1
+    },
+    "high_9804938a9d5c": {
+      "id": "high_005",
+      "part": 1
+    },
+    "high_ae53b7bb4fcf": {
+      "id": "high_006",
+      "part": 1
+    },
+    "high_d9928d57a7f7": {
+      "id": "high_007",
+      "part": 1
+    },
+    "high_eda064500763": {
+      "id": "high_008",
+      "part": 1
+    },
+    "high_f2472c20a73e": {
+      "id": "high_009",
+      "part": 1
+    }
+  },
+  "materialDefaults": {
+    "MT_Goldboat": "0a3b0d8e3b80eb2ecbe26e9d3047bcc9aeea6a617affaedd571d8a69d4d3b5ca"
+  }
+}

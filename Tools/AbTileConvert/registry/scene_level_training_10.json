@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "limit": 128,
+  "scope": [
+    "scene",
+    "level_training_10"
+  ],
+  "entries": {
+    "ground_8ddc791077aa": {
+      "id": "ground_001",
+      "part": 1
+    },
+    "ground_a1cb78100651": {
+      "id": "ground_002",
+      "part": 1
+    },
+    "ground_f82ca6a625ef": {
+      "id": "ground_003",
+      "part": 1
+    },
+    "high_f9a28cc60e63": {
+      "id": "high_001",
+      "part": 1
+    }
+  }
+}

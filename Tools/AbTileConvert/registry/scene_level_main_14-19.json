@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "limit": 128,
+  "scope": [
+    "scene",
+    "level_main_14-19"
+  ],
+  "entries": {
+    "ground_42b64aafe3f1": {
+      "id": "ground_001",
+      "part": 1
+    },
+    "ground_bb2b26b8d6a4": {
+      "id": "ground_002",
+      "part": 1
+    },
+    "high_fc30e1957d2b": {
+      "id": "high_001",
+      "part": 1
+    }
+  }
+}

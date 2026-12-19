@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "limit": 128,
+  "scope": [
+    "scene",
+    "level_main_14-17"
+  ],
+  "entries": {
+    "ground_42b64aafe3f1": {
+      "id": "ground_001",
+      "part": 1
+    },
+    "ground_65b5b115297f": {
+      "id": "ground_002",
+      "part": 1
+    },
+    "ground_8b60fe772ba7": {
+      "id": "ground_003",
+      "part": 1
+    },
+    "ground_bb2b26b8d6a4": {
+      "id": "ground_004",
+      "part": 1
+    },
+    "high_a17c57fa7afc": {
+      "id": "high_001",
+      "part": 1
+    },
+    "high_a63224e80bcd": {
+      "id": "high_002",
+      "part": 1
+    },
+    "high_ff303e2ec0ef": {
+      "id": "high_003",
+      "part": 1
+    }
+  }
+}

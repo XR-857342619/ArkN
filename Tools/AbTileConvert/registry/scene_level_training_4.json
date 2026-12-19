@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "limit": 128,
+  "scope": [
+    "scene",
+    "level_training_4"
+  ],
+  "entries": {
+    "ground_4e0017311795": {
+      "id": "ground_001",
+      "part": 1
+    },
+    "ground_7e829bcfb6d9": {
+      "id": "ground_002",
+      "part": 1
+    },
+    "ground_8ddc791077aa": {
+      "id": "ground_003",
+      "part": 1
+    },
+    "ground_ab8d4b980f98": {
+      "id": "ground_004",
+      "part": 1
+    }
+  },
+  "materialDefaults": {
+    "MT_Theresa": "3b9b36ca0b451743bae541855051b4254b42d7b022fe2a9fbdc8c686a39a9eaf"
+  }
+}

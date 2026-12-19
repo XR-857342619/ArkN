@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "limit": 128,
+  "scope": [
+    "scene",
+    "level_act17side_03"
+  ],
+  "entries": {
+    "ground_1a5b310a42be": {
+      "id": "ground_001",
+      "part": 1
+    },
+    "ground_1b0569a2754d": {
+      "id": "ground_002",
+      "part": 1
+    },
+    "ground_299337fc062a": {
+      "id": "ground_003",
+      "part": 1
+    },
+    "ground_5ed14a82bfdc": {
+      "id": "ground_004",
+      "part": 1
+    },
+    "ground_76f5bfc9d660": {
+      "id": "ground_005",
+      "part": 1
+    },
+    "ground_965a6d9bff40": {
+      "id": "ground_006",
+      "part": 1
+    },
+    "ground_9f569484d489": {
+      "id": "ground_007",
+      "part": 1
+    },
+    "ground_a02038f2412d": {
+      "id": "ground_008",
+      "part": 1
+    },
+    "ground_a75c5e589c00": {
+      "id": "ground_009",
+      "part": 1
+    },
+    "ground_ac9baf5e73f8": {
+      "id": "ground_010",
+      "part": 1
+    },
+    "ground_acd670421619": {
+      "id": "ground_011",
+      "part": 1
+    },
+    "ground_c39c7e58f6ac": {
+      "id": "ground_012",
+      "part": 1
+    },
+    "ground_e3f90a09f8fe": {
+      "id": "ground_013",
+      "part": 1
+    },
+    "ground_e84eee2be2c5": {
+      "id": "ground_014",
+      "part": 1
+    },
+    "high_024bf86d6b6b": {
+      "id": "high_001",
+      "part": 1
+    },
+    "high_349490586bd3": {
+      "id": "high_002",
+      "part": 1
+    },
+    "high_712624b07b85": {
+      "id": "high_003",
+      "part": 1
+    },
+    "high_71347fbfe5c8": {
+      "id": "high_004",
+      "part": 1
+    },
+    "high_8402afaa96ce": {
+      "id": "high_005",
+      "part": 1
+    },
+    "high_87882a47e855": {
+      "id": "high_006",
+      "part": 1
+    },
+    "high_9659856e0131": {
+      "id": "high_007",
+      "part": 1
+    },
+    "high_ce3750a7f29c": {
+      "id": "high_008",
+      "part": 1
+    },
+    "high_e9bfb1c01cd1": {
+      "id": "high_009",
+      "part": 1
+    }
+  },
+  "materialDefaults": {
+    "MT_LHouse": "0170c9e5d9365140108652ff7527930936fb0dba531092377b978f50d60fe3d5"
+  }
+}

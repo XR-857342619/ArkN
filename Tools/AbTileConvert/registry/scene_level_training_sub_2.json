@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "limit": 128,
+  "scope": [
+    "scene",
+    "level_training_sub_2"
+  ],
+  "entries": {
+    "ground_1b2c0b904f33": {
+      "id": "ground_001",
+      "part": 1
+    },
+    "ground_20d418703889": {
+      "id": "ground_002",
+      "part": 1
+    },
+    "ground_54770ef1b345": {
+      "id": "ground_003",
+      "part": 1
+    },
+    "ground_6c1dd85e49d2": {
+      "id": "ground_004",
+      "part": 1
+    },
+    "ground_7e39f29cd19e": {
+      "id": "ground_005",
+      "part": 1
+    },
+    "ground_89719ca68155": {
+      "id": "ground_006",
+      "part": 1
+    },
+    "ground_8ddc791077aa": {
+      "id": "ground_007",
+      "part": 1
+    },
+    "ground_8f81ed30b755": {
+      "id": "ground_008",
+      "part": 1
+    },
+    "ground_c55cc2ba67ff": {
+      "id": "ground_009",
+      "part": 1
+    },
+    "ground_d09c12849d81": {
+      "id": "ground_010",
+      "part": 1
+    },
+    "high_f9a28cc60e63": {
+      "id": "high_001",
+      "part": 1
+    }
+  }
+}

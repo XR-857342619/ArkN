@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "limit": 128,
+  "scope": [
+    "scene",
+    "level_main_17-14"
+  ],
+  "entries": {
+    "high_01e9ed338fd4": {
+      "id": "high_001",
+      "part": 1
+    },
+    "high_458c5459a4f3": {
+      "id": "high_002",
+      "part": 1
+    },
+    "high_e33d16f3e6e2": {
+      "id": "high_003",
+      "part": 1
+    }
+  }
+}
