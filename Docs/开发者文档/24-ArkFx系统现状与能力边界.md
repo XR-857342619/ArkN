@@ -1,32 +1,27 @@
 # 24 · ArkFx 系统现状与能力边界
 
-> 编写时间：2026-10-26（Unity 升级 + P0~P3 完成、P4 证伪之后）
-> 用途：接手维护时**第一份该读的文档**——它说明这套系统是什么、能做什么、做不到什么。
+> 文档同步版本：**v1.7.8**（2026-10-30）。适用工程：`zhou-master`（Unity 2021.3.39f1）。
+> 本文是 ArkFx 的**唯一长期文档**：原 `21-改造规划`、`22-P0P1验收手册`、`26-P0回归修复`、`27-P1池化与参数管线` 的结论已合并到本文 §8~§10。
+> 用途：接手维护时**第一份该读的文档**——它说明这套系统是什么、能做什么、做不到什么、怎么验收、下一步做什么。
 
 ---
 
-## 0. 最近变更：P0 新旧生命周期对接修复（2026-10-28）
+## 0. 当前状态（v1.7.8）
 
-本轮修复了表驱动特效进入 ArkFx 时的时序问题，详见
-[26-ArkFx-P0回归修复与验收](26-ArkFx-P0回归修复与验收.md)。
-
-| 修复 | 变化 |
+| 项 | 状态 |
 |---|---|
-| Kick 时机 | `EffectManager.GetEffect` / `BulletManager.Get` 不再在零位置 Kick；由 `Effect.Play()` 在 `Init()` 定位后首次启动 |
-| FxDelay | ArkFx 实例的 `Effect.Play()` 不再强行 `SetActive(true)`，延迟不会被抵消 |
-| LifeTime 默认值 | `EffectData.LifeTime = 5f`，并在 Excel 导出生成器中加入默认值表，避免再次被覆盖 |
-| OnFinishEmitter | 覆盖 `OnFinish()`：只发射尾段，不再被基类 `clearWhenFinish` 同帧清空 |
-| 共享 prefab | `EffectManager` 对 `AddComponent<Effect>()` 判重，避免多条 EffectData 共用 prefab 时重复挂组件 |
-| 池化清理 | `Effect.Awake` 收集 inactive 粒子/拖尾，减少复用残留 |
+| P0 生命周期骨架 | ✅ 完成（`ArkFxBehaviour` / `ArkFxEffectHost` / `ArkFxTicker`） |
+| P1 渲染层（UV 滚动/旋转） | ✅ 完成（速度 ×2、`mainTextureOffset`、`<name>_ST`、PropertyBlock 旋转） |
+| P2 时间层（FxDelay） | ✅ 完成（`ArkFxTicker` 驱动，节点隐藏仍计时） |
+| P3 发射器层 | ✅ 完成（OnPlay/OnFinish/Random/OnPlayEmitterIf 无条件版） |
+| P4 挂点层 | ❌ **证伪取消**，继续用 `EffectData.BindPoint` 表驱动 |
+| P1 池化/参数管线 | ✅ 完成（UV offset/ST/extraMaps 复位；未实现类 raw 参数存档） |
+| Windows / Android 双平台包 | ✅ 完成（分目录 + 构建钩子） |
+| 全量打包 | ✅ 621 包 / 约 311 MB / 14665 prefab（Windows）；Android 596 包 / 约 264 MB / 14734 prefab |
+| 表内引用 | EffectData 343 → 命中 330；BulletData 57 → 命中 52 |
+| 未实现替身 | `Switchable*`、`PauseEffectIf*`、`ColorModifier`、`FxLODSetting` 等（见 §5/§6） |
 
-> ⚠️ 这一轮**没有**新增 `Switchable*` / `PauseEffectIf*` 等替身类；后续路线仍见 §6。
-
-### 0.1 P1 补充（2026-10-28）
-
-- `ArkFxUVTweenV6` / `ArkFxUVTweenAdvanceV6` 已加入对象池复用的 offset/ST 初始快照与 `OnRecycle()` 复位。
-- `dump_fx_params.py` 已把 `Switchable*` / `PauseEffectIf*` / `ColorModifier` / `FxLODSetting` / `ProjectileEffect` / `FollowDirection` 等未实现类的 typetree 写入 `raw` 字段。
-- `ArkFxScriptStub` 现在支持同一节点多条 `entries`，并新增独立的 `baked` 标记。
-- 详见 [27-ArkFx-P1池化与参数管线](27-ArkFx-P1池化与参数管线.md)。
+> 最近两轮（v1.7.7 / v1.7.8）主要修：UV 池化漂移、`OnFinishEmitter` 尾段、共享 prefab 重复挂 Effect、`EffectData.LifeTime` 默认值、`Effect.Play()` 时序、raw 参数多条目存档。详见 §8。
 
 ---
 
@@ -134,7 +129,7 @@ EffectManager.GetEffect(id) / BulletManager.Get(model)
 | 项 | 要求 | 说明 |
 |---|---|---|
 | Unity 版本 | **2021.3.39f1** | 素材包用该版本编译 shader；2021.2 下 196 个 shader 只有 2 个可用（全部品红） |
-| 平台 | **PC / Android 均可**（Android 需走 persistentDataPath 拷贝，见 §5.5） | 见 §5.5 |
+| 平台 | **PC / Android 均可**（Android 需走 persistentDataPath 拷贝，见 §7.1） | 见 §7.1 |
 | 渲染管线 | Built-in | 方舟 shader 是 Built-in RP 编写 |
 | 图形 API | D3D11 | 包内只有 D3D11 变体 |
 
@@ -197,8 +192,8 @@ EffectManager.GetEffect(id) / BulletManager.Get(model)
 |---|---|---|
 | 7 | `ProjectileEffect`（98） | 弹道逻辑已由 `BulletManager` 接管，多半无需实现 |
 | 8 | `FollowDirection`（70） | 朝向跟随，与 `EffectData.ForwordDirection` 部分重叠 |
-| 9 | ~~安卓支持~~ | ✅ **已完成**（拷贝到 persistentDataPath，见 §5.5） |
-| 10 | ~~全量打包~~ | ✅ **已完成**（621 包 / 311MB / 14665 prefab，见 §5.6） |
+| 9 | ~~安卓支持~~ | ✅ **已完成**（拷贝到 persistentDataPath，见 §7.1） |
+| 10 | ~~全量打包~~ | ✅ **已完成**（621 包 / 311MB / 14665 prefab，见 §7.2） |
 
 ### 6.4 工程债
 
@@ -210,7 +205,7 @@ EffectManager.GetEffect(id) / BulletManager.Get(model)
 
 ---
 
-## 7. 日常维护速查
+## 7. 平台细节与维护速查
 
 | 场景 | 操作 |
 |---|---|
@@ -223,7 +218,7 @@ EffectManager.GetEffect(id) / BulletManager.Get(model)
 
 ---
 
-## 5.5 Android 适配（2026-10-26 完成）
+### 7.1 Android 适配（2026-10-26 完成）
 
 ### 为什么必须特殊处理
 
@@ -274,7 +269,7 @@ Addressables 把读取抽象成 URL 请求，所以天生支持 APK 内路径；
 
 ---
 
-## 5.6 全量打包 + AB 优先加载（2026-10-26）
+### 7.2 全量打包 + AB 优先加载（2026-10-26）
 
 ### 为什么改
 
@@ -322,10 +317,12 @@ EffectManager.GetEffect(id):
         go = ArkFxLoader.LoadPrefabByName(config.Prefab);   // ① 先找原版 AB
     if (go == null)
         go = ResHelper.GetAsset<GameObject>(...);            // ② 再回落工程内
+    if (go == null && !ArkFxLoader.PreferAbSource)           // ③ 「工程内优先」时反向兜底 AB
+        go = ArkFxLoader.LoadPrefabByName(config.Prefab);
 ```
 
 `BulletManager.Get` / `GetLine` 同步修改。菜单 0 文案改为「AB优先 ↔ 工程内优先」，
-开关存 PlayerPrefs。
+开关由存档 `GameData.preferAbEffects` 持久化（见下文）。
 
 **为什么要索引**：全量 621 个包时，`LoadPrefabByName` 若逐个 `LoadAsset` 扫描会非常慢。
 现在 `LoadAll` 时建一次 `短名 → 包` 索引（`GetAllAssetNames`），查找 O(1)；
@@ -355,7 +352,7 @@ EffectManager.GetEffect(id):
 
 ---
 
-## 5.7 特效来源开关改为存档持久化（2026-10-26）
+### 7.3 特效来源开关改为存档持久化（2026-10-26）
 
 ### 变更
 
@@ -404,7 +401,7 @@ m_SwitchEffectsSource.selected = ArkFxLoader.PreferAbSource;
 
 ---
 
-## 5.8 双平台特效包（Windows + Android，2026-10-27）
+### 7.4 双平台特效包（Windows + Android，2026-10-27）
 
 ### 为什么必须两套
 
@@ -523,9 +520,9 @@ if (sameRoot) { MarkDone(); yield break; }
 | 目的 | 手段 |
 |---|---|
 | 减少首启拷贝 / 设备存储 | `make_filelist.py`（已排除 arkfx） |
-| **减少 APK 体积** | 构建钩子 `ArkFxBuildHook`（自动移走另一平台目录，见 5.9） |
+| **减少 APK 体积** | 构建钩子 `ArkFxBuildHook`（自动移走另一平台目录，见 7.5） |
 
-## 5.9 构建钩子：自动移走非当前平台素材（2026-10-28）
+### 7.5 构建钩子：自动移走非当前平台素材（2026-10-28）
 
 `Assets/Editor/ArkFxBuildHook.cs`
 
@@ -551,3 +548,165 @@ if (sameRoot) { MarkDone(); yield break; }
 
 > 已知边界：只区分 Android / 非 Android。若将来要出 iOS 包，`ArkFxLoader.AbFolder`
 > 与钩子的 keep/drop 判断都要再加分支（iOS 该用哪套素材目前无解，需要重新解 iOS 包）。
+
+---
+
+## 8. 版本演进与验收记录（合并自 21/22/26/27）
+
+### 8.1 P0 生命周期骨架
+
+- 新增 `ArkFxBehaviour`（`OnPlay/OnFinish/OnRecycle/IsBusy`）与 `ArkFxEffectHost`：
+  - `Kick` 后统一广播 `OnPlay`，并 `ParticleSystem.Play(true)`；
+  - 每帧判定“粒子全灭 + 无组件在等待” → `OnFinish`；
+  - 提供 `SetPaused` / 倍速 / `Recycle` 广播。
+- `ArkFxTicker` 是不受 `SetActive(false)` 影响的全局时钟，专给 `FxDelay` 用。
+
+### 8.2 P1 渲染层验收（2026-10-26）
+
+| 验证点 | 期望 | 结果 |
+|---|---|---|
+| 速度 ×2 | `xspeed=-0.5` → 约 -1.0/秒 | ✅ |
+| 主贴图走 `mainTextureOffset` | `_MainTex_ST` 在变，无 `_UVTween` 写入 | ✅ |
+| `keepInitOffset` | y 保持材质烘焙值 | ✅ |
+| `protectMainUV` 回绕 | offset 包裹在 `[0,1)` | ✅ |
+| 第二贴图 `<name>_ST` | z/w 按速度变化，x/y 不变 | ✅（Diag） |
+| UV 旋转 | `_Rotation0=(0,-1,1,0)` / 单位矩阵 | ✅（Diag） |
+
+过程中修掉：`ApplyMissingScriptFallback` 重复加 v6 组件导致 UV 速度叠加；`ArkFxDiag` 的 `:S2` 非法格式符；Diag 不打印 ArkFx 组件/生效 ST。
+
+### 8.3 P2 FxDelay 验收（2026-10-26）
+
+- `FxDelay` 在 `OnPlay` 上膛，隐藏根节点后由 `ArkFxTicker` 计时，到点 `Reveal()`。
+- 不能照抄原版 `OnEnable` 里 `SetActive(false)`（会永久禁用 AB prefab 资产节点）；也不能用 `Invoke`（节点隐藏后自身不推进）。
+- 验收发现两个叠加 bug：`LifeTime` 默认 0 导致一帧回池；`GetEffect` 先 Kick 后 Reset 导致 FxDelay 被重新激活。均已修。
+
+### 8.4 P3 发射器验收（2026-10-26）
+
+- `OnPlayEmitter` / `OnPlayEmitterIf` / `OnFinishEmitter` / `RandomEmitter` 已实现；`agoat2_skill_03_buff_01` 实测发射 5 个子特效。
+- 发现的严重 bug：`fromAb` 是局部变量，prefab 进缓存后第二次起不再 Kick → 所有 ArkFx 组件收不到 OnPlay。修复为“prefab 上是否存在 `ArkFxEffectHost`”判定来源。
+- **强制回归用例**：同一技能连续放两次/三次，第二次起行为必须与第一次一致。
+
+### 8.5 P4 挂点层结论：证伪取消（2026-10-26）
+
+- `FollowMountPoint._mountPointType` 既不是骨骼数组下标，也不是固定语义枚举；同一 `type=5` 在不同单位指向胯/左臂/头等不同部位。
+- 因此无法从资产侧推导挂点，继续使用 `EffectData.BindPoint`；144 个实例中 136 个已填表，剩余 8 个直接补表即可。
+- 原 P5「EffectData 12 → 6 字段简化」因此一并取消；`BindPoint`/`BoneFollow`/`ParentFollow` 继续保留。
+- 保留成果：`Tools/ArkFx/7`、`7b` 骨骼索引 dump；`dump_fx_params.py` 支持 `FollowMountPoint` raw。
+
+### 8.6 P1 池化与参数管线（2026-10-28）
+
+- `ArkFxUVTweenV6` / `ArkFxUVTweenAdvanceV6`：首次 `Awake` 采集材质初始 offset/ST/extraMaps 快照；`OnRecycle()` 复位运行时状态与材质属性 → 池化复用不再漂移。
+- `dump_fx_params.py` 新增 `RAW_CLASSES`，把 `Switchable*` / `PauseEffectIf*` / `ColorModifier` / `FxLODSetting` / `ProjectileEffect` / `FollowDirection` 等未实现类的 typetree 写入 `raw`。
+- `ArkFxScriptStub` 支持同一节点多条 `entries` + `baked` 标记；`ArkFxLoader` 把 raw 存档到节点。
+- 当前 raw 条数：Windows 3928 / Android 3946；`verify_effect_p1.py` 静态+数据检查通过。
+
+### 8.7 P0 新旧生命周期对接修复（v1.7.1 / 2026-10-28）
+
+| 问题 | 修复 |
+|---|---|
+| `EffectManager.GetEffect` / `BulletManager.Get` 在零位置、`Init()` 之前 Kick | 改由首次 `Effect.Play()` 启动 |
+| `Effect.Play()` 无脑 `SetActive(true)` | ArkFx 来源不再强行激活，避免抵消 `FxDelay` |
+| `EffectData.LifeTime` 被导表覆盖回 0 | 字段默认 `5f` + `ExcelClassFieldInitializers` |
+| `OnFinishEmitter` 发射后同帧被 `clearWhenFinish` 清空 | 覆盖 `OnFinish()`，只发射不清理 |
+| 同一 AB prefab 被多条 EffectData 引用时重复 `AddComponent<Effect>()` | `EffectManager` 判重 |
+| `Effect.Awake` 只收集 active 粒子/拖尾 | 改为 `includeInactive = true` |
+
+### 8.8 v1.7.7 / v1.7.8 补充
+
+- v1.7.7：`ArkFxLoader` 参数应用、UV/池化、`ArkFxOnFinishEmitter`、`Effect` 生命周期进一步修正。
+- v1.7.8：文档整合；配置校验/地图 BGM 等非 ArkFx 变更见 [项目现状与路线图](../项目现状与路线图.md)。
+
+---
+
+## 9. 验收与排障速查（合并自 22/26/27）
+
+### 9.1 每次改动后的最小验收
+
+1. **连放两次/三次**：同一技能连续释放，粒子、子特效、FxDelay、UV 相位一致。
+2. **FxDelay**：含 `FxDelay` 的特效应在延迟后出现，而不是首帧出现/永久不出现。
+3. **OnPlayEmitter**：子特效应在最终位置生成，不是世界原点。
+4. **OnFinishEmitter**：尾段特效应存活，不被同帧清空。
+5. **共享 prefab**：多条 EffectData 引用同一 prefab 时，实例上只有一个 `Effect` 组件。
+6. **AB/工程内切换**：主界面 `SwitchEffectsSource` 两种来源都能正常播放。
+7. **池化复用**：连续放 3 次以上，UV 起点不漂移、无上一轮粒子残留。
+
+### 9.2 常见故障对照
+
+| 现象 | 优先检查 |
+|---|---|
+| 特效全部品红 | Unity 版本是否 2021.3.39f1；AB 是否为对应平台；shader `isSupported`；`Tools/ArkFx/4` |
+| AB 加载报容器/版本不兼容 | 是否用对应 Unity 版本重写过容器；跑 `python Tools/verify_arkfx_ab.py --ab-dir ... --header-only`；确认 format/引擎版本/压缩 |
+| 日志里没有 fxparams / 参数全默认 | `fxparams.json` 是否随平台目录存在；`ArkFxLoader.LoadParams()` 是否执行；Android 首启是否复制 |
+| 切换特效来源不生效 | `GameData.preferAbEffects` 是否写入存档；主界面 `m_SwitchEffectsSource` 是否回填；是否被旧 PlayerPrefs 逻辑覆盖 |
+| 特效看不见 | `Tools/ArkFx/2` Diag：shader supported / 材质 null / ParticleSystem isPlaying / ArkFx 组件是否存在 |
+| 特效不动 | Diag 是否有对应 UV/FxDelay 组件；`Tools/ArkFx/6` 采样 UV 偏移 |
+| 子特效不出 | Diag 的 `已发射子特效=N`；Console 搜“子特效缺失”；AB 全量包里是否有该名字 |
+| 第二次起失效 | 检查 prefab 缓存分支是否仍调用 Kick；用“prefab 上有 `ArkFxEffectHost`”判定来源 |
+| 延迟被抵消 | `Effect.Play()` 是否对 ArkFx 实例 `SetActive(true)`；`ResetEffect` 与 `Kick` 顺序 |
+| AB 包加载失败 | Android 是否已把 `arkfx_android` 拷到 persistentDataPath；`filelist.txt` 是否包含；`COPY_VERSION` 是否更新 |
+| Console 大量 Missing Script | AB prefab 自带原版脚本，属正常；后续可在重打包时剥离 |
+
+### 9.3 生成/更新素材
+
+```bash
+# Windows 全量
+python Tools/arkfx_merge.py --all --force
+python Tools/dump_fx_params.py
+
+# Android 全量（示例，源路径按本机解包位置调整）
+python Tools/arkfx_merge.py --all --force \
+  --src "D:\UnityWork\解包\effects_Android" \
+  --dep-root "D:\UnityWork\解包\Android" \
+  --out "Assets\StreamingAssets\arkfx_android" \
+  --series effects
+python Tools/dump_fx_params.py --src "D:\UnityWork\解包\effects_Android" \
+  --manifest "Assets\StreamingAssets\arkfx_android\_manifest.json" \
+  --out "Assets\StreamingAssets\arkfx_android\fxparams.json"
+
+# filelist（只服务 Android 首启拷贝，固定排除 Windows 专用 arkfx/）
+python Tools/make_filelist.py
+```
+
+### 9.4 回滚
+
+- 只回滚 UV 复位：还原 `ArkFxUVTweenV6.cs` / `ArkFxUVTweenAdvanceV6.cs`。
+- 只回滚参数管线：还原 `dump_fx_params.py` / `ArkFxScriptStub.cs` / `ArkFxLoader.cs` 的 stub 分支并重导。
+- 回滚数据：删除或重新生成 `Assets/StreamingAssets/arkfx*/fxparams.json`。
+- 回滚整套 ArkFx：菜单 `Tools/ArkFx/0` 切回工程内优先，或移除 `ArkFxBootstrap`/`ArkFxLoader` 的调用。
+
+---
+
+## 10. 维护约定
+
+- `fxparams.json` 与 AB 版本强耦合；**重打包后必须重跑 `dump_fx_params.py`**。
+- 新增替身类时，先在 `Tools/arkfx_script_classes.json` / `dump_fx_params.py` 的 `SUPPORTED`/`RAW_CLASSES` 中登记，再实现 `ArkFxBehaviour` 子类。
+- 任何组件都要考虑 `OnRecycle()`：对象池复用必须复位所有材质/UV/ST/粒子/计时状态。
+- 不要修改 AB 内的原始资产；所有替换都在 `BakePrefab`/运行时实例上做。
+- Android 与 Windows 的 AB 不能混用；`ArkFxLoader.AbFolder` 与 `ArkFxBuildHook` 必须保持一致。
+- 文档变更请同时更新 [Docs/README.md](../README.md) 与 [目录](目录.md)。
+- `Docs/开发者文档/arkfx_re/` 是反编译证据，当前被 `.gitignore` 排除（本地留存）；引用其结论时请在本文写清来源。
+
+---
+
+## 11. 待办：地图装置（Trap）特效（2026-12-18 登记）
+
+`AbTileConvert` 只负责**地图装置的 3D 模型**（`arts/maps/common/trap/` → 见 [Docs/34 §11](34-原版AB模型与材质提取方案.md)）；
+装置的**特效 / 粒子**部分由 ArkFx 负责，尚未接入，登记为待办。
+
+### 11.1 资源入口
+
+| 项 | 位置 |
+|---|---|
+| 装置特效 prefab | `<AB>/battle/prefabs/effects/trap.984751.ab`（单包：9626 GameObject / 6151 ParticleSystem / 1142 Material，例 `trap_326_shruin_Loop`） |
+| 数据（装置实例） | `gamedata/levels/<family>/<level>.json` → `predefines` / `runes`，`alias` 形如 `trap_325_shruin#1`、`trap_156_dsshell#1` |
+| 数据（肉鸽主动道具） | `excel/roguelike_topic_table.json` → `details.<topic>.traps`（`itemId → trapId`） |
+
+### 11.2 待办项
+
+1. **索引**：把 `battle/prefabs/effects/trap.*.ab` 纳入 `Tools/arkfx_merge.py` 的依赖图（目前只处理 `effects/*.ab` 主包，trap 包在 `battle/prefabs/`）。
+2. **参数导出**：`dump_fx_params.py` 需要覆盖 trap 包里的脚本类（`Torappu.Battle.Effects.*`，与现有 effects 包同族，先跑一遍看未识别类）。
+3. **命名对齐**：trap 特效的 prefab 名与装置模型名不同名（`trap_326_shruin_Loop` vs 模型 `trap_325_shrouin`/`skin_shruin_default`），
+   需要一张「装置 id → 特效 prefab」对照，来源就是关卡 JSON 的 `alias` 与 `predefines`。
+4. **验收**：进游戏在 rogue6 第六层 BOSS 关 / act34side 里确认装置特效的挂点与播放（与 `ArkFxEffectHost` 现有链路一致）。
+
+> 与地块皮肤的分工：`AbTileConvert` 管「装置长什么样」（模型/材质/贴图），ArkFx 管「装置怎么动」（粒子/UV 动画/延迟）。

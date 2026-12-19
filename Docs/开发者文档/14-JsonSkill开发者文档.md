@@ -1,9 +1,29 @@
 # 14 JsonSkill 开发者文档
 
-> 版本：v1.1（2026-08-28 同步至 v1.6.5）
-> 适用工程：`zhou-master`
-> 相关文档：`12-Skill系统重构计划书.md`、`13-Skill系统详细设计方案.md`
-> 本文面向需要理解或扩展 JsonSkill 框架的开发者。
+> 版本：**v2.0（2026-10-30 同步至 v1.7.8）**
+> 适用工程：`zhou-master`（Unity 2021.3.39f1）
+> 相关文档：[03-核心战斗系统](03-核心战斗系统.md)、[07-工具链与Excel导表](07-工具链与Excel导表.md)、[28-Excel配置字符串Id迁移与导表校验](28-Excel配置字符串Id迁移与导表校验.md)
+> 本文面向需要理解或扩展 JsonSkill 框架的开发者，也是旧 `Skill/Types` 迁移到 JSON 的主文档。
+
+---
+
+## 0. 设计演进与当前状态
+
+JsonSkill 采用**渐进式重构**，没有推倒旧技能系统：
+
+| 阶段 | 时间 | 结果 |
+|---|---|---|
+| 计划/详细设计 | 2026-08 | 确定“宿主只保留通用机制，行为由选择器/排序器/效果器组合”的架构；早期文档 12/13 已合并进本文 |
+| v1.5.0 | 2026-08-20 | 核心框架落地：`SkillJsonData`、`JsonSkill`、`EffectDispatcher`、12 个效果器、`SkillJsonValidator` |
+| v1.5.1+ | 2026-08 | 修复 JsonSkill 已知问题；逐步补齐选择器/排序器 |
+| v1.7.8 | 2026-10-30 | 触发时机扩展到 loop 全链路；`ISkillEffectTick` 持续效果；效果器/选择器数量稳定 |
+
+**当前明确不做/未做**
+
+- 内置“表单式技能编辑器 v1”尚未实现；目前仍通过 `Data/SkillJson.txt` / 热更分类目录配置。
+- 不强制一次性迁移全部旧 `Skill/Types`；旧系统继续并行。
+- 不做可视化节点编辑器 v2。
+- 不重构 Buff/Bullet/Modify 内部，只通过效果器调用它们。
 
 ---
 
@@ -14,13 +34,13 @@ JsonSkill 是 Skill 系统的新一代实现方式，目标是把“技能逻辑
 当前实现包含：
 
 - 新技能宿主：`JsonSkill`
-- JSON 数据模型：`SkillJsonData`
-- 目标选择/排序框架：`DynamicTargetSelector` / `DynamicSorter`
-- 效果器框架：`ISkillEffect` / `EffectDispatcher` / `SkillEffectFactory`
+- JSON 数据模型：`SkillJsonData` / `SkillBaseConfig` / `SelectorNode` / `SorterNode` / `EffectNode`
+- 目标选择/排序框架：`DynamicTargetSelector` / `DynamicSorter` / `TargetSelectorFactory`
+- 效果器框架：`ISkillEffect` / `ISkillEffectTick` / `EffectDispatcher` / `SkillEffectFactory` / `SkillEffectRuntime`
 - 校验器：`SkillJsonValidator`
 - 参数反射绑定：`JsonConfigHelper`
 
-旧技能系统仍然保留，`JsonSkill` 与旧 `Skill/Types` 并行运行。
+当前规模（v1.7.8 快照）：12 个 `ISkillEffect` 实现、8 个主动选择器、3 个筛选器、8 个排序器、12 个有效 `SkillEffectTrigger`。旧技能系统仍然保留，`JsonSkill` 与旧 `Skill/Types` 并行运行。
 
 ---
 
@@ -566,7 +586,7 @@ public class 我的筛选器 : IFilterStrategy
 | Selector 不生效 | `Type` 未注册，或 `Data` 参数名与构造函数不一致 |
 | 无目标 | `Selectors` 为空时 JsonSkill 会返回空目标，必须显式配置选择器 |
 | AttackPoints 解析失败 | 使用了 `[0,0]`，应改为 `{"x":0,"y":0}` |
-| Trigger 不触发 | 使用了当前宿主尚未派发的 Trigger，如 `OnKill` |
+| Trigger 不触发 | Trigger 拼写/枚举未注册；`OnLoopTick` 需要 `LoopTime` 或 `ISkillEffectTick` 驱动；`OnKill/OnDeath` 需要伤害来源是 Skill |
 
 ---
 
@@ -578,11 +598,12 @@ public class 我的筛选器 : IFilterStrategy
 2. **`ApplyBaseConfig` 会写回占位 SkillData**
    当前实现会修改 `Database` 中的 `SkillData` 对象，使旧基类机制无需大改即可复用。同一个技能 ID 的配置会被多次 JsonSkill 初始化重复写回，目前是幂等的，但后续建议改成独立运行时配置。
 
-3. **触发时机尚未全覆盖**
-   当前 JsonSkill 实际派发 `OnInit / OnStart / OnCast / OnHit / OnBreak / OnEnd`，其余枚举为后续扩展保留。
+3. **触发时机已覆盖 loop 全链路**
+   当前 JsonSkill 实际派发 `OnInit / OnStart / OnCast / OnAttack / OnHit / OnKill / OnDeath / OnBreak / OnEnd / OnLoopStart / OnLoopTick / OnLoopEnd`。
+   其中 `OnKill` / `OnDeath` 由 `Unit.DoDie` 回调，`OnAttack` / `OnHit` 在命中路径区分，`OnLoop*` 由 `LoopTime` 或 `ISkillEffectTick` 驱动。
 
 4. **效果器缓存要求无状态**
-   `EffectDispatcher` 会缓存效果器实例，新增效果器时请勿在字段中保存单次执行状态。
+   `EffectDispatcher` 会缓存效果器实例，新增效果器时请勿在字段中保存单次执行状态；需要跨帧状态时实现 `ISkillEffectTick`，把状态放在 `SkillEffectRuntime.State`（参考 `SummonEffect`）。
 
 5. **旧系统仍保留**
    只有配置为 Json 或存在 `SkillJsonData` 的技能才走 JsonSkill，其余旧技能不受影响。

@@ -2,18 +2,18 @@
 
 > 适用工程：`zhou-master`（ArknightR N 版分支，明日方舟同人模拟器）
 > 文档范围：`Assets/Scripts/Core` 全部代码，重点详述 **Skill（技能）**、**Buff（状态）**、**Unit（单位）** 三大子系统
-> 本文档基于对 `Assets/Scripts/Core` 下 **214 个 C# 文件** 的通读整理；文档同步至 **v1.6.5**（2026-08-28）
+> 本文档基于对 `Assets/Scripts/Core` 下 **253 个 C# 文件** 的通读整理；文档同步至 **v1.7.8**（2026-10-30）
 
 ---
 
-## 0. v1.5.0 ~ v1.6.5 变更速览
+## 0. v1.5.0 ~ v1.7.8 变更速览
 
 > 本文档主体按 v1.3.x 时期的 Core 代码整理。以下变更会覆盖/修正部分旧描述，阅读时优先以本节与当前代码为准。
 
 1. **Skill 系统新增 JsonSkill**（v1.5.0）：
    - 新宿主 `JsonSkill`、配置 `SkillJsonData`、选择器/排序器节点、12 个效果器、`SkillJsonValidator`；
    - `Unit.LearnSkill` 在 `SkillData.Type == "Json"`、Type 为空或存在 `SkillJsonData` 时创建 `JsonSkill`，否则仍反射旧 `Skills.<Type>`；
-   - 详见 `Docs/开发者文档/13-Skill系统详细设计方案.md`、`14-JsonSkill开发者文档.md`。
+   - 详见 `Docs/开发者文档/14-JsonSkill开发者文档.md`。
 2. **伤害处理重构**（v1.5.1）：叠加类减伤与弱点伤害实现方式调整；`Unit` 新增弱点伤害判定，`Modifys` 新增 `弱点伤害`。
 3. **单位配置扩展**：
    - `UnitData` 新增 `RedeployPolicy`（默认/唯一/队列）、`BuildCountLimit`（v1.3.18）；
@@ -24,7 +24,9 @@
 6. **弹道**（v1.5.15/v1.5.16）：修复部分子弹 `lifetime` 未生效；可自主索敌的弹道支持展示攻击范围。
 7. **索敌索引已重构**：`Battle` 使用 `Dictionary<int, HashSet<Unit>[,]> teamMaps`，`FindAll(pos, radius)` 走九宫格检索；`UnitMap` 保留为敌人索引兼容。
 8. **特效系统修复**（v1.6.0）：一次性特效到期自动回收、对象池状态重置、BoneFollower 去重与空引用保护，见 `15-特效系统优化方案.md`。
-9. **类型文件数量变化**：Skill/Types 53 个、Buff/Types 53 个、Bullet/Types 8 个、Modify/Types 18 个（均为递归 `.cs` 计数）。
+9. **类型文件数量变化**（v1.7.8 快照）：Skill/Types **57** 个、Buff/Types **58** 个、Bullet/Types **10** 个、Modify/Types **20** 个（均为递归 `.cs` 计数）。
+10. **配置/弹道/修饰器**（v1.7.3~v1.7.6）：字符串 Id/ConfigRef/严格 JSON 校验接入；新增 `火球` 弹道、`IAfterDamageEffect`、`附加损伤` 修饰器。
+11. **地图/平台/特效**（v1.7.0~v1.7.8）：地块皮肤笔刷、地图 BGM、Android 双平台 ArkFx、Unity 2021.3.39f1、ArkFx P0~P3 与池化/参数管线。
 
 ---
 
@@ -93,7 +95,7 @@ Assets/Scripts/
 
 ### 2.1 数据加载（`Assets/Scripts/Database.cs`）
 
-- `Database` 是全局单例，把每类配置（`IConfig[]`）加载进 `Dictionary<Type, IConfig[]>`。v1.6.5 起：运行时优先读热更目录 `Data/<表名>/<Excel文件名>.txt` 并按 `_index.txt` 定序；缺失时回退旧单文件 `Data/<表名>.txt`（热更目录）→ Addressables（`Assets/Bundles/Data/<表名>`）；编辑器 `Init1()` 同步读 `Assets/Bundles/Data/*.txt` / AssetDatabase。
+- `Database` 是全局单例，把每类配置（`IConfig[]`）加载进 `Dictionary<Type, IConfig[]>`。v1.6.5 起（v1.7.8 继续扩展）：运行时优先读热更目录 `Data/<表名>/<Excel文件名>.txt` 并按 `_index.txt` 定序；缺失时回退旧单文件 `Data/<表名>.txt`（热更目录）→ Addressables（`Assets/Bundles/Data/<表名>`）；编辑器 `Init1()` 同步读 `Assets/Bundles/Data/*.txt` / AssetDatabase。
 - 全局技能：`SkillData.Type == "全局技能"` 的条目会被收集进 `Database.globalSkills`，`Unit.Init()` 用**局部列表合并后学习**，不再回写共享 `UnitData.Skills`。
 
 ### 2.2 配置数据类（`Assets/Scripts/Config/`）
@@ -464,7 +466,7 @@ Hit → 命中特效 → OnAttack 事件
 
 ### 5.3 技能类型总表（`Skill/Types/`）
 
-> 53 个技能子类按功能可分为：**通用/空壳**（普通技能、全局技能）、**目标/事件特化**（事件目标替换、余火墙、乌萨斯战吼、塑灵术士式索敌、近战/群攻）、**伤害/状态施加特化**（获得费用、回复技力、技能升级、赋予被动、增加修饰器）、**位移/地形**（传送、推、拉、跳跃、拆地板、地块属性更改、重寻路、尝试插入临时路径点）、**召唤部署**（召唤相关子目录 9 个：部署干员/装置、ew3 类部署干员/装置、位移、召唤、召唤绑定、获取单位、引爆召唤）、**全局规则**（修改Tag/回费速度/部署上限、关卡伤害、暂停、清除射弹）、**生命周期**（强制撤退、打断释放、持续施法、锁血治疗）等。其中召唤系在 v1.5.14 重做，具体以当前代码为准。
+> 57 个技能子类按功能可分为：**通用/空壳**（普通技能、全局技能）、**目标/事件特化**（事件目标替换、余火墙、乌萨斯战吼、塑灵术士式索敌、近战/群攻）、**伤害/状态施加特化**（获得费用、回复技力、技能升级、赋予被动、增加修饰器）、**位移/地形**（传送、推、拉、跳跃、拆地板、地块属性更改、重寻路、尝试插入临时路径点）、**召唤部署**（召唤相关子目录 9 个：部署干员/装置、ew3 类部署干员/装置、位移、召唤、召唤绑定、获取单位、引爆召唤）、**全局规则**（修改Tag/回费速度/部署上限、关卡伤害、暂停、清除射弹）、**生命周期**（强制撤退、打断释放、持续施法、锁血治疗）等。其中召唤系在 v1.5.14 重做，具体以当前代码为准。
 >
 > 完整逐个说明见 **附录 A**（含继承族谱与实现缺陷清单）。
 
@@ -569,7 +571,7 @@ IfSelectable = true; CanStopOther = true; IfStun = false;
 
 ### 6.8 Buff 类型总表（`Buff/Types/`）
 
-> 53 个 Buff 子类按功能可分为：**数值修改**（数值变化族 6 个、设置属性、高级属性设置、免疫Buff、绝食、缴械、不可阻挡）、**状态控制**（眩晕、睡眠、冻结、麻痹、打断攻击、专注失调、即死、破坏、反隐、隐身）、**持续伤害/治疗**（中毒、剧毒、线性剧毒、治愈、消去伤害、延迟追加Buff、蕾缪安通缉类停留时间标记）、**位移**（推动、拉动、重设高度）、**伤害重写**（伤害重写/吸收类限伤、屏障、护盾、锁血、无敌、伤害分摊）、**伤害面板修改**（减伤、未阻挡伤害、闪避、无视防御、Buff可抵挡、叠加类减伤）、**特殊机制**（Buff抵挡、叠层转化、加速、覆盖动作、屏蔽模型、精确移除Buff、m3融毁加攻）等。
+> 58 个 Buff 子类按功能可分为：**数值修改**（数值变化族 6 个、设置属性、高级属性设置、免疫Buff、绝食、缴械、不可阻挡）、**状态控制**（眩晕、睡眠、冻结、麻痹、打断攻击、专注失调、即死、破坏、反隐、隐身）、**持续伤害/治疗**（中毒、剧毒、线性剧毒、治愈、消去伤害、延迟追加Buff、蕾缪安通缉类停留时间标记）、**位移**（推动、拉动、重设高度）、**伤害重写**（伤害重写/吸收类限伤、屏障、护盾、锁血、无敌、伤害分摊）、**伤害面板修改**（减伤、未阻挡伤害、闪避、无视防御、Buff可抵挡、叠加类减伤）、**特殊机制**（Buff抵挡、叠层转化、加速、覆盖动作、屏蔽模型、精确移除Buff、m3融毁加攻）等。
 >
 > 完整逐个说明见 **附录 B**（含汇总表、关键机制注解与问题清单）。
 
@@ -671,15 +673,17 @@ IfSelectable = true; CanStopOther = true; IfStun = false;
    - `Unit.cs` 中"入梦砖"相关 `UpdateBuffSuppression` 大段注释。
    - `旧Effect.cs` 已废弃；`Map.cs` 内旧广搜寻路已注释（改用 A* 插件）。
 5. **硬编码**：`Skill.cs` 中 `SkillData.Id == "萃蔓无敌"` 的调试日志；`Battle.cs` 注释掉的 Dungeon 分支；`Unit.Damage` 中 `DamageTypeEnum.Real/Element` 统计逻辑分支；`Battle.CreateEnemy` 中找不到单位时兜底 `enemy_1106_byokai`。
-6. **编码问题**：历史 GBK 文件已全部转 UTF-8；v1.6.5 复核 `Assets` 下 `.cs/.shader/.json/.txt/.md` 无 GBK/UTF-16 残留。
+6. **编码问题**：历史 GBK 文件已全部转 UTF-8；v1.7.8 文档整理时仍要求 `Assets` 下 `.cs/.shader/.json/.txt/.md` 为 UTF-8；新增文件提交前需复检。
 7. **动画/攻速耦合**：`Start()` 中动画时长与攻击间隔互相钳制（`fullDuration * attackSpeed != Cooldown.value` 时强制拉快/拉长动画），逻辑较绕，改动需谨慎。
 8. **Buff 抵挡（入梦砖）机制**：`Buff抵挡` + `Buff可抵挡` 双条件 + `NotCancelable` 豁免，逻辑分布在 `Buff.Init/Reset/Update` 与 `Unit.AddBuff`，是项目中最特殊的状态交互。
 
 ---
 
-## 附录 A：Skill 子类全表（`Skill/Types/`，53 个文件）
+## 附录 A：Skill 子类全表（`Skill/Types/`，57 个文件）
 
-> 全部类均在 **`Skills` 命名空间**（基类 `Skill` 在全局命名空间）。含 `召唤相关/` 子目录 9 个。配置 `Type` 字符串 = 类名。**全项目文本文件当前均为合法 UTF-8**（v1.6.5 复核）。召唤相关子类在 v1.5.14/v1.6.1 有较大改动，下表以文件/类名索引为主，实现细节以当前代码为准。
+> 说明：下表主体整理于 v1.3.x~v1.6.x；v1.6.9 之后的 `旧版Skill/` 归档与新增子类可能未逐行补入。最新清单以 `find Assets/Scripts/Core/Skill/Types -name '*.cs'` 为准。
+
+> 全部类均在 **`Skills` 命名空间**（基类 `Skill` 在全局命名空间）。含 `召唤相关/` 子目录 9 个。配置 `Type` 字符串 = 类名。**全项目文本文件当前均为合法 UTF-8**（v1.7.8 文档整理时复核）。召唤相关子类在 v1.5.14/v1.6.1 有较大改动，下表以文件/类名索引为主，实现细节以当前代码为准。
 
 ### A.1 汇总表
 
@@ -769,7 +773,9 @@ Skill（基类，全局命名空间）
 5. **`继承主技能`**：`CopyState` 不复制 `Unit` 字段，靠手动赋值；`Cast/Start` 未调 base，无伤害/CD 流程。
 6. **部署系**：`battleOp.Count > 0 && battleOp.Count < i` 条件基本不会成立；`Operator` 字段在子类中反复用 `new` 隐藏。
 
-## 附录 B：Buff 子类全表（`Buff/Types/`，53 个文件）
+## 附录 B：Buff 子类全表（`Buff/Types/`，58 个文件）
+
+> 说明：同附录 A，下表为历史整理；v1.6.9 之后的 `旧版Buff/` 归档与新增 Buff 可能未逐行补入，最新清单以目录为准。
 
 > 全部类（含子目录 `伤害重写类/`、`数值变化/`、`Sp/`）均在 **`Buffs` 命名空间**（`IPushBuff` 是全局命名空间的接口）。配置 `Type` 字符串 = 类名。
 

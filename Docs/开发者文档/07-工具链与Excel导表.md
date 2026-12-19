@@ -1,6 +1,7 @@
 # 07 工具链与 Excel 导表
 
-> 文档同步版本：**v1.6.5**（2026-08-28）。
+> 文档同步版本：**v1.7.8**（2026-10-30）。Unity 2021.3.39f1。
+> 关联：[28-Excel配置字符串Id迁移与导表校验](28-Excel配置字符串Id迁移与导表校验.md)、[Tools/ExcelConfigChecker/README](../../Tools/ExcelConfigChecker/README.md)。
 
 ## 1. Excel 导表
 
@@ -39,29 +40,27 @@ Excel 文件放在 `Excel/<作者或分类>/`（如 `Main/`、`Test/`、`一方�
 | `Data` / `System.Collections.Generic.Dictionary<...>` | 严格 JSON 对象；`Data` 会按 `{...}` 包装后校验 |
 | `float?` / `int?` 等可空类型 | 校验时归一化为基础类型；导出仍按原值写出 |
 
-### 1.3 导出方式
+### 1.3 开发与发布
 
-1. **编辑器菜单导出**：`Tools → 导出配置`（`Assets/Editor/ExcelEditor/ExcelExportEditor.cs`）
-   - 输入目录：`./Excel` 下**所有** `.xlsx`（递归），跳过 `$` 临时文件与备份目录；
-   - 生成配置类：`Assets/Scripts/Config/<SheetName>.cs`（注意：会覆盖）；
-   - 合并所有同名 Sheet 并导出到 `Assets/Bundles/Data/<SheetName>.txt`（每行一个 JSON）；`UnitData` 首行写入 `Id=0` 占位行；
-   - 自动 `AssetDatabase.Refresh()`。
-2. **游戏内导出**：主界面勾选玩家 Excel → 点击导出，走 `ExcelHelper.Export(ExcelList)`（`Assets/Scripts/Helper/ExcelHelper.cs`），**返回 bool**。
-   - 用于玩家自定义表（DIY/一方通行/尊尼获加等），运行时把选中的 Excel 导出到热更路径；
-   - 先并行写入 `Data_ExportTemp_<guid>/` 临时目录，全部成功后再复制到正式 `Data/<SheetName>/<Excel文件名>.txt`，并生成 `Data/<SheetName>/_index.txt`；
-   - 任一步校验/导出失败返回 `false`，`UI_Main` 不会移除排除列表、不会重载 `Database`，并提示“导表失败，已保留原数据”；
-   - 只有成功后才会 `Database.Clear()` → `Database.Init()` 重新加载，并 `GameData.RefreshCardData()`。
+工程根目录的 `Excel/` 是唯一开发源。只在这里维护工作簿。导表递归扫描 `.xlsx`，跳过含 `$` 的路径及 `ExcelSyncBackup`。由于数据文件按工作簿名命名，不同子目录也不能重名，`0` 和 `_index` 为保留名。
 
-### 1.4 导出实现要点
+| 环境 | Excel | 分类 TXT 和索引 |
+|---|---|---|
+| Unity 开发 | `Excel/` | `Library/ExcelRuntime/Data/` |
+| Windows 玩家 | `StreamingAssets/Excel/` | `StreamingAssets/Data/` |
+| Android 玩家 | `persistentDataPath/<产品名>/Excel/` | `persistentDataPath/<产品名>/Data/` |
 
-- `ExportClass()` 第一遍扫描所有 Sheet，建立 `表名 → Id 列表`，用于把引用其他表的字段转成下标。
-- 编辑器 `ExportData()` 逐 Sheet 合并生成 JSON 行，写到 `Data/<SheetName>.txt`。
-- 游戏内 `ExportData()` 使用 `Parallel.ForEach` 按 Excel 文件并行导出，再由主线程统一生成 `_index.txt`。
-- `Convert(type, value)` 是类型转换核心，注意：
-  - `string[]` 分隔失败时用 `\n`；
-  - `Vector2[]` 分量之间用 `,`，点之间用 `#`；
-  - 引用表类型找不到 Id 会抛异常并 `TipManager.ShowTip("导表错误:...")`。
-- 运行时导出的分类 txt 由 `Database.AddAsync` 读取：优先 `Data/<表名>/` 分类目录 + `_index.txt` 定序，缺失时回退旧版单文件 `Data/<表名>.txt` / Addressables。
+1. 开发时修改工作簿后执行 **Tools → 导出配置**。先校验并生成分类数据，再合并同名 Sheet 的字段生成 `Assets/Scripts/Config/`，按相同顺序合并分类 TXT 到 `Assets/Bundles/Data/`。同字段类型冲突会中止导出。编译完成后再运行。首次进入 Play 缺少单位索引时会自动创建运行缓存，已有缓存不会在每次 Play 时自动更新。
+2. 正常 Build 即可。构建回调将根目录工作簿复制到 `Library/ExcelBuild/stage/Excel/`，从该副本全量导表并核对生成类。校验失败会阻止构建。只改数值时也会重新导出。若类结构不一致，先执行菜单导表并等待编译。构建不会重新生成 C# 或重新构建 Addressables。
+3. 构建时暂用 `Assets/StreamingAssets/Excel/` 和 `Data/`，由后续 ArkFx 回调生成 Android 文件清单。构建后恢复原目录。中断时保留 `Library/ExcelBuild/pending` 与 `original/`，等待编辑器空闲、重启或下次构建恢复。在恢复前不要清理 Library。这两个目录由导表工具管理，不要在里面放其它资源。
+4. 玩家修改发布副本后，在主界面选择变更的工作簿并确认重新导表。只切换启用列表会重载已有 TXT，不会解析 Excel。游戏内导表全量校验、按选择更新，成功后重载数据库。Android 沿用既有首次复制机制，未改变升级覆盖策略。
+
+### 1.4 回归检查
+
+- 在干净工程进入 Play，检查 `Library/ExcelRuntime/Data/UnitData/0.txt` 以及各表 `_index.txt`。
+- 在测试副本中删除一个工作簿，确认全量导表不再残留其 TXT。添加同名工作簿或非法引用时应失败且保留原目录。
+- 在发布目录修改一条非空 Id 的单位生命值并重新导表，核对对应 TXT 及游戏内数值。确认项目原表和开发运行缓存未被改动。
+- `Database.AddAsync` 优先读分类文件，缺失时回退旧版单文件或 Addressables。地图、DIY Schema、SkillJson 等独立资源仍按原流程管理。
 
 ## 2. 编辑器菜单
 
@@ -162,6 +161,17 @@ Excel 文件放在 `Excel/<作者或分类>/`（如 `Main/`、`Test/`、`一方�
 - 运行期防御：`Battle.CreateSceneUnit/CreatePlayerUnit/CreateEnemy/CreateBullet`、`ModifyManager.Get(int,Bullet)` 对反射创建结果仍缺少 null 防御。
 - 反射边界：编辑器与真机条件编译类型差异、未来拆分 asmdef 时需要更新 `ConfigTypeRegistry.CandidateAssemblies`；`SkillData` 空 Type + `SkillJsonData` 的兼容特例仍需明确策略。
 - 报告/日志：成功导出后旧的 `ExcelValidationReport.txt` 不会自动清理，容易误读。
+
+### 4.4 独立 Excel 配置检查工具（ExcelConfigChecker）
+
+`Tools/ExcelConfigChecker/` 是与 Unity 解耦的 Python/Tkinter 工具，可打包为单文件 `ExcelConfigChecker.exe`，用于策划/玩家作者在导表前自查：
+
+- 多文件统一重复 Id 检查；无效引用检查；基础类型检查；Type 白名单检查；Dictionary/Data JSON 检查；
+- 支持 GUI 与 CLI：`ExcelConfigChecker.exe --cli a.xlsx b.xlsx --out report.txt`；
+- 报告写到 exe 同级目录；退出码 0/1 可接 CI；
+- 当前 14 个 Python 单测通过。
+
+详见 [Tools/ExcelConfigChecker/README](../../Tools/ExcelConfigChecker/README.md)。
 
 ## 5. 辅助工具
 

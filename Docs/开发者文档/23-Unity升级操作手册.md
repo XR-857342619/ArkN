@@ -1,5 +1,7 @@
 # 23 · Unity 升级操作手册（2021.2.10f1 → 2021.3.39f1）
 
+> 状态：**已于 2026-10-26 完成并回归**。本文保留为“新机器复现 / 回滚 / 升级经验”手册；ArkFx 的当前验收与排障见 [24-ArkFx系统现状与能力边界](24-ArkFx系统现状与能力边界.md)。
+
 > **状态：闸门已验证通过（2026-10-26）**
 > - 目标版本确定为 **Unity 2021.3.39f1（国际版）**，revision `fb3b7b32f191`
 > - 编辑器安装路径：`D:\Program Files\Unity 2021.3.39f1\Editor\Unity.exe`
@@ -10,7 +12,7 @@
 > 提交记录与 Spine 修复结论见文末附录 A / B。
 >
 > 目的：让方舟原版特效的 shader 能够运行。
-> 依据：[22-ArkFx-P0P1验收手册 §15](22-ArkFx-P0P1验收手册.md) 的实测结论——
+> 依据：[24-ArkFx系统现状与能力边界 §8](24-ArkFx系统现状与能力边界.md) 的实测结论——
 > 同一份 shader 包在 **2021.2.10f1 只有 2/197 可用**，在 **Unity 6000.0.40f1 是 197/197 可用**。
 > 即：数据完好，**引擎太老**，不升级无法修复品红。
 
@@ -306,7 +308,7 @@ git diff --stat -- "*.meta" | tail -5
 
 ## 12. 升级完成后的第一件事
 
-回到 [22-ArkFx-P0P1验收手册 §2~§4](22-ArkFx-P0P1验收手册.md)：
+回到 [24-ArkFx系统现状与能力边界 §8](24-ArkFx系统现状与能力边界.md) 的验收流程：
 
 1. `Tools/ArkFx/0` 切到「原版 AB」
 2. 放技能，确认**不再品红**
@@ -396,7 +398,6 @@ b9df493b2  chore: 升级 Unity 到 2021.3.39f1（版本与包配置）
 | Shader | ✅ 196/196 `isSupported` |
 | 游戏内特效 | ✅ 不再品红 |
 | 各系统 | ✅ 运转正常 |
-| extra_catalog.json | ✅ 已重新生成（1.9 MB） |
 
 ### 过程中遇到并解决的问题
 
@@ -405,16 +406,9 @@ b9df493b2  chore: 升级 Unity 到 2021.3.39f1（版本与包配置）
 | 303 条 `Unable to read header from archive file` | 容器格式（UnityPy 写 format 8，2021.2 只认 7） | 已在 `arkfx_merge.py` 用 `write_unityfs()` 手写容器 |
 | 全部特效品红 | shader 由 2021.3 编译，2021.2 `isSupported=false` | 升级引擎（本文档主线） |
 | Spine 扫描报 475 个错位 | **468 个是假阳性**（front/back 同名资产） | 只修真正错的 5 个，见附录 A |
-| `extra_catalog.json` 加载失败 | 删 `Library` 时把自定义合并产物删掉了 | 重跑 `Tools/generate_extra_catalog.ps1` |
 | `The referenced script ... is missing` | AB prefab 携带的原版 Torappu 脚本 | **预期行为**，ArkFx 用 `ArkFxScriptStub`/替身组件处理 |
 | `Missing built-in guistyle ToolbarSeach*` | 编辑器 UI 皮肤噪音 | 忽略，打包后无 |
 
-### ⚠️ 新增到发布流程的硬性步骤
+### 发布流程说明（附加 catalog 已移除）
 
-```
-1. 构建 Addressables（Build → New Build）
-2. 立刻执行 Tools/generate_extra_catalog.ps1   ← 否则 extra_catalog.json 与主 catalog 不匹配
-3. 进 Play 验证 Console 出现 [Init] Extra catalog loaded
-```
-
-因为 `Library/com.unity.addressables/aa/Windows/` 是**可再生产物**，任何一次清 Library / 重建 Addressables 都会让 `extra_catalog.json` 失效。
+原「构建 Addressables 后重跑 `Tools/generate_extra_catalog.ps1`」的步骤已随 R 版移交取消：运行期不再加载 `extra_catalog.json`，`MergeCatalogTool` 与相关脚本、地址清单均已删除。`Library/com.unity.addressables/aa/<Platform>/` 仍是可再生产物，清 `Library` 或重建 Addressables 后按正常流程重新构建即可。

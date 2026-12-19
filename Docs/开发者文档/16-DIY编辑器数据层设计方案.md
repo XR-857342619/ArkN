@@ -1,6 +1,7 @@
 # 16 DIY 编辑器数据层设计方案
 
-> 版本：v1.0（2026-10-25）
+> 版本：v1.1（2026-10-30 同步至 v1.7.8）
+> 状态：**设计稿 + 部分前置落地**。已落地：`StreamingAssets/Data` JSON/TXT 读取、`DiySchemaGeneratorWindow`（Schema v2）、`DiyValueConverter`、ConfigRef 字符串 Id。**未落地**：`DiyPack`/`PackId`/`EntryUnit`/`SharedPack`/`LegacyPack`/`DiyRecordDraft`、保存/编译闭环、Provider 切换。
 > 适用工程：`zhou-master`
 > 相关文档：
 > - `02-启动流程与数据流.md`
@@ -16,6 +17,24 @@
 > - 旧配置数据兼容与反向生成
 > - 字段 Schema / 默认值 / 引用转换
 > - 分阶段实施计划与完整任务清单
+
+---
+
+## 0. 当前落地状态（2026-10-30）
+
+| 能力 | 状态 | 代码/文件 |
+|---|---|---|
+| 从 `StreamingAssets/Data` 读取 JSON/TXT | ✅ 已落地 | `Assets/Scripts/UI/DIY/UI_Main.Json.cs` |
+| 兼容 JSONL 与 JSON 数组 | ✅ 已落地 | `UI_Main.Json.cs` |
+| 不再依赖 `Database` 选单位 | ✅ 已落地 | `UI_Main.Json.cs` |
+| Schema 生成（v2，UnitData 三 variant） | ✅ 已落地 | `Assets/Editor/DIY/DiySchemaGeneratorWindow.cs` |
+| 字段值转换 | ✅ 已落地 | `Assets/Editor/DIY/DiyValueConverter.cs` |
+| 字符串 Id / ConfigRef | ✅ 已落地（通用层） | `Config/ConfigRefAttribute.cs`、`Database.cs` |
+| DIY 保存/另存为 | ❌ 仍提示“保存功能尚未迁移” | `UI_Main.cs: save2Excel` |
+| DiyPack/Pack 文件/Provider | ❌ 设计稿 | 本文 §4~§12 |
+| 地图/技能/多表 Pack 编译 | ❌ 设计稿 | 本文 §12 |
+
+> 因此：**不要把本文 §4 之后的结构当成当前文件格式**。当前实际格式仍是 `Data/<Table>/<Excel文件名>.txt`（JSONL）+ `_index.txt`；本文是下一步改造方案。
 
 ---
 

@@ -1,8 +1,10 @@
 # 28 · Excel 配置字符串 Id 迁移与导表校验
 
-> 编写时间：2026-10-28
+> 文档同步版本：**v1.7.8**（2026-10-30）
 > 适用工程：`zhou-master`（Unity 2021.3.39f1）
-> 关联文档：[07-工具链与Excel导表](07-工具链与Excel导表.md)、[24-ArkFx系统现状与能力边界](24-ArkFx系统现状与能力边界.md)
+> 关联文档：[07-工具链与Excel导表](07-工具链与Excel导表.md)、[24-ArkFx系统现状与能力边界](24-ArkFx系统现状与能力边界.md)、[Tools/ExcelConfigChecker/README](../../Tools/ExcelConfigChecker/README.md)
+>
+> 当前状态：字符串 Id 兼容层、ConfigRef、重复/非法引用校验、严格 JSON/Data/数组/Vector/Rect/可空类型校验、导出失败传播、临时目录写入已落地；导表校验 P1/P2 与 DIY 保存闭环仍未完成（见 07 §4.3）。
 
 ---
 
