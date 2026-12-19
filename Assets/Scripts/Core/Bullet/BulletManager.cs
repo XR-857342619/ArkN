@@ -35,6 +35,16 @@ public class BulletManager
                 go = ResHelper.GetAsset<GameObject>(PathHelper.EffectPath + model);
                 prefab = go != null ? go.GetComponent<BulletModel>() : null;
             }
+            // 「工程内优先」时工程内没有对应 prefab 仍回落原版 AB
+            if (prefab == null && !ArkFxLoader.PreferAbSource)
+            {
+                var abGo = ArkFxLoader.LoadPrefabByName(model);
+                if (abGo != null)
+                {
+                    if (abGo.GetComponent<Effect>() == null) abGo.AddComponent<Effect>();
+                    prefab = abGo.GetComponent<BulletModel>() ?? abGo.AddComponent<BulletModel>();
+                }
+            }
             if (prefab == null)
             {
                 Debug.LogError($"子弹模型加载失败或缺少 BulletModel: {PathHelper.EffectPath + model}");
@@ -78,6 +88,16 @@ public class BulletManager
             {
                 var go = ResHelper.GetAsset<GameObject>(PathHelper.EffectPath + model);
                 prefab = go != null ? go.GetComponent<PullLineModel>() : null;
+            }
+            // 「工程内优先」时工程内没有对应 prefab 仍回落原版 AB
+            if (prefab == null && !ArkFxLoader.PreferAbSource)
+            {
+                var abGo = ArkFxLoader.LoadPrefabByName(model);
+                if (abGo != null)
+                {
+                    if (abGo.GetComponent<Effect>() == null) abGo.AddComponent<Effect>();
+                    prefab = abGo.GetComponent<PullLineModel>() ?? abGo.AddComponent<PullLineModel>();
+                }
             }
             if (prefab == null)
             {

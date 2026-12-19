@@ -85,6 +85,14 @@ public class EffectManager : MonoBehaviour
             {
                 go = ResHelper.GetAsset<GameObject>(PathHelper.EffectPath + config.Prefab);
             }
+            // 「工程内优先」时工程内没有对应 prefab 仍回落原版 AB，
+            // 避免仅存在于 ArkFx AB 的特效空加载（原附加 catalog 已移除）。
+            if (go == null && !ArkFxLoader.PreferAbSource)
+            {
+                go = ArkFxLoader.LoadPrefabByName(config.Prefab);
+                if (go != null && go.GetComponent<Effect>() == null)
+                    go.AddComponent<Effect>();
+            }
             if (go == null)
             {
                 Debug.LogError($"特效 Prefab 加载失败: {PathHelper.EffectPath + config.Prefab}");
