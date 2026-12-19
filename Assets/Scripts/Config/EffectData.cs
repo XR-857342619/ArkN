@@ -12,4 +12,5 @@ public class EffectData : IConfig
       public int ForwordDirection;
       public float FaceCamera;
       public float LifeTime = 5f;
+      public bool DeadRemove;
 }
