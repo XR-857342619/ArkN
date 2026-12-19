@@ -35,22 +35,25 @@ public class Init : MonoBehaviour
         await UnityEngine.AddressableAssets.Addressables.InitializeAsync().Task;
         await Task.Yield();
 
-        // 2.3. 加载附加 catalog（branch1 独有资源）
-        landing?.SetProgress(0.04f, "正在加载附加资源...");
-        await LoadExtraCatalogAsync();
-        await Task.Yield();
 #if UNITY_ANDROID
-        // 2.5. 首次启动时复制 StreamingAssets 到持久化路径（Android 必须）
+        // 2.3. 首次启动时复制 StreamingAssets 到持久化路径（Android 必须）
         landing?.SetProgress(0.05f, "正在复制初始资源...");
         await RunCopyOnFirstLaunch();
         await Task.Yield();
 
-        // 2.6 ArkFx 特效包补加载
+        // 2.4 ArkFx 特效包补加载
         // ArkFxBootstrap 在 BeforeSceneLoad 就跑了，那时 persistentDataPath 下还没有拷贝产物
         // （首次启动的拷贝刚在上面完成），所以这里补一次。LoadAll 内部幂等，桌面端直接返回。
         ArkFxLoader.LoadAll(ArkFxLoader.AbDir);
         await Task.Yield();
 #endif
+
+        landing?.SetProgress(0.06f, "正在检查地块皮肤...");
+#if UNITY_ANDROID && !UNITY_EDITOR
+        await CustomTileSkins.PrepareAndroidAsync();
+#endif
+        await TileSkinPacks.InitializeAsync();
+        CustomTileSkins.ScanDefault();
 
         // 3. 分帧加载其余 UI 包
         await LoadUiPackages(landing);
@@ -82,23 +85,6 @@ public class Init : MonoBehaviour
         await Task.Yield();
 
         var battleUI = UIManager.Instance.ChangeView<MainUI.UI_Main>(MainUI.UI_Main.URL);
-    }
-
-    /// <summary>
-    /// Load the extra catalog that contains branch1 unique resources.
-    /// </summary>
-    private async Task LoadExtraCatalogAsync()
-    {
-        var extraCatalogPath = UnityEngine.AddressableAssets.Addressables.RuntimePath + "/extra_catalog.json";
-        try
-        {
-            await UnityEngine.AddressableAssets.Addressables.LoadContentCatalogAsync(extraCatalogPath, true).Task;
-            Debug.Log("[Init] Extra catalog loaded: " + extraCatalogPath);
-        }
-        catch (Exception e)
-        {
-            Debug.LogError("[Init] Failed to load extra catalog: " + e);
-        }
     }
 
     /// <summary>
