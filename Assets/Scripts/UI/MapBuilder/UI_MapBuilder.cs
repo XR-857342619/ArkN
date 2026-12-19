@@ -24,6 +24,8 @@ namespace MapBuilderUI
             });
             m_exit.onClick.Add(() =>
             {
+                LeaveWorkspace();
+                lightingScene = null;
                 UIManager.Instance.ChangeView<MainUI.UI_Main>(MainUI.UI_Main.URL);
                 MapManager.Instance?.ShowPath(null);
                 if (m_state.selectedIndex != 0)
@@ -50,9 +52,9 @@ namespace MapBuilderUI
             m_moveable.onClick.Add(() => { m_state.selectedIndex = 6; MapManager.Instance.Brush(canBuild); });
             m_unmoveable.onClick.Add(() => { m_state.selectedIndex = 6; MapManager.Instance.Brush(cantBuild); });
 
-            m_X.onChanged.Add(setCamera);
-            m_Y.onChanged.Add(setCamera);
-            m_Z.onChanged.Add(setCamera);
+            BindCameraField(m_X, 0);
+            BindCameraField(m_Y, 1);
+            BindCameraField(m_Z, 2);
 
             m_StartPage.m_load.onClick.Add(() =>
             {
@@ -81,66 +83,7 @@ namespace MapBuilderUI
                     m_StartPage.Fresh();
                 }
             });
-            m_StartPage.m_next.onClick.Add(async () =>
-            {
-                //scene = m_StartPage.m_SceneName.text;
-                //if (string.IsNullOrEmpty(scene))
-                //{
-                    if (MapInfo.GridInfos == null)
-                    {
-                        MapInfo.GridInfos = new GridInfo[int.Parse(m_StartPage.m_width.text), int.Parse(m_StartPage.m_height.text)];
-                        MapInfo.CameraPos = new Vector3((MapInfo.GridInfos.GetLength(0) - 1) / 2f, 0.7f * MapInfo.GridInfos.GetLength(0), -4.5f + (MapInfo.GridInfos.GetLength(1) - 1) / 3f);
-
-                        for (int i = 0; i < MapInfo.GridInfos.GetLength(0); i++)
-                        {
-                            for (int j = 0; j < MapInfo.GridInfos.GetLength(1); j++)
-                            {
-                                MapInfo.GridInfos[i, j] = new GridInfo() { X = i, Y = j, CanBuildUnit = true, CanMove = true, FarAttack = false };
-                            }
-                        }
-                    }
-                    await SceneManager.LoadSceneAsync("MapBuilder", LoadSceneMode.Additive);
-                    SceneManager.SetActiveScene(SceneManager.GetSceneByName("MapBuilder"));
-                    changeCamera();
-                    MapManager.Instance.Build(MapInfo.GridInfos);
-                    goMain();
-                // === 2026-09-26 修复 68 连错：作者移除了 FUI 的 SceneName 输入框（MapBuilderUI_fui.bytes
-                // 同步更新，m_SceneName 绑定已不存在），只注释了上面 if 头三行，没注释配对的 else 块
-                // → 孤儿大括号 + 无 if 的 else，语法崩塌级联报错。此处补齐注释：场景直载路
-                // （else 分支，含 GridSkinData 皮肤采集补丁）随该功能一并禁用，原代码留档如下。 ===
-                /*
-                }
-                else
-                {
-                    MapInfo.Scene = scene;
-                    await SceneManager.LoadSceneAsync(scene, LoadSceneMode.Additive);
-                    var grids = MapManager.Instance.gameObject.GetComponentsInChildren<MapGrid>();
-                    MapInfo.GridInfos = new GridInfo[grids.Max(x => x.X + 1), grids.Max(x => x.Y + 1)];
-                    foreach (var g in grids)
-                    {
-                        // === 皮肤笔刷补丁：读取场景格子上已保存的皮肤数据，进战斗时可还原 ===
-                        var skinData = g.GetComponent<GridSkinData>();
-                        MapInfo.GridInfos[g.X, g.Y] = new GridInfo()
-                        {
-                            X = g.X,
-                            Y = g.Y,
-                            CanBuildUnit = g.CanBuildUnit,
-                            FarAttack = g.FarAttackGrid,
-                            CanMove = g.CanMove,
-                            Skin = skinData != null && !string.IsNullOrEmpty(skinData.Data.SkinName)
-                                ? skinData.Data.Clone()
-                                : null,
-                            // 组合模式：一并保存叠加层
-                            SkinExtras = skinData != null && skinData.ExtraSkins.Count > 0
-                                ? skinData.ExtraSkins.Where(x => x != null).Select(x => x.Clone()).ToList()
-                                : null,
-                        };
-                    }
-                    goMain();
-                }
-                */
-                m_MidPage.UpdatePoints();
-            });
+            m_StartPage.m_next.onClick.Add(async () => await OpenMapAsync());
             m_yes.onClick.Add(() => ovTcs.SetResult(true));
             m_no.onClick.Add(() => ovTcs.SetResult(false));
 
@@ -166,8 +109,13 @@ namespace MapBuilderUI
                             return;
                         }
                     }
-                    var json = JsonHelper.ToJson(MapInfo);
+                    // 直接从设置页保存时场景尚未加载。旧图使用默认值，V1 保留主光并补齐补光。
+                    var lighting = lightingScene != null
+                        ? lightingScene.Capture(MapInfo.Lighting)
+                        : MapLighting.UpgradeDefaults(MapInfo.Lighting);
+                    var json = JsonHelper.ToJson(MapInfo.WithLighting(lighting));
                     SaveHelper.Save(json, m_StartPage.m_SMapPackageIndex.text, "/Map/" + m_StartPage.m_SMapPackageIndex.text + "/" + m_StartPage.m_FileName.text);
+                    MapInfo.Lighting = lighting;
                     Database.Instance.Maps.Remove(m_StartPage.m_SMapPackageIndex.text+ ":" +m_StartPage.m_FileName.text);
                     Database.Instance.Maps.Add(m_StartPage.m_SMapPackageIndex.text + ":" + m_StartPage.m_FileName.text, MapInfo);
                     m_saveSuccess.Play();
@@ -185,34 +133,206 @@ namespace MapBuilderUI
                 m_StartPage.m_load.onClick.Call();
             });
 
-            // === 皮肤笔刷·运行时版：整合进游戏内造图界面（面板可拖动、可缩放）。
-            // 纯代码构建的 FairyGUI 面板挂在本视图下，不改 MapBuilderUI_fui.bytes；
-            // 保存链路复用 m_save 的强制 SyncSkinsToGridInfos，无需额外同步。 ===
-            if (FeatureFlags.SkinBrush)
-            {
-                SkinBrushRuntime.Install(this);
+            InitWorkspace();
+        }
 
-                // 界面按钮 OpenSkinBrush：开/关笔刷面板。
-                // 安卓端没有键盘（桌面端的 T 键用不上），这个按钮就是移动端唯一的入口；
-                // 桌面端也统一走同一个入口，行为一致。
-                if (m_OpenSkinBrush != null)
+        MainUI.UI_Loading mapLoading;
+        bool openingMap;
+
+        // 加载页作为当前地编的全屏遮罩。ChangeView 切回地编会再次执行 Enter，重置地图和表单。
+        void ShowMapLoading()
+        {
+            GRoot.inst.HidePopup();
+            Stage.inst.focus = null;
+            if (mapLoading == null)
+            {
+                mapLoading = MainUI.UI_Loading.CreateInstance();
+                mapLoading.opaque = true;
+                mapLoading.SetSize(width, height);
+                mapLoading.AddRelation(this, RelationType.Size);
+                mapLoading.m_name.autoSize = AutoSizeType.Shrink;
+                mapLoading.m_name.singleLine = true;
+                mapLoading.m_name.width = width * 0.8f;
+                mapLoading.m_name.AddRelation(mapLoading, RelationType.Width, true);
+                AddChild(mapLoading);
+            }
+            mapLoading.m_name.text = string.IsNullOrWhiteSpace(MapInfo.MapName)
+                ? m_StartPage.m_FileName.text : MapInfo.MapName;
+            mapLoading.SetProgress(0f, "正在准备地图编辑器…");
+            mapLoading.visible = true;
+        }
+
+        // 从 FairyGUI 点击回调直接 Task.Yield 仍可能在本帧继续，先让加载页完整绘制一帧。
+        static async Task NextMapFrame()
+        {
+            int current = Time.frameCount;
+            do { await Task.Yield(); } while (Time.frameCount == current);
+        }
+
+        async Task OpenMapAsync()
+        {
+            if (openingMap || CurrentPage != EditorPage.Setup) return;
+            int w = 0, h = 0;
+            bool createGrid = MapInfo.GridInfos == null;
+            if (createGrid && (!int.TryParse(m_StartPage.m_width.text, out w) || w <= 0 ||
+                               !int.TryParse(m_StartPage.m_height.text, out h) || h <= 0 ||
+                               (long)w * h > int.MaxValue))
+            {
+                TipManager.Instance.ShowTip("请填写有效的地图宽度和高度");
+                return;
+            }
+
+            openingMap = true;
+            var previousScene = SceneManager.GetActiveScene();
+            var oldCameraPos = MapInfo.CameraPos;
+            Scene builderScene = default;
+            try
+            {
+                ShowMapLoading();
+                await NextMapFrame();
+                if (createGrid)
                 {
-                    m_OpenSkinBrush.onClick.Add(() =>
+                    MapInfo.GridInfos = new GridInfo[w, h];
+                    MapInfo.CameraPos = new Vector3((w - 1) / 2f, 0.7f * w, -4.5f + (h - 1) / 3f);
+                    for (int x = 0; x < w; x++)
+                    for (int y = 0; y < h; y++)
+                        MapInfo.GridInfos[x, y] = new GridInfo { X = x, Y = y, CanBuildUnit = true, CanMove = true };
+                }
+
+                if (FeatureFlags.SkinBrush)
+                {
+                    mapLoading.SetProgress(0.03f, "正在检查地块皮肤…");
+                    await SkinResourcePreloader.PrepareAsync(MapInfo, (done, total, _) =>
                     {
-                        bool visible = SkinBrushRuntime.ToggleVisible();
-                        Debug.Log($"[MapBuilder] OpenSkinBrush → 皮肤笔刷面板 {(visible ? "打开" : "收起")}");
+                        if (total > 0)
+                            mapLoading.SetProgress(0.03f + 0.42f * done / total, $"正在预载地块皮肤（{done}/{total}）");
                     });
                 }
-                else
+
+                mapLoading.SetProgress(0.45f, "正在加载地图场景…");
+                var operation = SceneManager.LoadSceneAsync("MapBuilder", LoadSceneMode.Additive);
+                while (!operation.isDone)
                 {
-                    Debug.LogWarning("[MapBuilder] 未找到 OpenSkinBrush 按钮（MapBuilderUI_fui 未更新？）");
+                    mapLoading.SetProgress(0.45f + 0.20f * operation.progress);
+                    await Task.Yield();
                 }
+                builderScene = SceneManager.GetSceneByName("MapBuilder");
+                var manager = MapManager.Instance;
+                if (!SceneManager.SetActiveScene(builderScene) || manager == null || manager.gameObject.scene != builderScene)
+                    throw new InvalidOperationException("地图场景未正确初始化");
+
+                Camera.main.transform.position = MapInfo.CameraPos;
+                RefreshCameraFields();
+                lightingScene = new MapLightingScene(builderScene);
+                lightingScene.Apply(MapInfo.Lighting);
+                editingFill = false;
+                mainHueSat = fillHueSat = Vector2.zero;
+
+                mapLoading.SetProgress(0.65f, "正在生成地形…");
+                await NextMapFrame();
+                await manager.BuildAsync(MapInfo.GridInfos, (done, total) =>
+                    mapLoading.SetProgress(0.65f + 0.29f * done / total, $"正在生成地块（{done}/{total}）"));
+                mapLoading.SetProgress(0.95f, "正在放置地图装置…");
+                await NextMapFrame();
+                await m_MidPage.LoadPointsAsync((done, total) =>
+                    mapLoading.SetProgress(0.95f + 0.04f * done / total, $"正在放置地图装置（{done}/{total}）"));
+                ShowEditorHome();
+                mapLoading.SetProgress(1f, "地图加载完成");
+                await NextMapFrame();
             }
-            else
+            catch (Exception ex)
             {
-                // 功能关闭时不显示入口，避免点了没反应
-                if (m_OpenSkinBrush != null) m_OpenSkinBrush.visible = false;
+                Debug.LogException(ex);
+                lightingScene = null;
+                m_MidPage.Despawn();
+                if (createGrid)
+                {
+                    MapInfo.GridInfos = null;
+                    MapInfo.CameraPos = oldCameraPos;
+                }
+                m_state.selectedIndex = (int)EditorPage.Setup;
+                if (previousScene.isLoaded) SceneManager.SetActiveScene(previousScene);
+                if (builderScene.IsValid() && builderScene.isLoaded)
+                {
+                    var unload = SceneManager.UnloadSceneAsync(builderScene);
+                    while (unload != null && !unload.isDone) await Task.Yield();
+                }
+                TipManager.Instance.ShowTip("地图加载失败，已返回地图设置，请检查地图与资源后重试");
             }
+            finally
+            {
+                if (mapLoading != null) mapLoading.visible = false;
+                openingMap = false;
+                if (FeatureFlags.SkinBrush) SkinResourcePreloader.ReleaseAll();
+            }
+        }
+
+        // 与 MapBuilder.xml 的 state 索引一致。皮肤编辑复用主页的相机和保存逻辑。
+        enum EditorPage { Setup, Home, TerrainHome, Path, Wave, Device, TerrainBrush }
+        EditorPage CurrentPage => (EditorPage)m_state.selectedIndex;
+        bool HomePage => CurrentPage == EditorPage.Home || CurrentPage == EditorPage.TerrainHome;
+        bool WorkspaceActive => !openingMap && visible && onStage && m_sure2.selectedIndex == 0;
+        bool painting, panning, cameraEditing;
+        Vector3 panAnchor;
+        GComponent modalShield;
+        string brushEntryTitle;
+
+        void InitWorkspace()
+        {
+            // 子页只拦截实际控件。空白处仍可选取路线点和装置格。
+            m_PathPage.opaque = m_MidPage.opaque = false;
+            // 将确认框置于所有编辑工具上方，遮罩覆盖超宽屏两端。
+            int first = GetChildIndex(m_yes);
+            while (first > 0 && GetChildAt(first - 1).group == m_yes.group) first--;
+            modalShield = new GComponent { opaque = true, visible = false };
+            AddChildAt(modalShield, first);
+            modalShield.SetSize(width, height);
+            modalShield.AddRelation(this, RelationType.Size);
+            m_sure2.onChanged.Add(() =>
+            {
+                modalShield.visible = m_sure2.selectedIndex != 0;
+                StopGesture();
+            });
+            BuildWorkspaceVisuals();
+            m_state.onChanged.Add(() =>
+            {
+                LeaveWorkspace();
+                LayoutWorkspace();
+            });
+            if (m_OpenSkinBrush != null)
+            {
+                brushEntryTitle = m_OpenSkinBrush.title;
+                SetChildIndexBefore(m_OpenSkinBrush, GetChildIndex(modalShield));
+                m_OpenSkinBrush.onClick.Add(() => SkinBrushRuntime.ToggleVisible());
+            }
+            if (FeatureFlags.SkinBrush) SkinBrushRuntime.Install(this);
+            onSizeChanged.Add(LayoutWorkspace);
+            LayoutWorkspace();
+        }
+
+        internal void MountBrush(GComponent panel)
+        {
+            AddChildAt(panel, GetChildIndex(modalShield));
+        }
+
+        internal bool CanOpenBrush => FeatureFlags.SkinBrush && WorkspaceActive && HomePage
+            && MapManager.Instance != null && MapInfo?.GridInfos != null;
+
+        void StopGesture()
+        {
+            painting = panning = false;
+            SkinBrushRuntime.Instance?.EndStrokeBatch();
+        }
+
+        void LeaveWorkspace()
+        {
+            StopGesture();
+            if (cameraEditing) SetCameraEditing(false);
+            SkinBrushRuntime.SetVisible(false);
+            var manager = MapManager.Instance;
+            if (manager == null) return;
+            manager.EndBrush();
+            manager.FinishSelection(null);
         }
 
         TaskCompletionSource<bool> ovTcs;
@@ -226,48 +346,113 @@ namespace MapBuilderUI
             return result;
         }
 
-        void changeCamera()
+        void BindCameraField(GTextInput field, int axis)
         {
-            Camera.main.transform.position = MapInfo.CameraPos;
+            field.onChanged.Add(() =>
+            {
+                if (!cameraEditing || !WorkspaceActive || CurrentPage != EditorPage.TerrainHome ||
+                    SkinBrushRuntime.IsVisible || MapInfo == null) return;
+                // 输入负号或清空重填时，暂时保留上一个有效坐标。
+                if (!float.TryParse(field.text, System.Globalization.NumberStyles.Float,
+                    System.Globalization.CultureInfo.CurrentCulture, out float value) ||
+                    float.IsNaN(value) || float.IsInfinity(value)) return;
+                var camera = Camera.main;
+                if (camera == null) return;
+                MapInfo.CameraPos[axis] = value;
+                camera.transform.position = MapInfo.CameraPos;
+            });
+            field.onFocusOut.Add(() =>
+            {
+                if (MapInfo != null) field.text = MapInfo.CameraPos[axis].ToString();
+            });
+        }
+
+        void RefreshCameraFields()
+        {
             m_X.text = MapInfo.CameraPos.x.ToString();
             m_Y.text = MapInfo.CameraPos.y.ToString();
             m_Z.text = MapInfo.CameraPos.z.ToString();
         }
 
-        protected override void OnUpdate()
+        // 地图相机为透视投影。拖动和缩放均以鼠标下的地面点为锚点，不随帧率变化。
+        void UpdateCameraInput(Vector2 pointer, bool middleDown, bool middleHeld, float wheel)
         {
-            base.OnUpdate();
-            // === 滚轮/中键别被 UI 吃掉之后又漏到地图 ===
-            // 之前只要在相机页，不管指针在哪都读 Input.GetAxis("Mouse ScrollWheel")，
-            // 于是在笔刷面板里滚轮选笔刷时，地图相机也会跟着被推走。
-            // 现在指针压在 UI（笔刷面板/预览窗/底部工具栏等）时直接跳过相机操作。
-            if (m_state.selectedIndex == 2 && !IsPointerOnUI())
+            if (!middleHeld || !cameraEditing) panning = false;
+            if (!cameraEditing || MapInfo == null || (!middleDown && !panning && wheel == 0)) return;
+
+            var camera = Camera.main;
+            if (camera == null) return;
+            var ray = camera.ScreenPointToRay(pointer);
+            var ground = new Plane(Vector3.up, Vector3.zero);
+            if (!ground.Raycast(ray, out float distance)) return;
+            var hit = ray.GetPoint(distance);
+            if (middleDown)
             {
-                Vector3 v3 = new Vector3();
-                v3.y = -Input.GetAxis("Mouse ScrollWheel") * 50;
-                if (Input.GetKey(KeyCode.Mouse2))
-                {
-                    v3.x = -Input.GetAxis("Mouse X") * 5;
-                    v3.z = -Input.GetAxis("Mouse Y") * 5;
-                }
-                MapInfo.CameraPos += v3 * Time.deltaTime;
-                changeCamera();
+                panAnchor = hit;
+                panning = true;
             }
+
+            var position = camera.transform.position;
+            if (panning) position += Vector3.ProjectOnPlane(panAnchor - hit, Vector3.up);
+            if (wheel != 0 && position.y > 0)
+            {
+                // 每格滚轮拉近约 12%，反向滚动按相同比例还原。
+                float height = Mathf.Clamp(position.y * Mathf.Pow(0.88f, wheel),
+                    camera.nearClipPlane * 2, camera.farClipPlane * 0.5f);
+                var anchor = panning ? panAnchor : hit;
+                position = anchor + (position - anchor) * (height / position.y);
+            }
+            if (position == camera.transform.position) return;
+            camera.transform.position = MapInfo.CameraPos = position;
+            RefreshCameraFields();
         }
 
-        /// <summary>
-        /// 指针是否压在 UI 上。
-        /// FairyGUI 的 isTouchOnUI 每帧按光标位置重新命中测试（hover 即生效，不需要按下），
-        /// 再叠加笔刷面板矩形兜底（面板是纯代码 GGraph，可能不作为命中目标）。
-        /// </summary>
-        static bool IsPointerOnUI()
+        // 场景输入只有一个分发入口。整次拖动必须从地图开始，跨进 UI 后结束。
+        internal void UpdateWorkspace(MapManager manager)
         {
-            if (FairyGUI.Stage.isTouchOnUI) return true;
-            return SkinBrushRuntime.IsPointerOverBrushUI();
+            if (!WorkspaceActive || CurrentPage == EditorPage.Setup || Input.touchCount > 1)
+            {
+                StopGesture();
+                return;
+            }
+            if (FeatureFlags.SkinBrush && HomePage && !(Stage.inst.focus is InputTextField))
+            {
+                if (Input.GetKeyDown(KeyCode.T)) SkinBrushRuntime.ToggleVisible();
+                else if (Input.GetKeyDown(KeyCode.Escape)) SkinBrushRuntime.SetVisible(false);
+            }
+
+            bool skin = SkinBrushRuntime.IsVisible;
+            if (Stage.isTouchOnUI || SkinBrushRuntime.IsPointerOverBrushUI())
+            {
+                StopGesture();
+                return;
+            }
+
+            if (CurrentPage == EditorPage.TerrainHome || skin)
+                UpdateCameraInput(Input.mousePosition, Input.GetMouseButtonDown(2),
+                    Input.GetMouseButton(2), Input.mouseScrollDelta.y);
+
+            if (!Input.GetMouseButton(0) || panning)
+            {
+                if (painting) SkinBrushRuntime.Instance?.EndStrokeBatch();
+                painting = false;
+                return;
+            }
+            bool down = Input.GetMouseButtonDown(0);
+            if (down) painting = skin || CurrentPage == EditorPage.TerrainBrush
+                || CurrentPage == EditorPage.Path || CurrentPage == EditorPage.Device;
+            if (!painting) return;
+            if (skin) SkinBrushRuntime.Instance.ApplySceneInput(down);
+            else if (CurrentPage == EditorPage.TerrainBrush) manager.ApplyGridInput(false);
+            else if (down && (CurrentPage == EditorPage.Path || CurrentPage == EditorPage.Device))
+                manager.ApplyGridInput(true);
         }
 
         public void Enter()
         {
+            LeaveWorkspace();
+            lightingScene = null;
+            SkinBrushRuntime.Instance?.ResetMap();
             scene = "";
             MapInfo = new MapInfo()
             {
@@ -284,6 +469,7 @@ namespace MapBuilderUI
                 UnitOvDatas = new List<OverwriteUnitInfo>(),
             };
             m_state.selectedIndex = 0;
+            LayoutWorkspace();
             m_StartPage.Fresh();
             m_StartPage.m_SMapPackageIndex.items = m_StartPage.m_SMapPackageIndex.values = Database.Instance.GetMapPackages().ToArray();
             m_StartPage.m_MapPackageIndex.items = m_StartPage.m_MapPackageIndex.values = Database.Instance.GetMapPackages().ToArray();
@@ -309,7 +495,6 @@ namespace MapBuilderUI
 
         void goMain()
         {
-            if (m_state.selectedIndex == 6) MapManager.Instance.EndBrush();
             // === v3.5 皮肤防复活：撤销/笔刷窗口关闭等场景下 OnUndoRedo 的 MapInfo 重同步
             // 可能没跑（undoRedoPerformed 订阅随窗口 OnDisable 注销），MapInfo 里残留已撤销
             // 的皮肤 → 不保存直接进战斗时 ApplySkins 照残留数据重建 = "撤销物显现"。
@@ -320,6 +505,12 @@ namespace MapBuilderUI
                 if (mmSync != null)
                     GridSkinData.SyncSkinsToGridInfos(MapInfo.GridInfos, mmSync.GetComponentsInChildren<MapGrid>());
             }
+            ShowEditorHome();
+        }
+
+        // 首次进图刚从存档还原，无须再把全部皮肤逐格写回存档。
+        void ShowEditorHome()
+        {
             m_PathPage.NowPoints = null;
             m_PathPage.NowSelect = null;
             if (string.IsNullOrEmpty(scene))
@@ -369,10 +560,5 @@ namespace MapBuilderUI
             }
         }
 
-        void setCamera()
-        {           
-            Camera.main.transform.position = new Vector3(float.Parse(m_X.text), float.Parse(m_Y.text), float.Parse(m_Z.text));
-            MapInfo.CameraPos = Camera.main.transform.position;
-        }
     }
 }

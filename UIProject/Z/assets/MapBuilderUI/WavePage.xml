@@ -3,7 +3,7 @@
   <controller name="selectEnemy" pages="0,,1," selected="0"/>
   <controller name="Hide" pages="0,,1," selected="0"/>
   <controller name="Preview" pages="0,,1," selected="0"/>
-  <controller name="PreviewBtn" pages="0,,1," selected="1"/>
+  <controller name="PreviewBtn" pages="0,,1," selected="0"/>
   <displayList>
     <graph id="n19_dy0m" name="n19" xy="8,73" size="1200,852" alpha="0.6" type="rect" fillColor="#ffcccccc">
       <gearDisplay controller="Hide" pages="0"/>
@@ -11,7 +11,7 @@
     <component id="n1_q2un" name="AddWave" src="ei156" fileName="btn.xml" xy="19,10">
       <Button title="添加波次"/>
     </component>
-    <list id="n0_q2un" name="wavwList" xy="17,87" size="1185,826" overflow="scroll" scrollBarFlags="64" margin="5,5,0,0" lineGap="5" defaultItem="ui://wof4wytzq2unb">
+    <list id="n0_q2un" name="wavwList" xy="13,87" size="1190,826" overflow="scroll" scrollBarFlags="64" margin="5,5,0,0" lineGap="5" defaultItem="ui://wof4wytzq2unb" align="center">
       <gearDisplay controller="Hide" pages="0"/>
       <item/>
       <item/>

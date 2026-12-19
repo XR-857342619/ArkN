@@ -8,6 +8,8 @@ namespace MapBuilderUI
 {
     partial class UI_MidUnitInfo
     {
+        partial void Init() => MapEditorStyle.StyleChildren(this);
+
         public UnitData UnitData;
         public void SetInfo(UnitData unitData)
         {

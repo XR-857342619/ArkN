@@ -183,7 +183,7 @@ public class MapGrid : MonoBehaviour, IPointerClickHandler, ITileData
             return;
         }
 
-        bool need = on && data.Data != null && data.Data.TileHidden;
+        bool need = on && data.ShouldHideTile;
         if (!need && !_skinHighlightOn) return; // 无变化，跳过（每格只在切换时写一次）
         _skinHighlightOn = need;
 

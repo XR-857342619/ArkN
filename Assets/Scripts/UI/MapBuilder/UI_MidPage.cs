@@ -45,6 +45,7 @@ namespace MapBuilderUI
             m_unitList.RemoveChildrenToPool();
             foreach (var unitInfo in MapInfo.UnitInfos)
             {
+                if (unitInfo == null) continue;
                 var unitInfoUI = m_unitList.AddItemFromPool() as UI_MidInfo;
                 unitInfoUI.SetInfo(unitInfo);
                 unitInfoUI.selected = NowSelect == unitInfo;
@@ -76,6 +77,7 @@ namespace MapBuilderUI
         {
             m_Hide.selectedIndex = 2;
             var grid = await MapManager.Instance.SelectGrid();
+            if (grid == null) { m_Hide.selectedIndex = 0; return; }
             MapInfo.UnitInfos.Add(new UnitInfo()
             {
                 X=grid.X,
@@ -96,34 +98,83 @@ namespace MapBuilderUI
             }
             Points.Clear();
         }
+        // 首次进图按需异步取模型，同一型号只加载一次。编辑过程中的单次刷新保持同步。
+        public async Task LoadPointsAsync(Action<int, int> progress)
+        {
+            Despawn();
+            var units = MapInfo.UnitInfos;
+            if (units == null || units.Count == 0) return;
+            var models = new Dictionary<string, GameObject>();
+            var timer = System.Diagnostics.Stopwatch.StartNew();
+            for (int i = 0; i < units.Count; i++)
+            {
+                var info = units[i];
+                if (TryPoint(info, out var path, out var device))
+                {
+                    if (!models.TryGetValue(path, out var model))
+                    {
+                        try { model = await ResHelper.GetAssetAsync<GameObject>(path); }
+                        catch (Exception ex) { Debug.LogWarning($"[地图装置] 无法预览 {info.UnitId} ({path}) {ex.Message}"); }
+                        models.Add(path, model);
+                    }
+                    if (model != null) SpawnPoint(info, device, model.transform);
+                }
+                progress?.Invoke(i + 1, units.Count);
+                if (timer.ElapsedMilliseconds >= 5 && i + 1 < units.Count)
+                {
+                    await Task.Yield();
+                    timer.Restart();
+                }
+            }
+        }
+
         public void UpdatePoints()
         {
-            //if (!string.IsNullOrEmpty((parent as UI_MapBuilder).scene)) return;
             Despawn();
-            if (MapInfo.UnitInfos == null || MapInfo.UnitInfos.Count == 0) return;
-            foreach (var unitInfo in MapInfo.UnitInfos)
+            if (MapInfo.UnitInfos == null) return;
+            foreach (var info in MapInfo.UnitInfos)
             {
-                var unitData = Database.Instance.Get<UnitData>(unitInfo.UnitId);
-                var g = p.Spawn(ResHelper.GetAsset<GameObject>(PathHelper.UnitPath + unitData.Model).transform, MapManager.Instance.Grids[unitInfo.X, unitInfo.Y].transform.position);
-                var m = g.GetComponent<UnitModel>();
-                GameObject.Destroy(m);//防止捣乱
-                // 中立单位（装置）切到 Device 层，保持与战斗内表现一致
-                if (unitData.Type == "中立单位")
-                    SpineOverlayCameraUtil.ApplyDevice(g.gameObject);
-                Points.Add(g);
-                g.transform.eulerAngles = new Vector3(0, Vector2.SignedAngle(unitInfo.Direction, Vector2.right), 0);
-                //if (unitInfo.UnitId == "红门")
-                //{
-                //    ResHelper.GetAsset<GameObject>(PathHelper.UnitPath + Database.Instance.Get<UnitData>(unitInfo.UnitId).Model);
-                //    var g = p.Spawn(ResHelper.GetAsset<GameObject>(PathHelper.UnitPath + Database.Instance.Get<UnitData>(unitInfo.UnitId).Model).transform, new Vector3(unitInfo.X, 0, unitInfo.Y));
-                //    Points.Add(g);
-                //}
-                //if (unitInfo.UnitId == "蓝门")
-                //{
-                //    var g = p.Spawn(ResHelper.GetAsset<GameObject>("Assets/Bundles/Units/end").transform, new Vector3(unitInfo.X, 0, unitInfo.Y));
-                //    Points.Add(g);
-                //}
+                if (!TryPoint(info, out var path, out var device)) continue;
+                var model = ResHelper.GetAsset<GameObject>(path);
+                if (model != null) SpawnPoint(info, device, model.transform);
             }
+        }
+
+        // 旧地图将部分装饰模型记作单位。只解析预览，不改写 UnitInfo 或添加战斗配置。
+        public static string LegacyDecoration(string id)
+        {
+            var key = id == "危朽" ? "trap_decor_001" : id == "崩解" ? "trap_decor_002" : null;
+            return key == null ? null : TileSkinCatalog.Current.Find(key)?.address;
+        }
+
+        static bool TryPoint(UnitInfo info, out string path, out bool device)
+        {
+            path = null;
+            device = true;
+            if (string.IsNullOrEmpty(info?.UnitId)) return false;
+            if (Database.Instance.TryGet<UnitData>(info.UnitId, out var data) && !string.IsNullOrEmpty(data.Model))
+            {
+                path = PathHelper.UnitPath + data.Model;
+                device = data.Type == "中立单位";
+                return true;
+            }
+            path = LegacyDecoration(info.UnitId);
+            if (!string.IsNullOrEmpty(path)) return true;
+            Debug.LogWarning($"[地图装置] 未找到 {info.UnitId} 的模型，保留记录并跳过预览 ({info.X},{info.Y})");
+            return false;
+        }
+
+        void SpawnPoint(UnitInfo info, bool device, Transform model)
+        {
+            var grids = MapManager.Instance.Grids;
+            if (grids == null || info.X < 0 || info.Y < 0 || info.X >= grids.GetLength(0) ||
+                info.Y >= grids.GetLength(1) || grids[info.X, info.Y] == null) return;
+            var position = grids[info.X, info.Y].transform.position;
+            var point = p.Spawn(model, position);
+            Points.Add(point);
+            GameObject.Destroy(point.GetComponent<UnitModel>());
+            if (device) SpineOverlayCameraUtil.ApplyDevice(point.gameObject);
+            point.eulerAngles = new Vector3(0, Vector2.SignedAngle(info.Direction, Vector2.right), 0);
         }
     }
 }

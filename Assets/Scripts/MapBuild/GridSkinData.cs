@@ -31,12 +31,63 @@ public enum SkinAnchor
     GridOrigin = 2,
 }
 
-/// <summary>
-/// 皮肤数据（可 JSON 序列化，随 MapInfo/GridInfos 存档一起保存）。
-/// </summary>
+/// <summary>每个模型的材质槽。模型和槽位共同标识 UV 来源，不序列化 Unity 对象。</summary>
+[Serializable]
+public class SkinMaterialSlot
+{
+    public string Node, Mesh, Material, Shader, Texture;
+    public int Slot;
+    public float ScaleX, ScaleY, OffsetX, OffsetY;
+
+    public SkinMaterialSlot Clone() => (SkinMaterialSlot)MemberwiseClone();
+
+    public static List<SkinMaterialSlot> Read(GameObject root)
+    {
+        var slots = new List<SkinMaterialSlot>();
+        foreach (var renderer in root.GetComponentsInChildren<Renderer>(true))
+        {
+            if (!(renderer is MeshRenderer) && !(renderer is SkinnedMeshRenderer)) continue;
+            var mesh = renderer is SkinnedMeshRenderer skinned
+                ? skinned.sharedMesh : renderer.GetComponent<MeshFilter>()?.sharedMesh;
+            var node = renderer.transform;
+            string path = "";
+            while (node != root.transform)
+            {
+                path = "/" + node.GetSiblingIndex() + path;
+                node = node.parent;
+            }
+            var materials = renderer.sharedMaterials;
+            for (int i = 0; i < materials.Length; i++)
+            {
+                var mat = materials[i];
+                if (mat == null) continue;
+                string property = mat.HasProperty("_BaseMap") ? "_BaseMap" :
+                    mat.HasProperty("_MainTex") ? "_MainTex" : null;
+                var tex = property == null ? mat.mainTexture : mat.GetTexture(property);
+                var scale = property == null ? Vector2.one : mat.GetTextureScale(property);
+                var offset = property == null ? Vector2.zero : mat.GetTextureOffset(property);
+                slots.Add(new SkinMaterialSlot {
+                    Node = "." + path, Mesh = mesh != null ? mesh.name : null, Slot = i,
+                    Material = mat.name, Shader = mat.shader != null ? mat.shader.name : null,
+                    Texture = tex != null ? tex.name : null, ScaleX = scale.x, ScaleY = scale.y,
+                    OffsetX = offset.x, OffsetY = offset.y
+                });
+            }
+        }
+        return slots;
+    }
+}
+
+/// <summary>皮肤数据（可 JSON 序列化，随 MapInfo/GridInfos 存档一起保存）。</summary>
 [System.Serializable]
 public class SkinInfo
 {
+    [JsonProperty("SkinId", NullValueHandling = NullValueHandling.Ignore)]
+    public string SkinId;
+
+    public bool HasReference() => !string.IsNullOrEmpty(SkinName) || !string.IsNullOrEmpty(SkinId)
+        || !string.IsNullOrEmpty(SkinAddress) || !string.IsNullOrEmpty(SkinGuid);
+
     /// <summary>编辑器侧预制体 GUID（撤销/定位用，运行时兜底加载用）</summary>
     [JsonProperty("SkinGuid")]
     public string SkinGuid;
@@ -46,6 +97,8 @@ public class SkinInfo
     /// <summary>预制体名（显示用；运行时加载的备用键）</summary>
     [JsonProperty("SkinName")]
     public string SkinName;
+    [JsonProperty("MaterialSlots", NullValueHandling = NullValueHandling.Ignore)]
+    public List<SkinMaterialSlot> MaterialSlots;
     /// <summary>皮肤相对白膜局部位置的偏移</summary>
     [JsonProperty("Offset")]
     public Vector3 Offset;
@@ -124,9 +177,11 @@ public class SkinInfo
     {
         return new SkinInfo
         {
+            SkinId = SkinId,
             SkinGuid = SkinGuid,
             SkinAddress = SkinAddress,
             SkinName = SkinName,
+            MaterialSlots = MaterialSlots?.Where(s => s != null).Select(s => s.Clone()).ToList(),
             Offset = Offset,
             Rotation = Rotation,
             Scale = Scale,
@@ -204,6 +259,11 @@ public class GridSkinData : MonoBehaviour
 
     /// <summary>组合模式叠加的皮肤数据（第 1..n 层）</summary>
     public List<SkinInfo> ExtraSkins = new List<SkinInfo>();
+
+    // 缺包层也要占一个兄弟节点，否则后续叠加层会被错误地当成主层或前一层。
+    GameObject missingMain;
+    public bool ShouldHideTile => Data != null && Data.TileHidden && missingMain == null &&
+                                  !TileSkinPacks.Missing(Data);
 
     // ================= 查找 =================
 
@@ -642,20 +702,17 @@ public class GridSkinData : MonoBehaviour
             ReapplyExtras();
             return;
         }
-        if (Data.TileHidden) HideTileRenderers();
+        if (ShouldHideTile) HideTileRenderers(); else ShowTileRenderers();
         ApplySkinTransform();
         RecomputeAutoFitAll(); // 地块类型（地面/高台）可能已被改过，按新类型重贴
-    }
-
-    string SkinLoadKey()
-    {
-        return !string.IsNullOrEmpty(Data.SkinAddress) ? Data.SkinAddress : Data.SkinName;
     }
 
     /// <summary>加载皮肤实例：优先 Addressables 地址，其次名字；编辑器内再按 GUID 兜底</summary>
     GameObject LoadSkinInstance(SkinInfo info)
     {
-        if (info == null) return null;
+        if (info == null || TileSkinPacks.Missing(info)) return null;
+        var external = CustomTileSkins.Reference(info);
+        if (external != null) return CustomTileSkins.Create(external);
 
         GameObject instance = null;
         // 键候选含"去扩展名"变体：Addressables 地址约定是资产路径去扩展名，
@@ -693,13 +750,15 @@ public class GridSkinData : MonoBehaviour
     }
 
     /// <summary>
-    /// 生成皮肤加载键候选（按优先级）：SkinAddress → SkinAddress 去扩展名 → SkinName → SkinName 去扩展名。
+    /// 先按索引找到当前地址，未收录的自定义资源保留原加载顺序。
     /// 去重后返回，避免对同一键重复发起 Addressables 请求。
     /// </summary>
     public static IEnumerable<string> BuildLoadKeys(SkinInfo info)
     {
-        if (info == null) yield break;
+        if (info == null || CustomTileSkins.Reference(info) != null) yield break;
         var seen = new HashSet<string>();
+        var entry = TileSkinCatalog.Current.Resolve(info);
+        if (entry != null && seen.Add(entry.address)) yield return entry.address;
         foreach (var raw in new[] { info.SkinAddress, info.SkinName })
         {
             if (string.IsNullOrEmpty(raw)) continue;
@@ -737,7 +796,7 @@ public class GridSkinData : MonoBehaviour
     /// <summary>运行时按数据还原主皮肤（第 0 层）</summary>
     public void ReapplyFromData()
     {
-        if (string.IsNullOrEmpty(SkinLoadKey())) return;
+        if (!Data.HasReference()) return;
 
         var old = GetSkinChild();
         if (old != null)
@@ -750,15 +809,19 @@ public class GridSkinData : MonoBehaviour
         }
 
         var instance = LoadSkinInstance(Data);
-        if (instance == null) return;
+        if (instance == null)
+        {
+            missingMain = new GameObject(SkinChildName);
+            instance = missingMain;
+        }
         AttachSkin(instance);
     }
 
     /// <summary>按存档数据追加一层叠加皮肤（组合模式还原用）</summary>
     public void AddExtraFromData(SkinInfo info)
     {
-        if (info == null || string.IsNullOrEmpty(info.SkinName)) return;
-        ExtraSkins.Add(info.Clone());
+        if (info == null || !info.HasReference()) return;
+        ExtraSkins.Add(TileSkinCatalog.Current.Copy(info));
         ReapplyExtras();
     }
 
@@ -787,7 +850,7 @@ public class GridSkinData : MonoBehaviour
         for (int i = Mathf.Max(0, children.Count - 1); i < ExtraSkins.Count; i++)
         {
             var inst = LoadSkinInstance(ExtraSkins[i]);
-            if (inst == null) continue;
+            if (inst == null) inst = new GameObject();
             AttachExtra(inst, i + 1);
         }
     }
@@ -795,6 +858,7 @@ public class GridSkinData : MonoBehaviour
     /// <summary>把（已实例化的）主皮肤挂到白膜下：改名、去碰撞体、按数据对位</summary>
     public void AttachSkin(GameObject instance)
     {
+        if (instance != missingMain) missingMain = null;
         instance.name = SkinChildName;
         instance.transform.SetParent(transform, false);
 
@@ -806,7 +870,7 @@ public class GridSkinData : MonoBehaviour
         }
 
         instance.transform.SetSiblingIndex(1); // 紧跟白膜（白膜为 child 0）
-        if (Data.TileHidden) HideTileRenderers();
+        if (ShouldHideTile) HideTileRenderers(); else ShowTileRenderers();
         ApplySkinTransform();
     }
 
@@ -855,24 +919,27 @@ public class GridSkinData : MonoBehaviour
             var children = GetSkinChildren();
             if (children.Count == 0) return; // 无皮肤实例，无需应用
 
-            SetTileRenderersWithUndo(Data.TileHidden);
+            SetTileRenderersWithUndo(!ShouldHideTile);
             ApplySkinTransform();
         };
     }
 #endif
 
-    private void Start()
+    private void Start() => RestoreSkinLayers();
+
+    public void RestoreSkinLayers()
     {
         // 场景自带皮肤实例（场景地图）：确保隐藏状态与对位正确
         if (GetSkinChild() != null)
         {
-            TrimStaleExtras();          // 撤销残留防护：数据以实际子物体为准
-            if (Data.TileHidden) HideTileRenderers();
+            // 缺包时依赖存档补建空层，不能根据实例数裁掉尚未还原的叠加层。
+            if (!ExtraSkins.Any(TileSkinPacks.Missing)) TrimStaleExtras();
+            if (ShouldHideTile) HideTileRenderers(); else ShowTileRenderers();
             ApplySkinTransform();
             ReapplyExtras(); // 补齐缺失的叠加层
             RecomputeAutoFitAll(); // 自动贴合：运行时按实际包围盒校正一次
         }
-        else if (!string.IsNullOrEmpty(SkinLoadKey()))
+        else if (Data.HasReference())
         {
             ReapplyFromData();
             ReapplyExtras();
@@ -909,15 +976,28 @@ public class GridSkinData : MonoBehaviour
                 // 的皮肤洗掉——保存本身成了丢皮肤的元凶，进战斗自然缺子物体（偶现）。
                 // 清除皮肤走 Clear()（组件整体移除），不存在"实例没了数据还在"的合法清除路径，
                 // 所以数据非空时必须保留。
-                bool hasMainData = data != null && data.Data != null && !string.IsNullOrEmpty(data.Data.SkinName);
+                bool hasMainData = data != null && data.Data != null && data.Data.HasReference();
                 bool hasExtraData = data != null && data.ExtraSkins != null
-                    && data.ExtraSkins.Any(x => x != null && !string.IsNullOrEmpty(x.SkinName));
+                    && data.ExtraSkins.Any(x => x != null && x.HasReference());
                 if (data != null && (hasMainData || hasExtraData || (children != null && children.Count > 0)))
                 {
-                    gi.Skin = data.Data != null ? data.Data.Clone() : null;
+                    gi.Skin = data.Data != null ? TileSkinCatalog.Current.Copy(data.Data) : null;
                     gi.SkinExtras = data.ExtraSkins != null && data.ExtraSkins.Count > 0
-                        ? data.ExtraSkins.Where(x => x != null).Select(x => x.Clone()).ToList()
+                        ? data.ExtraSkins.Where(x => x != null).Select(TileSkinCatalog.Current.Copy).ToList()
                         : null;
+                    // 加载不全时不能按下标猜测材质归属，沿用上次存档的快照。
+                    if (gi.Skin != null && children.Count == 1 + (data.ExtraSkins?.Count ?? 0)
+                        && children[0].name == SkinChildName
+                        && (data.ExtraSkins == null || data.ExtraSkins.All(s => s != null)))
+                    {
+                        for (int i = 0; i < children.Count; i++)
+                        {
+                            var skin = i == 0 ? gi.Skin : gi.SkinExtras[i - 1];
+                            if (TileSkinPacks.Missing(skin)) continue;
+                            var slots = SkinMaterialSlot.Read(children[i]);
+                            if (slots.Count > 0) skin.MaterialSlots = slots;
+                        }
+                    }
                 }
                 else
                 {
@@ -953,7 +1033,7 @@ public class GridSkinData : MonoBehaviour
     {
         // AutoBuild() 重建白膜（销毁旧 tile、实例化新 tile）会触发本回调，
         // 仅在主皮肤"隐藏白膜"模式下恢复隐藏状态
-        if (Data.TileHidden && (GetSkinChildren().Count > 0 || !string.IsNullOrEmpty(SkinLoadKey())))
+        if (ShouldHideTile && (GetSkinChildren().Count > 0 || Data.HasReference()))
         {
 #if UNITY_EDITOR
             if (!Application.isPlaying) { SetTileRenderersWithUndo(false); return; }

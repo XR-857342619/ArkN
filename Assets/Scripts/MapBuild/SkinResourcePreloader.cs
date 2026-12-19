@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using System.Threading.Tasks;
 using UnityEngine;
 using UnityEngine.AddressableAssets;
@@ -12,7 +13,7 @@ using UnityEngine.ResourceManagement.AsyncOperations;
 /// `ResHelper.Instantiate(key)` → `Addressables.InstantiateAsync(key).WaitForCompletion()`，
 /// 单张图最多一百多格皮肤，进战斗时会在主线程上连续做一百多次阻塞加载，表现为明显卡顿。
 ///
-/// 做法：进战斗前（加载界面里）先把本图**所有**皮肤 prefab 异步预载进 Addressables 缓存，
+/// 做法：进战斗和地编前先把本图需要的皮肤预载进 Addressables 或外置包模板缓存，
 /// 之后逐格实例化就只做"缓存命中 + 实例化"，不再有 IO 等待。
 /// 预载进度通过回调抛给加载界面，玩家能看到"正在预载地块皮肤 (12/45)"。
 ///
@@ -44,28 +45,53 @@ public static class SkinResourcePreloader
             return;
         }
 
+        // 最多同时读取三个不同来源。同一包的模型顺序预载，避免重复校验和打开同一文件。
+        // 只有文件校验进入线程池，队列、进度回调和 Unity 资源操作都在主线程上。
+        var groups = new Queue<IGrouping<string, SkinInfo>>(infos.GroupBy(CustomTileSkins.PreloadBundle));
         var loadedKeys = new HashSet<string>();
-        for (int i = 0; i < total; i++)
+        int done = 0;
+        int frame = Time.frameCount;
+        var timer = System.Diagnostics.Stopwatch.StartNew();
+        onProgress?.Invoke(0, total, infos[0].SkinName);
+        async Task LoadGroups()
         {
-            var info = infos[i];
-            string name = string.IsNullOrEmpty(info.SkinName) ? "?" : info.SkinName;
-            onProgress?.Invoke(i, total, name);
-
-            // 与 GridSkinData 用同一套键规则（原生键 + 去扩展名兜底），
-            // 所以预载命中的键就是运行时真正会用的那个。
-            foreach (var key in GridSkinData.BuildLoadKeys(info))
+            while (groups.Count > 0)
             {
-                if (loadedKeys.Contains(key)) break;  // 本图前面的皮肤已经把这个键载进来了
-                if (await TryLoadAsync(key))
+                foreach (var info in groups.Dequeue())
                 {
-                    loadedKeys.Add(key);
-                    break;
+                    // 连续命中缓存或同步解析 OBJ 时，给 UI 留出刷新时间。
+                    if (frame == Time.frameCount && timer.ElapsedMilliseconds >= 5)
+                        await Task.Yield();
+                    if (frame != Time.frameCount)
+                    {
+                        frame = Time.frameCount;
+                        timer.Restart();
+                    }
+
+                    var external = CustomTileSkins.Reference(info);
+                    if (external != null) await CustomTileSkins.PreloadAsync(external);
+                    else await LoadAddressableAsync(info, loadedKeys);
+                    done++;
+                    onProgress?.Invoke(done, total, info.SkinName);
                 }
             }
-
-            onProgress?.Invoke(i + 1, total, name);
         }
+
+        var workers = new Task[Math.Min(3, groups.Count)];
+        for (int i = 0; i < workers.Length; i++) workers[i] = LoadGroups();
+        await Task.WhenAll(workers);
         Debug.Log($"[SkinPreload] 皮肤预载完成：{total} 种，持有句柄 {_handles.Count} 个");
+    }
+
+    static async Task LoadAddressableAsync(SkinInfo info, HashSet<string> loadedKeys)
+    {
+        foreach (var key in GridSkinData.BuildLoadKeys(info))
+        {
+            if (loadedKeys.Contains(key)) return;
+            if (!await TryLoadAsync(key)) continue;
+            loadedKeys.Add(key);
+            return;
+        }
     }
 
     /// <summary>释放预载持有的资产引用（场景里的皮肤实例各自持有引用，不受影响）</summary>
@@ -118,8 +144,8 @@ public static class SkinResourcePreloader
 
     static void AddInfo(SkinInfo info, List<SkinInfo> list, HashSet<string> seen)
     {
-        if (info == null || string.IsNullOrEmpty(info.SkinName)) return;
-        string key = (info.SkinAddress ?? "") + "|" + info.SkinName;
+        if (info == null || !info.HasReference() || TileSkinPacks.Missing(info)) return;
+        string key = TileSkinCatalog.Current.Resolve(info)?.address ?? (info.SkinAddress + "|" + info.SkinName);
         if (!seen.Add(key)) return;
         list.Add(info);
     }

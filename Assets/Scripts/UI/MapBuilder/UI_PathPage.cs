@@ -126,6 +126,7 @@ namespace MapBuilderUI
             UI_MapBuilder.Instance.m_back.visible = false;
             var grid = await MapManager.Instance.SelectGrid();
             UI_MapBuilder.Instance.m_back.visible = true;
+            if (grid == null) { m_select.selectedIndex = 0; return; }
             NowSelect.Path.Add(new PathPoint()
             {
                 Delay = 0,
@@ -143,6 +144,7 @@ namespace MapBuilderUI
             UI_MapBuilder.Instance.m_back.visible = false;
             var grid = await MapManager.Instance.SelectGrid();
             UI_MapBuilder.Instance.m_back.visible = true;
+            if (grid == null) { m_select.selectedIndex = 0; return; }
             int index = m_PathPoints.selectedIndex;
             if (index < 0)
                 NowSelect.Path.Add(new PathPoint()

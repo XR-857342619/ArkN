@@ -20,6 +20,7 @@ namespace MapBuilderUI
 
         partial void Init()
         {
+            MapEditorStyle.StyleChildren(this);
             m_tag.onChanged.Add(() => { UnitInfo.Tag = m_tag.text; });
             m_x.onChanged.Add(() => { UnitInfo.X = int.Parse(m_x.text); });
             m_y.onChanged.Add(() => { UnitInfo.Y = int.Parse(m_y.text); });
@@ -31,10 +32,10 @@ namespace MapBuilderUI
         public void SetInfo(UnitInfo unitInfo)
         {
             this.UnitInfo = unitInfo;
-            if (!string.IsNullOrEmpty(unitInfo.UnitId))
-                m_name.text = Database.Instance.Get<UnitData>(UnitInfo.UnitId).Name;
-            else
-                m_name.text = "";
+            var id = unitInfo.UnitId;
+            m_name.text = string.IsNullOrEmpty(id) ? "" :
+                Database.Instance.TryGet<UnitData>(id, out var data) ? data.Name ?? id :
+                UI_MidPage.LegacyDecoration(id) != null ? id : id + "（缺少配置）";
             m_tag.text = UnitInfo.Tag;
             m_x.text = UnitInfo.X.ToString();
             m_y.text = UnitInfo.Y.ToString();

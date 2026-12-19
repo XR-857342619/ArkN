@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <component size="1190,130" extention="Button">
-  <controller name="button" pages="2,up,3,down" selected="1"/>
+  <controller name="button" pages="2,up,3,down" selected="0"/>
   <displayList>
-    <graph id="n58_l5br" name="n58" xy="0,0" size="1180,130" alpha="0.8" type="rect" lineSize="0" corner="20"/>
+    <graph id="n58_l5br" name="n58" xy="0,0" size="1190,130" alpha="0.8" type="rect" lineSize="0" corner="20"/>
     <graph id="n52_rj18" name="n52" xy="617,12" size="83,47" type="rect"/>
     <graph id="n46_q2un" name="n46" xy="868,13" size="83,47" type="rect"/>
     <graph id="n45_q2un" name="n45" xy="773,13" size="83,47" type="rect"/>

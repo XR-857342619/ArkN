@@ -13,6 +13,8 @@ namespace MapBuilderUI
 
         partial void Init()
         {
+            MapEditorStyle.StyleChildren(this);
+            MapEditorStyle.WavePortrait(this);
             m_path.onChanged.Add(() => { WaveInfo.Path = m_path.value; var p = MapInfo.PathInfos.FirstOrDefault(x => x.Name == WaveInfo.Path); MapManager.Instance.ShowPath(p.Path, p.FlyPath); });
             m_x.onChanged.Add(() => WaveInfo.OffsetX = float.Parse(m_x.text));
             m_y.onChanged.Add(() => WaveInfo.OffetsetY = float.Parse(m_y.text));

@@ -11,6 +11,7 @@ namespace MapBuilderUI
         public PathInfo PathInfo;
         partial void Init()
         {
+            MapEditorStyle.StyleChildren(this);
             m_PathName.onChanged.Add(() =>
             {
                 PathInfo.Name = m_PathName.text;

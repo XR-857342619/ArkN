@@ -12,6 +12,7 @@ namespace MapBuilderUI
 
         partial void Init()
         {
+            MapEditorStyle.StyleChildren(this);
             m_Delay.onChanged.Add(() =>
             {
                 PathPoint.Delay = float.Parse(m_Delay.text);

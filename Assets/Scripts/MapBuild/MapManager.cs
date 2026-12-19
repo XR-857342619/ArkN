@@ -14,9 +14,7 @@ public class MapManager : MonoBehaviour
 
     private MapGrid[] mapGrids;
 
-    bool choose;
-    bool brush;
-    Action<MapGrid> Action;
+    Action<MapGrid> terrainAction;
     TaskCompletionSource<MapGrid> tcs;
 
     private void Awake()
@@ -38,57 +36,48 @@ public class MapManager : MonoBehaviour
         }
     }
 
-    // Start is called before the first frame update
-    void Start()
-    {
-
-    }
-
-    // Update is called once per frame
     void Update()
     {
-        if ((choose && Input.GetKeyDown(KeyCode.Mouse0)) || (brush && Input.GetKey(KeyCode.Mouse0) && !FairyGUI.Stage.isTouchOnUI))
-        {
-            RaycastHit hit;
-            if (Physics.Raycast(Camera.main.ScreenPointToRay(Input.mousePosition), out hit,100,1<<0))
-            {
-                var grid = hit.collider.GetComponentInParent<MapGrid>();
-                if (grid != null)
-                {
-                    if (choose)
-                        tcs.SetResult(grid);
-                    if (brush)
-                        Action(grid);
-                }
-            }
-        }
+        var editor = MapBuilderUI.UI_MapBuilder.Instance;
+        if (editor != null && !editor.isDisposed && Instance == this)
+            editor.UpdateWorkspace(this);
     }
 
-    public async Task<MapGrid> SelectGrid()
+    internal void ApplyGridInput(bool pick)
     {
-        // 若上一次等待尚未结束，先取消旧任务，避免旧的等待者永远挂起
-        if (tcs != null && !tcs.Task.IsCompleted)
-        {
-            tcs.TrySetCanceled();
-            choose = false;
-        }
-        choose = true;
+        if (pick ? tcs == null : terrainAction == null) return;
+        var camera = Camera.main;
+        if (camera == null || !Physics.Raycast(camera.ScreenPointToRay(Input.mousePosition),
+                out var hit, 100f, 1 << 0)) return;
+        var grid = hit.collider.GetComponentInParent<MapGrid>();
+        if (grid == null) return;
+        if (pick) FinishSelection(grid);
+        else terrainAction?.Invoke(grid);
+    }
+
+    public Task<MapGrid> SelectGrid()
+    {
+        FinishSelection(null);
         tcs = new TaskCompletionSource<MapGrid>();
-        var result = await tcs.Task;
-        choose = false;
-        return result;
+        return tcs.Task;
+    }
+
+    // 先清空等待状态，再通知调用方，防止同步继续执行时覆盖新请求。
+    internal void FinishSelection(MapGrid grid)
+    {
+        var pending = tcs;
+        tcs = null;
+        pending?.TrySetResult(grid);
     }
 
     public void Brush(Action<MapGrid> action)
     {
-        brush = true;
-        this.Action = action;
+        terrainAction = action;
     }
 
     public void EndBrush()
     {
-        brush = false;
-        Action = null;
+        terrainAction = null;
     }
 
     LineRenderer Line;
@@ -159,8 +148,43 @@ public class MapManager : MonoBehaviour
         Debug.Log("自动设置地图信息完成");
     }
 
+    static void NotifyMissingSkins(GridInfo[,] infos)
+    {
+        if (!FeatureFlags.SkinBrush) return;
+        foreach (var cell in infos)
+        {
+            if (cell == null || (!TileSkinPacks.Missing(cell.Skin) &&
+                cell.SkinExtras?.Any(TileSkinPacks.Missing) != true)) continue;
+            var missing = TileSkinPacks.Missing(cell.Skin) ? cell.Skin : cell.SkinExtras.First(TileSkinPacks.Missing);
+            var pack = CustomTileSkins.Reference(missing)?.Split('/')[1] ?? "花海";
+            TipManager.Instance.ShowTip($"皮肤包 {pack} 未安装或不可用，已保留皮肤数据。安装后重启即可恢复。");
+            return;
+        }
+    }
+
     public void Build(GridInfo[,] infos)
     {
+        // 战斗沿用同步入口，地编按帧消费同一套地块构建逻辑。
+        foreach (var _ in BuildCells(infos)) { }
+    }
+
+    public async Task BuildAsync(GridInfo[,] infos, Action<int, int> progress)
+    {
+        const int frameBudgetMs = 5;
+        var timer = System.Diagnostics.Stopwatch.StartNew();
+        foreach (int done in BuildCells(infos))
+        {
+            if (timer.ElapsedMilliseconds < frameBudgetMs) continue;
+            progress?.Invoke(done, infos.Length);
+            await Task.Yield();
+            timer.Restart();
+        }
+        progress?.Invoke(infos.Length, infos.Length);
+    }
+
+    IEnumerable<int> BuildCells(GridInfo[,] infos)
+    {
+        NotifyMissingSkins(infos);
         //Camera.main.transform.position = new Vector3((infos.GetLength(0) - 1) / 2f, 0.6f * infos.GetLength(0), -3.5f + (infos.GetLength(1) - 1) / 3f);
         // 清理旧地块：优先按已登记列表销毁，否则遍历子物体兜底
         if (mapGrids != null)
@@ -181,7 +205,7 @@ public class MapManager : MonoBehaviour
             }
         }
 
-        mapGrids = new MapGrid[infos.GetLength(0) * infos.GetLength(1)];
+        mapGrids = new MapGrid[infos.Length];
         for (int i = 0; i < infos.GetLength(0); i++)
         {
             for (int j = 0; j < infos.GetLength(1); j++)
@@ -198,18 +222,23 @@ public class MapManager : MonoBehaviour
                 mapGrid.AutoBuild();
                 // === 皮肤笔刷补丁：按存档中的 Skin 数据还原皮肤（只处理视觉，不触碰任何机制字段） ===
                 // 皮肤笔刷默认关闭，见 FeatureFlags.SkinBrush
-                if (FeatureFlags.SkinBrush && g.Skin != null && !string.IsNullOrEmpty(g.Skin.SkinName))
+                if (FeatureFlags.SkinBrush && g.Skin != null && g.Skin.HasReference())
                 {
                     var skinData = mapGrid.gameObject.AddComponent<GridSkinData>();
-                    skinData.Data = g.Skin.Clone();
+                    skinData.Data = TileSkinCatalog.Current.Copy(g.Skin);
                     skinData.ReapplyFromData();
-                    // 组合模式：还原叠加皮肤层
-                    if (g.SkinExtras != null)
+                    // 先按存档顺序收集所有叠加层，只做一次实例化和对位。
+                    if (g.SkinExtras != null && g.SkinExtras.Count > 0)
+                    {
                         foreach (var ex in g.SkinExtras)
-                            if (ex != null && !string.IsNullOrEmpty(ex.SkinName))
-                                skinData.AddExtraFromData(ex);
+                            if (ex != null && ex.HasReference())
+                                skinData.ExtraSkins.Add(TileSkinCatalog.Current.Copy(ex));
+                        skinData.ReapplyExtras();
+                    }
                 }
-                mapGrids[i * infos.GetLength(1) + j] = mapGrid;
+                int index = i * infos.GetLength(1) + j;
+                mapGrids[index] = mapGrid;
+                yield return index + 1;
             }
         }
         init();
@@ -225,6 +254,7 @@ public class MapManager : MonoBehaviour
     {
         if (!FeatureFlags.SkinBrush) return; // 皮肤笔刷默认关闭（FeatureFlags.SkinBrush），不进任何还原逻辑
         if (infos == null) return;
+        NotifyMissingSkins(infos);
         int w = infos.GetLength(0), h = infos.GetLength(1);
 
         var grids = GetComponentsInChildren<MapGrid>(true);
@@ -236,29 +266,37 @@ public class MapManager : MonoBehaviour
             if (grid == null) continue;
             if (grid.X < 0 || grid.Y < 0 || grid.X >= w || grid.Y >= h) continue;
             var g = infos[grid.X, grid.Y];
-            if (g == null || g.Skin == null || string.IsNullOrEmpty(g.Skin.SkinName)) continue;
+            if (g == null || g.Skin == null || !g.Skin.HasReference()) continue;
 
             var data = grid.GetComponent<GridSkinData>();
             // === 组合模式：同步叠加层存档数据 ===
             var extras = g.SkinExtras != null
-                ? g.SkinExtras.Where(x => x != null && !string.IsNullOrEmpty(x.SkinName)).Select(x => x.Clone()).ToList()
+                ? g.SkinExtras.Where(x => x != null && x.HasReference()).Select(TileSkinCatalog.Current.Copy).ToList()
                 : new List<SkinInfo>();
             if (data == null)
             {
                 data = grid.gameObject.AddComponent<GridSkinData>();
-                data.Data = g.Skin.Clone();
+                data.Data = TileSkinCatalog.Current.Copy(g.Skin);
                 data.ReapplyFromData();
                 foreach (var ex in extras) data.AddExtraFromData(ex);
             }
             else
             {
                 // 已有皮肤数据/实例：以存档为准更新（实例缺失则重建）
-                data.Data = g.Skin.Clone();
+                data.Data = TileSkinCatalog.Current.Copy(g.Skin);
                 data.ExtraSkins = extras;
                 // v3.5：已有叠加层实例数 > 存档数据层数时，裁掉尾部多余实例。
                 // 否则残留的旧叠加层既是"多出来的子物体"，又让 ReapplyExtras 的层序按
                 // 兄弟顺序错位（层序 = 兄弟顺序，多一层则后面全部偏一层）。
                 var kids = data.GetSkinChildren();
+                // 预置场景可能保留另一张图的实例。缺包时按存档逐层重建，避免错用旧模型。
+                if (TileSkinPacks.Missing(data.Data) || extras.Any(TileSkinPacks.Missing))
+                {
+                    foreach (var kid in kids) GridSkinData.DestroySkinInstance(kid);
+                    data.ReapplyFromData();
+                    data.ReapplyExtras();
+                    continue;
+                }
                 for (int i = kids.Count - 1; i >= 1 + extras.Count; i--)
                     GridSkinData.DestroySkinInstance(kids[i]);   // R4：Addressables 实例走 ReleaseInstance
                 if (data.GetSkinChildren().Count == 0)
@@ -268,7 +306,7 @@ public class MapManager : MonoBehaviour
                 }
                 else
                 {
-                    if (data.Data.TileHidden) data.HideTileRenderers();
+                    if (data.ShouldHideTile) data.HideTileRenderers(); else data.ShowTileRenderers();
                     data.ApplySkinTransform();
                     data.ReapplyExtras();
                 }

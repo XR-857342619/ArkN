@@ -12,6 +12,7 @@ namespace MapBuilderUI
         public UnitData UnitData;
         partial void Init()
         {
+            MapEditorStyle.StyleChildren(this);
             m_hp.onChanged.Add((x) => { getInfo().Hp = int.Parse(m_hp.text); fresh();});
             m_hp.onClick.Add(x => { x.StopPropagation(); });
             m_def.onChanged.Add((x) => { getInfo().Def = int.Parse(m_def.text); fresh(); });
