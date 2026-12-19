@@ -52,6 +52,14 @@ MonoBehaviour:
   - {fileID: 11400000, guid: cb5a3307cb7ecbc4e86878b213525d05, type: 2}
   - {fileID: 11400000, guid: 1075accb479e93f40b7a46c8309e7df4, type: 2}
   - {fileID: 11400000, guid: 9b06d887712e1d3458525bbbce9dd7b7, type: 2}
+  - {fileID: 11400000, guid: c7a843e5693180047a83fb7cdc4f736e, type: 2}
+  - {fileID: 11400000, guid: e87474ebe7650014e8eb3a6f90c3fb19, type: 2}
+  - {fileID: 11400000, guid: 5b51592f40df40c41891c2883ecbfcec, type: 2}
+  - {fileID: 11400000, guid: bdbbadd85fd48064782888a378c83eb5, type: 2}
+  - {fileID: 11400000, guid: 07a56e7df11bdbd46b19a316c82b951b, type: 2}
+  - {fileID: 11400000, guid: fa5f88e0ba450584a8f439f0dc7cdba6, type: 2}
+  - {fileID: 11400000, guid: ffc38b3b57f091d46b62b5126bcf76a5, type: 2}
+  - {fileID: 11400000, guid: 3a82a0a08965ffb4ebc25d4284373d83, type: 2}
   m_BuildSettings:
     m_CompileScriptsInVirtualMode: 0
     m_CleanupStreamingAssetsAfterBuilds: 1
@@ -94,6 +102,12 @@ MonoBehaviour:
     m_LabelNames:
     - default
     - BGM
+    - "Assets/Bundles/DungeonTile/blender/54/54/street/\u4EA4\u63A5\u7B26\u6587/mapeff_v077_change_01_01"
+    - 9f14cdbaf37998045952faf65d93dbcc
+    - "Assets/Bundles/DungeonTile/blender/trap/\u8D58\u751F\u7532\u58F3/TX_trap_156_dsshell"
+    - e5d233b28a98e6345a44c3c6d875f71c
+    - "Assets/Bundles/CustomizationModel/Shared/Materials/Street/\u4EA4\u63A5\u7B26\u6587/mapeff_v077_change_01_01"
+    - "Assets/Bundles/CustomizationModel/Devices/Common/\u8D58\u751F\u7532\u58F3/TX_trap_156_dsshell"
   m_SchemaTemplates: []
   m_GroupTemplateObjects:
   - {fileID: 11400000, guid: 3a6399d084efda147805a46160df5d94, type: 2}

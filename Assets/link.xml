@@ -4,6 +4,8 @@
   <assembly fullname="GeometryGymIFC" preserve="all"/>
   <!-- 配置 Type 通过反射创建，IL2CPP 下必须保留这些命名空间下的子类。 -->
   <assembly fullname="Assembly-CSharp">
+    <!-- 花海扩展包中的特效挂点不再随主包参与依赖分析。 -->
+    <type fullname="ArkFxSlot" preserve="all"/>
     <namespace fullname="Units" preserve="all"/>
     <namespace fullname="Skills" preserve="all"/>
     <namespace fullname="Buffs" preserve="all"/>

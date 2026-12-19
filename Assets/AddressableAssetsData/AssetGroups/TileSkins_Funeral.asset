@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: TileSkins_Funeral
+  m_EditorClassIdentifier: 
+  m_GroupName: TileSkins_Funeral
+  m_Data:
+    m_SerializedData: []
+  m_GUID: e74aa6324c4bc774b9caa8eb13e8f2bb
+  m_SerializeEntries:
+  - m_GUID: c4adfd24e4a6d0e4d9aafeba56587ffc
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Act54side/Funeral/Tile_Funeral_Background_001
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: f35ec32a6d541d84caf76ea985eced8a
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Act54side/Funeral/Tile_Funeral_Decor_001
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: e4f6ac4b01dea0c4f84faa719dc48e6c
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Act54side/Funeral/Tile_Funeral_Decor_002
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 69eebbb1f3fa2c94592174a84c6425e7
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Act54side/Funeral/Tile_Funeral_Decor_003
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: c75f0bc694cd59e459bd64f7c8e16064
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Act54side/Funeral/Tile_Funeral_Decor_004
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 256313154eafd384a9fa1e7b9cf48116
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Act54side/Funeral/Tile_Funeral_Decor_005
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: c64d413d2f81f654bad961bc1d1178b9
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Act54side/Funeral/Tile_Funeral_Gate_001
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: e2dce3ca58ed3694b82e32f971873717
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Act54side/Funeral/Tile_Funeral_Ground_001
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: e2b0174395816b44a9087afcecef9eba
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Act54side/Funeral/Tile_Funeral_Ground_002
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 00f1823668eb8ea418dd068beb8a9fa4
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Act54side/Funeral/Tile_Funeral_Ground_003
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 92f8a802b60944e4ea9693225d5272ce
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Act54side/Funeral/Tile_Funeral_Ground_004
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 07761f93d7c5de446a20bfce686f163c
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Act54side/Funeral/Tile_Funeral_Ground_005
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: a037e6de25208a547a7cd05d1dc56af9
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Act54side/Funeral/Tile_Funeral_Ground_006
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 7647d478517b0eb41a8d5263adc3707b
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Act54side/Funeral/Tile_Funeral_Ground_007
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: e2442cdb96f6e5d49964213a48cb2544
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Act54side/Funeral/Tile_Funeral_Ground_008
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 16a00ca563f18ce439b02867420140f7
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Act54side/Funeral/Tile_Funeral_Ground_009
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 5dba49c1f10f49e4fa5aca4d38604b21
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Act54side/Funeral/Tile_Funeral_Ground_010
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 6f8143881c545fd468ada1074d718a16
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Act54side/Funeral/Tile_Funeral_High_001
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 242fd0e985ecef14caef48a8cdb9ed24, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: dfc2976f081aa524f818d85d485b107f, type: 2}
+    - {fileID: 11400000, guid: 91923a7e37a8068448dec2e7f39df6bd, type: 2}

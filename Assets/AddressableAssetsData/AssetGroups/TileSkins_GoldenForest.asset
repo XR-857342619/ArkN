@@ -1,0 +1,165 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: TileSkins_GoldenForest
+  m_EditorClassIdentifier: 
+  m_GroupName: TileSkins_GoldenForest
+  m_Data:
+    m_SerializedData: []
+  m_GUID: ac5ef60613180c146a8951bb4c3c0b52
+  m_SerializeEntries:
+  - m_GUID: d98b9c490e05cc949a18e0b46f911555
+    m_Address: "Assets/Bundles/CustomizationModel/Shared/Textures/GoldenForest/New Material 1"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: c8e52939141cae0448415f74050a5643
+    m_Address: "Assets/Bundles/CustomizationModel/Shared/Textures/GoldenForest/New Material"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: e74e7af5a767b784e96de451b3a01893
+    m_Address: "Assets/Bundles/CustomizationModel/Shared/Textures/GoldenForest/TX_GoldenForest _Transparent_D"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: da993085b889bbc41bc4ff8cfc9fa768
+    m_Address: Assets/Bundles/CustomizationModel/Shared/Textures/GoldenForest/TX_GoldenForest_D
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: e8be9a594ab059c4f91a39595f6dd2be
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_Decor_001
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 270dc75223a095040839df4ddc8f7027
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_Decor_002
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 46cf8f9c1cda14840bae7e2f20754bd5
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_Decor_003
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 6d3dcabf922e9cd469cd9aa9481fad9e
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_Decor_004
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 3fcfb1c33a0e5df40aab1afecb7d5c60
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_Decor_005
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: a03e29f93ec311441877ac16dc1c0d24
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_Decor_006
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 816f1b3cc3c4b564fbf7cbbbea019e0b
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_Decor_007
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: e26171780d3e8f94b909d3102442c023
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_Decor_008
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: b33a7848956c9a240bb150207ae4ff91
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_Decor_009
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: e5792466878cdc84285c48f56a4e321d
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_Gate_001
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 71135e5b8f456d843b0f9d35b0a92668
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_Ground_001
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 73e0a28a79a001b4d92ec1b6f8ced4cc
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_Ground_002
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: fa2e01466c835aa4594600fbb5fd4579
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_Ground_003
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: d46e4dcbfdd5b5646bd4ede56feb3617
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_Ground_004
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 601b382aeb6d4b64e9d67736e9287c8b
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_Ground_005
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: b7bd88a0ce0b6d04b89c4b53e306aec8
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_Ground_006
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 6a242b52b7811eb42b3dec60fc184cac
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_Ground_007
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 9c6b57d2c7f80744298e43676f966b24
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_Ground_008
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 36170a802f66eec4a8dd25134cd51348
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_High_001
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 0bd7159d050b13740b672cd2f4c8fc9d
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_High_002
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 18461b715dbd66a48a05f5aacbf041d6
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_High_003
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 4a309bbb3cf423045805d7444f95ec29
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_High_004
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 499851f7876b95e449fd7254454c1c7a
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_High_005
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 1174b6c143adfb24e8636866940173ee
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_High_006
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: a3a87514046788f4eb1d813ae69c3d7a
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_High_007
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 0ab0cbe471e354f4997df08a35d4c6c4
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_High_008
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 21af2cad7ac5031449c0c0624a689a14
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_High_009
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 31af7a7a28ad924429ac26a104c68ed8
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_High_010
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 4366dddc1ed34774eb014cd46b6d4fda
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_High_011
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 27387531ba2af94408a9837a41006801
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_High_012
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 49c3e5efddc7f6246a507aea3ed2d746
+    m_Address: Assets/Bundles/CustomizationModel/Terrain/Rogue6/GoldenForest/Tile_GoldenForest_Hole_001
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 242fd0e985ecef14caef48a8cdb9ed24, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 6d4031c115af1774cbcdd3e83885cde3, type: 2}
+    - {fileID: 11400000, guid: 0fb49de4928679c44b6875d0529b0600, type: 2}

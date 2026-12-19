@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: TileSkins_Trap
+  m_EditorClassIdentifier: 
+  m_GroupName: TileSkins_Trap
+  m_Data:
+    m_SerializedData: []
+  m_GUID: cfa9dbe08ddad1746a5401f99b905180
+  m_SerializeEntries:
+  - m_GUID: f6aac156cd4f15c428e1c0ecb56e24fa
+    m_Address: "Assets/Bundles/CustomizationModel/Devices/Common/\u4EA4\u63A5\u7B26\u6587/Tile_Trap_Decal_001"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: e4c35150adc3baa4e8ea3ee9d9881cf2
+    m_Address: "Assets/Bundles/CustomizationModel/Devices/Common/\u5371\u673D/New
+      Material"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 5ff99e6c365b53946829c5e53defe311
+    m_Address: "Assets/Bundles/CustomizationModel/Devices/Common/\u5371\u673D/TX_trap_325_shfort"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: a48f143fbd6472d4d9768d9c5680e7cf
+    m_Address: "Assets/Bundles/CustomizationModel/Devices/Common/\u5371\u673D/Tile_Trap_Decor_001"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 9ca650c05f030cb4694092f034a64cba
+    m_Address: "Assets/Bundles/CustomizationModel/Devices/Common/\u5371\u673D/pCube4"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 05099cc2aa8906843b25d1ec30e5373c
+    m_Address: "Assets/Bundles/CustomizationModel/Devices/Common/\u5D29\u89E3/New
+      Material"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: f37c7ff3978d88e4e9ec827a4534ac34
+    m_Address: "Assets/Bundles/CustomizationModel/Devices/Common/\u5D29\u89E3/TX_trap_skin_shruin_default"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 07ac21b5741b426498e045b4c534cd16
+    m_Address: "Assets/Bundles/CustomizationModel/Devices/Common/\u5D29\u89E3/Tile_Trap_Decor_002"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 988b8ab1848810d4ba947d79751c3baa
+    m_Address: "Assets/Bundles/CustomizationModel/Devices/Common/\u5D29\u89E3/trap_skin_shruin_default
+      (merge)"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 40797f5e55ef4bd4285fdee7204ce1cd
+    m_Address: "Assets/Bundles/CustomizationModel/Devices/Common/\u6444\u5F71\u673A/New
+      Material"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: b323a8c916b64774cb467243051a058c
+    m_Address: "Assets/Bundles/CustomizationModel/Devices/Common/\u6444\u5F71\u673A/TX_trap_247_crfilm"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 36e927f99f30c77489c9d2e4b9c3ccb0
+    m_Address: "Assets/Bundles/CustomizationModel/Devices/Common/\u6444\u5F71\u673A/trap_247_crfilm
+      (merge)"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: c2bfcee300668a841adaca6ee1027d08
+    m_Address: "Assets/Bundles/CustomizationModel/Devices/Common/\u8D58\u751F\u7532\u58F3/Tile_Trap_Decor_003"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: b213a7efdb42a854ea6e9991434c8849
+    m_Address: "Assets/Bundles/CustomizationModel/Devices/Common/\u8D58\u751F\u7532\u58F3/trap_156_dsshell
+      (merge) 1"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: d1ead48fc94cf3043a0426e3fd3af2e3
+    m_Address: "Assets/Res/trap/\u8D58\u751F\u7532\u58F3/TX_trap_156_dsshell"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - "Assets/Bundles/DungeonTile/blender/trap/\u8D58\u751F\u7532\u58F3/TX_trap_156_dsshell"
+    - e5d233b28a98e6345a44c3c6d875f71c
+    - "Assets/Bundles/CustomizationModel/Devices/Common/\u8D58\u751F\u7532\u58F3/TX_trap_156_dsshell"
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 242fd0e985ecef14caef48a8cdb9ed24, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: bb55da4d5d86b7f4fa6490a0cd8003a8, type: 2}
+    - {fileID: 11400000, guid: c14f6acaab6677941af2d883fbbe0315, type: 2}

@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: TileSkins_Shared
+  m_EditorClassIdentifier: 
+  m_GroupName: TileSkins_Shared
+  m_Data:
+    m_SerializedData: []
+  m_GUID: e8cb4a636996707419a9484b6e7ceb00
+  m_SerializeEntries:
+  - m_GUID: a0d5b1a003deccb47b0f35de19fc5114
+    m_Address: "Assets/Bundles/CustomizationModel/Devices/Common/\u4EA4\u63A5\u7B26\u6587/New
+      Material"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: cda432fe5ff915e4c9c6144e2c1903d4
+    m_Address: "Assets/Bundles/CustomizationModel/Devices/Common/\u4EA4\u63A5\u7B26\u6587/mapeff_v077_change_01_01"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - "Assets/Bundles/DungeonTile/blender/54/54/street/\u4EA4\u63A5\u7B26\u6587/mapeff_v077_change_01_01"
+    - 9f14cdbaf37998045952faf65d93dbcc
+    - "Assets/Bundles/CustomizationModel/Shared/Materials/Street/\u4EA4\u63A5\u7B26\u6587/mapeff_v077_change_01_01"
+  - m_GUID: 4ece223cae865d54fbde4f95c15da086
+    m_Address: Assets/map/54/54/act54side/level_act54side_08/level_act54side_08/Combined
+      Mesh (root# scene) 3
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 16efb60dd0ce249468a03c449149d83a
+    m_Address: Assets/map/54/54/map_latelanfuneral/res/TX_LatelanFuneral_D_2048
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: af35674586b08e44d94007d32ba2242d
+    m_Address: Assets/map/54/54/map_latelanfuneral/res/TX_LatelanFuneral_common_D
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 64b5b76b78c59f74a9a7912c89d39095
+    m_Address: Assets/map/54/54/map_latelanfuneral/res/basic
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 5b5707cc877a7db40bac5e427f6dff75
+    m_Address: Assets/map/54/54/map_latelanfuneral/res/cube
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 242fd0e985ecef14caef48a8cdb9ed24, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: c345f8158a40d3b42b7e7a36faa0d9dd, type: 2}
+    - {fileID: 11400000, guid: 708b0c337b7c081408af60f13e4cbb8f, type: 2}

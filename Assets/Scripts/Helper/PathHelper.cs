@@ -135,6 +135,6 @@ public static class PathHelper
     public static string BulletPath = "Assets/Bundles/Bullet/";
     public static string EffectPath = "Assets/Bundles/Effect/";
     public static string AudioPath = "Assets/Bundles/Audio/";
-    public static string DungeonGridPath = "Assets/Bundles/DungeonTile/";
+    public static string DungeonGridPath = "Assets/Bundles/CustomizationModel/";
     //public static string TimelinePath = "Bundles/Effect/Timeline/";
 }
