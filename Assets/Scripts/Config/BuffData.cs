@@ -7,6 +7,7 @@ public class BuffData : IConfig
       public int StopNeed;
       public int RoundNeed;
       public bool UnSourceCheck;
+      public TriggerEnum FinishWhenTriggered;
       public bool IfSwitch;
       public int? LastingEffect;
       [ConfigRef("EffectData")] public string LastingEffectId;

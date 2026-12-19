@@ -571,6 +571,15 @@ public class Unit
                 }
             }
         }
+
+        for (int i = Buffs.Count-1; i >= 0; i--)
+        {
+            Buff buff = Buffs[i];
+            if (buff.BuffData.FinishWhenTriggered == triggerEnum)
+            {
+                buff.Finish();
+            }
+        }
     }
 
     public Skill LearnSkill(int skillId, Skill parent = null)
