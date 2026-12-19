@@ -1,0 +1,1912 @@
+{
+  "meta": {
+    "source": "D:\\UnityWork\\zhou-master\\Assets\\Bundles\\Data\\Map\\Main\\纯净冰狱.txt",
+    "mapName": "纯净冰狱",
+    "generatedBy": "translate_zhou_map.py"
+  },
+  "host": {
+    "cols": 12,
+    "rows": 8
+  },
+  "layout": [
+    "xxxxxxoxx.xxxxx",
+    "oooo.WooooWxx.o",
+    "xoooxWoWoW..Wox",
+    "xoWWxooWoooooox",
+    "x..x..x..xoWoWx",
+    "o..W..W..Wooo.o",
+    "o..ooWooWWooo.x",
+    "x..ooooooxooo.o",
+    "xxxxxxxxxxxxxxx"
+  ],
+  "tileKeyByCode": {},
+  "options": {
+    "maxLifePoint": 100,
+    "initialCost": 20,
+    "maxCost": 999,
+    "characterLimit": 9
+  },
+  "routes": [
+    {
+      "name": "p1",
+      "startPosition": {
+        "col": 10,
+        "row": 6
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p2",
+      "startPosition": {
+        "col": 11,
+        "row": 6
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 11,
+            "row": 5
+          }
+        }
+      ],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p3",
+      "startPosition": {
+        "col": 13,
+        "row": 2
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 10,
+            "row": 2
+          }
+        }
+      ],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p4",
+      "startPosition": {
+        "col": 8,
+        "row": 4
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p5",
+      "startPosition": {
+        "col": 8,
+        "row": 3
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p6",
+      "startPosition": {
+        "col": 7,
+        "row": 4
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p7",
+      "startPosition": {
+        "col": 7,
+        "row": 3
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p8",
+      "startPosition": {
+        "col": 5,
+        "row": 4
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p9",
+      "startPosition": {
+        "col": 5,
+        "row": 3
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p10",
+      "startPosition": {
+        "col": 4,
+        "row": 4
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p11",
+      "startPosition": {
+        "col": 4,
+        "row": 3
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p12",
+      "startPosition": {
+        "col": 13,
+        "row": 3
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 12,
+            "row": 3
+          }
+        }
+      ],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p13",
+      "startPosition": {
+        "col": 13,
+        "row": 1
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 12,
+            "row": 1
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 12,
+            "row": 5
+          }
+        }
+      ],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p14",
+      "startPosition": {
+        "col": 4,
+        "row": 2
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p15",
+      "startPosition": {
+        "col": 3,
+        "row": 2
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p16",
+      "startPosition": {
+        "col": 3,
+        "row": 1
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p17",
+      "startPosition": {
+        "col": 4,
+        "row": 1
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p18",
+      "startPosition": {
+        "col": 5,
+        "row": 1
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p19",
+      "startPosition": {
+        "col": 7,
+        "row": 2
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p20",
+      "startPosition": {
+        "col": 6,
+        "row": 2
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p21",
+      "startPosition": {
+        "col": 6,
+        "row": 1
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p22",
+      "startPosition": {
+        "col": 7,
+        "row": 1
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p23",
+      "startPosition": {
+        "col": 8,
+        "row": 1
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p24",
+      "startPosition": {
+        "col": 13,
+        "row": 7
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 13,
+            "row": 5
+          }
+        }
+      ],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p25",
+      "startPosition": {
+        "col": 1,
+        "row": 5
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 4,
+            "row": 7
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 9,
+            "row": 8
+          }
+        }
+      ],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p26",
+      "startPosition": {
+        "col": 2,
+        "row": 4
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 4,
+            "row": 7
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 9,
+            "row": 8
+          }
+        }
+      ],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p27",
+      "startPosition": {
+        "col": 0,
+        "row": 7
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 3,
+            "row": 7
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 3,
+            "row": 6
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 1,
+            "row": 6
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 1,
+            "row": 7
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 3,
+            "row": 7
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 3,
+            "row": 6
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 1,
+            "row": 6
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 1,
+            "row": 7
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 3,
+            "row": 7
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 3,
+            "row": 6
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 1,
+            "row": 6
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 1,
+            "row": 7
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 4,
+            "row": 7
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 9,
+            "row": 8
+          }
+        }
+      ],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p28",
+      "startPosition": {
+        "col": 14,
+        "row": 3
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 13,
+            "row": 3
+          }
+        }
+      ],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p29",
+      "startPosition": {
+        "col": 14,
+        "row": 1
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 12,
+            "row": 1
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 12,
+            "row": 5
+          }
+        }
+      ],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p30",
+      "startPosition": {
+        "col": 14,
+        "row": 7
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 13,
+            "row": 7
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 13,
+            "row": 6
+          }
+        }
+      ],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p31",
+      "startPosition": {
+        "col": 0,
+        "row": 3
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 1,
+            "row": 3
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 4,
+            "row": 7
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 9,
+            "row": 8
+          }
+        }
+      ],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p32",
+      "startPosition": {
+        "col": 0,
+        "row": 3
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 1,
+            "row": 3
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 4,
+            "row": 7
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 9,
+            "row": 8
+          }
+        }
+      ],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p33",
+      "startPosition": {
+        "col": 0,
+        "row": 2
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 1,
+            "row": 2
+          }
+        }
+      ],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p34",
+      "startPosition": {
+        "col": 0,
+        "row": 2
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 1,
+            "row": 2
+          }
+        }
+      ],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p35",
+      "startPosition": {
+        "col": 0,
+        "row": 2
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 1,
+            "row": 1
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 6,
+            "row": 1
+          }
+        }
+      ],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p36",
+      "startPosition": {
+        "col": 14,
+        "row": 7
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 13,
+            "row": 7
+          }
+        }
+      ],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p37",
+      "startPosition": {
+        "col": 0,
+        "row": 3
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 2,
+            "row": 3
+          }
+        }
+      ],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p38",
+      "startPosition": {
+        "col": 0,
+        "row": 2
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 2,
+            "row": 2
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 2,
+            "row": 1
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 6,
+            "row": 1
+          }
+        }
+      ],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p39",
+      "startPosition": {
+        "col": 0,
+        "row": 3
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 1,
+            "row": 3
+          }
+        }
+      ],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p40",
+      "startPosition": {
+        "col": 0,
+        "row": 2
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 1,
+            "row": 2
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 6,
+            "row": 1
+          }
+        }
+      ],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p41",
+      "startPosition": {
+        "col": 14,
+        "row": 3
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 13,
+            "row": 3
+          }
+        }
+      ],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p42",
+      "startPosition": {
+        "col": 14,
+        "row": 1
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 12,
+            "row": 1
+          }
+        },
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 12,
+            "row": 5
+          }
+        }
+      ],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    },
+    {
+      "name": "p43",
+      "startPosition": {
+        "col": 12,
+        "row": 2
+      },
+      "endPosition": {
+        "col": 6,
+        "row": 8
+      },
+      "checkpoints": [
+        {
+          "type": "MOVE",
+          "position": {
+            "col": 10,
+            "row": 2
+          }
+        }
+      ],
+      "allowDiagonalMove": true,
+      "motionMode": "WALK"
+    }
+  ],
+  "waves": [
+    {
+      "maxTimeWaitingForNextWave": -1.0,
+      "fragments": [
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "flwitch2",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 0,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "bountyhunt9",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 1,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "frostnova4",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 2,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "bountyhunt5",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 3,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "bountyhunt9",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 4,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "flwitch2",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 5,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "frostnova4",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 6,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "bountyhunt5",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 7,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "bountyhunt9",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 8,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "flwitch2",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 9,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "frostnova4",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 10,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "frostnova2",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 11,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "frostnova2",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 12,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "enemy_1382_winbal_2",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 13,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "enemy_1382_winbal_2",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 14,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "enemy_1382_winbal_2",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 15,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "enemy_1382_winbal_2",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 16,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "enemy_1382_winbal_2",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 17,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "enemy_1381_winman_2",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 18,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "enemy_1381_winman_2",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 19,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "enemy_1381_winman_2",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 20,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "enemy_1381_winman_2",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 21,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "enemy_1381_winman_2",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 22,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "enemy_1068_snmage_2",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 23,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "flwitch2",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 24,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "bountyhunt9",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 25,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 5.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "bountyhunt6",
+              "count": 2,
+              "preDelay": 5.0,
+              "interval": 20.0,
+              "routeIndex": 26,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 55.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "frostnova2",
+              "count": 1,
+              "preDelay": 55.0,
+              "interval": 1.0,
+              "routeIndex": 27,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 55.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "frostnova2",
+              "count": 1,
+              "preDelay": 55.0,
+              "interval": 1.0,
+              "routeIndex": 28,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 80.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "frostnova4",
+              "count": 1,
+              "preDelay": 80.0,
+              "interval": 1.0,
+              "routeIndex": 29,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 100.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "bountyhunt6",
+              "count": 2,
+              "preDelay": 100.0,
+              "interval": 2.0,
+              "routeIndex": 26,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 135.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "enemy_1382_winbal_2",
+              "count": 1,
+              "preDelay": 135.0,
+              "interval": 1.0,
+              "routeIndex": 30,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 135.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "enemy_1381_winman_2",
+              "count": 1,
+              "preDelay": 135.0,
+              "interval": 1.0,
+              "routeIndex": 32,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 158.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "enemy_1381_winman_2",
+              "count": 4,
+              "preDelay": 158.0,
+              "interval": 3.0,
+              "routeIndex": 33,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 168.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "enemy_1381_winman_2",
+              "count": 5,
+              "preDelay": 168.0,
+              "interval": 3.0,
+              "routeIndex": 34,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 198.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "enemy_1382_winbal_2",
+              "count": 4,
+              "preDelay": 198.0,
+              "interval": 3.0,
+              "routeIndex": 31,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 200.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "enemy_1068_snmage_2",
+              "count": 1,
+              "preDelay": 200.0,
+              "interval": 1.0,
+              "routeIndex": 35,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 245.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "bountyhunt5",
+              "count": 1,
+              "preDelay": 245.0,
+              "interval": 1.0,
+              "routeIndex": 36,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 245.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "bountyhunt5",
+              "count": 1,
+              "preDelay": 245.0,
+              "interval": 1.0,
+              "routeIndex": 37,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 260.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "bountyhunt9",
+              "count": 1,
+              "preDelay": 260.0,
+              "interval": 1.0,
+              "routeIndex": 38,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 260.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "bountyhunt9",
+              "count": 1,
+              "preDelay": 260.0,
+              "interval": 1.0,
+              "routeIndex": 39,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 260.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "flwitch2",
+              "count": 1,
+              "preDelay": 260.0,
+              "interval": 1.0,
+              "routeIndex": 40,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 260.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "flwitch2",
+              "count": 1,
+              "preDelay": 260.0,
+              "interval": 1.0,
+              "routeIndex": 41,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 0.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "frostnova4",
+              "count": 1,
+              "preDelay": 0.0,
+              "interval": 1.0,
+              "routeIndex": 42,
+              "autoPreviewRoute": true
+            }
+          ]
+        },
+        {
+          "preDelay": 300.0,
+          "actions": [
+            {
+              "managedByScheduler": true,
+              "key": "bountyhunt6",
+              "count": 4,
+              "preDelay": 300.0,
+              "interval": 10.0,
+              "routeIndex": 26,
+              "autoPreviewRoute": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "enemyKeyMap": {
+    "enemy_1381_winman_2": "enemy_1381_winman_2",
+    "enemy_1382_winbal_2": "enemy_1382_winbal_2"
+  },
+  "enemyOverrides": [
+    {
+      "unitId": "妄境",
+      "attributes": {
+        "Atk": 400,
+        "Hp": 6500,
+        "Def": 400,
+        "MagDef": 40,
+        "Speed": 0.3
+      }
+    },
+    {
+      "unitId": "enemy_1299_ymkilr_2",
+      "attributes": {
+        "Atk": 1000,
+        "Hp": 6500,
+        "Def": 300,
+        "MagDef": 20,
+        "Speed": 1.1
+      }
+    },
+    {
+      "unitId": "萨米树枝",
+      "attributes": {
+        "Hp": 35000,
+        "Def": 3000,
+        "MagDef": 70
+      }
+    },
+    {
+      "unitId": "enemy_2054_smdeer",
+      "attributes": {
+        "Atk": 1100,
+        "Hp": 300000,
+        "Def": 800,
+        "MagDef": 40
+      }
+    },
+    {
+      "unitId": "enemy_2014_csicer",
+      "attributes": {
+        "Atk": 2100,
+        "Hp": 200000,
+        "Def": 300,
+        "MagDef": 30,
+        "Speed": 0.6
+      }
+    },
+    {
+      "unitId": "enemy_2015_csicem",
+      "attributes": {
+        "Atk": 3600,
+        "Hp": 240000,
+        "Def": 300,
+        "MagDef": 30,
+        "Speed": 0.6
+      }
+    },
+    {
+      "unitId": "frostnova3",
+      "attributes": {
+        "Atk": 2500,
+        "Hp": 75000,
+        "Def": 1500,
+        "Speed": 0.4
+      }
+    },
+    {
+      "unitId": "enemy_1510_frstar2H4",
+      "attributes": {
+        "Atk": 1600,
+        "Hp": 220000,
+        "Def": 880,
+        "MagDef": 70,
+        "Speed": 0.5
+      }
+    },
+    {
+      "unitId": "enemy_1505_frstar",
+      "attributes": {
+        "Atk": 1600,
+        "Hp": 220000,
+        "Def": 880,
+        "MagDef": 70,
+        "Speed": 0.5
+      }
+    },
+    {
+      "unitId": "frostnova",
+      "attributes": {
+        "Atk": 3000,
+        "Hp": 280000,
+        "MagDef": 50,
+        "Speed": 0.6
+      }
+    },
+    {
+      "unitId": "frostnova7",
+      "attributes": {
+        "Atk": 800,
+        "Hp": 30000,
+        "Def": 300,
+        "MagDef": 30,
+        "Speed": 0.6
+      }
+    },
+    {
+      "unitId": "lefthand2",
+      "attributes": {
+        "Atk": 5000,
+        "Hp": 15000,
+        "Def": 300,
+        "MagDef": 80,
+        "Speed": 0.3
+      }
+    },
+    {
+      "unitId": "faust41",
+      "attributes": {
+        "Hp": 15000,
+        "Speed": 0.7
+      }
+    },
+    {
+      "unitId": "frostnova5",
+      "attributes": {
+        "Atk": 2050,
+        "Hp": 36000,
+        "Def": 100,
+        "Speed": 3.0
+      }
+    },
+    {
+      "unitId": "frostnova10",
+      "attributes": {
+        "Atk": 600,
+        "Hp": 3000,
+        "Speed": 1.0
+      }
+    },
+    {
+      "unitId": "frostnova9",
+      "attributes": {
+        "Atk": 750,
+        "Hp": 3500,
+        "Speed": 0.6
+      }
+    },
+    {
+      "unitId": "enemy_1381_winman_2",
+      "attributes": {
+        "Atk": 900,
+        "Hp": 35000,
+        "Def": 200,
+        "Speed": 0.9
+      }
+    },
+    {
+      "unitId": "enemy_1382_winbal_2",
+      "attributes": {
+        "Atk": 750,
+        "Hp": 28000,
+        "Def": 200,
+        "MagDef": 10,
+        "Speed": 0.7
+      }
+    },
+    {
+      "unitId": "enemy_1068_snmage_2",
+      "attributes": {
+        "Atk": 4500,
+        "Hp": 80000,
+        "Def": 1200,
+        "MagDef": 60,
+        "Speed": 0.8
+      }
+    },
+    {
+      "unitId": "frostnova4",
+      "attributes": {
+        "Atk": 15000,
+        "Hp": 60000,
+        "Def": 800,
+        "MagDef": 50,
+        "Speed": 0.4
+      }
+    }
+  ],
+  "units": [
+    {
+      "unitId": "红门",
+      "x": 0,
+      "y": 7,
+      "direction": null
+    },
+    {
+      "unitId": "红门",
+      "x": 0,
+      "y": 3,
+      "direction": null
+    },
+    {
+      "unitId": "红门",
+      "x": 0,
+      "y": 2,
+      "direction": null
+    },
+    {
+      "unitId": "红门",
+      "x": 14,
+      "y": 7,
+      "direction": null
+    },
+    {
+      "unitId": "红门",
+      "x": 14,
+      "y": 3,
+      "direction": null
+    },
+    {
+      "unitId": "红门",
+      "x": 14,
+      "y": 1,
+      "direction": null
+    },
+    {
+      "unitId": "蓝门",
+      "x": 6,
+      "y": 8,
+      "direction": null
+    },
+    {
+      "unitId": "传送入口红",
+      "x": 4,
+      "y": 7,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      }
+    },
+    {
+      "unitId": "传送入口红",
+      "x": 9,
+      "y": 8,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      }
+    },
+    {
+      "unitId": "银心湖降雪",
+      "x": 0,
+      "y": 0,
+      "direction": null
+    }
+  ],
+  "contracts": []
+}
