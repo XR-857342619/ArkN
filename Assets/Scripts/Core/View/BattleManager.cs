@@ -120,7 +120,11 @@ public class BattleManager : MonoBehaviour
             // === 皮肤笔刷补丁：场景地图不走 Build，需按存档数据给场景格子还原皮肤 ===
             MapManager.Instance.ApplySkins(mapInfo.GridInfos);
         }
-        SceneManager.SetActiveScene(SceneManager.GetSceneByName(sceneName));
+        var mapScene = SceneManager.GetSceneByName(sceneName);
+        SceneManager.SetActiveScene(mapScene);
+        bool applied = mapInfo.Lighting.HasValue && new MapLightingScene(mapScene).Apply(mapInfo.Lighting);
+        loadingUI.SetProgress(0.23f, applied ? "已应用场景光照..." : "场景光照沿用场景默认...");
+        await TimeHelper.Instance.WaitAsync(0.05f);
         // 皮肤已全部实例化完毕：释放预载持有的**资产**引用（实例各自持引用，不会消失）
         SkinResourcePreloader.ReleaseAll();
         loadingUI.SetProgress(0.25f, "场景加载完成");

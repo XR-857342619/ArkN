@@ -42,6 +42,20 @@ public class MapInfo
     public bool NoBuildLimit;
     [JsonProperty("BoxCount")]
     public int BoxCount;
+    /// <summary>
+    /// 缺少光照时沿用场景默认值。地编保存后升级为主光 + 补光配置。
+    /// </summary>
+    [JsonProperty("Lighting", NullValueHandling = NullValueHandling.Ignore)]
+    [JsonConverter(typeof(MapLightingReader))]
+    public MapLighting? Lighting;
+
+    // 仅替换值类型的灯光配置，写盘失败时不会改动数据库缓存中的 Lighting。
+    public MapInfo WithLighting(MapLighting? lighting)
+    {
+        var snapshot = (MapInfo)MemberwiseClone();
+        snapshot.Lighting = lighting;
+        return snapshot;
+    }
 }
 
 public class GridInfo
@@ -62,6 +76,9 @@ public class GridInfo
     /// <summary>组合模式叠加的皮肤数据（主皮肤在 Skin；旧存档该字段为 null，自动兼容）</summary>
     [JsonProperty("SkinExtras")]
     public List<SkinInfo> SkinExtras;
+    /// <summary>转译用顶面材质 ID。空值沿用皮肤映射或默认值，不影响本地战斗。</summary>
+    [JsonProperty("SurfaceId", NullValueHandling = NullValueHandling.Ignore)]
+    public string SurfaceId;
 }
 
 public class UnitInfo
